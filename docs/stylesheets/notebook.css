@@ -1,0 +1,50 @@
+/* Keep notebook prose in the site theme; only widgets need extra layout. */
+.notebook-content {
+  --jp-ui-font-family: var(--md-text-font-family);
+  --jp-content-font-family: var(--md-text-font-family);
+  --jp-code-font-family: var(--md-code-font-family);
+  --jp-ui-font-color0: var(--md-default-fg-color);
+  --jp-ui-font-color1: var(--md-default-fg-color);
+  --jp-content-font-color1: var(--md-default-fg-color);
+  --jp-layout-color0: var(--md-default-bg-color);
+  --jp-layout-color1: var(--md-default-bg-color);
+  --jp-layout-color2: var(--md-code-bg-color);
+  --jp-layout-color3: var(--md-default-fg-color--lightest);
+  --jp-border-color0: var(--md-default-fg-color--lighter);
+  --jp-border-color1: var(--md-default-fg-color--lightest);
+  --jp-widgets-color: var(--md-default-fg-color);
+  --jp-widgets-label-color: var(--md-default-fg-color);
+  --jp-widgets-container-background: var(--md-default-bg-color);
+  --jp-widgets-input-background-color: var(--md-default-bg-color);
+  --jp-widgets-input-color: var(--md-default-fg-color);
+  --jp-widgets-border-color: var(--md-default-fg-color--lightest);
+}
+
+.notebook-content .notebook-widget {
+  margin: 1em 0;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.notebook-content .widget-subarea,
+.notebook-content .jupyter-widgets {
+  max-width: 100%;
+  min-width: 0;
+  font-family: inherit;
+  color: inherit;
+}
+
+.notebook-content .widget-stack {
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+}
+
+.notebook-content .widget-dropdown select {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.notebook-content img {
+  max-width: 100%;
+  height: auto;
+}

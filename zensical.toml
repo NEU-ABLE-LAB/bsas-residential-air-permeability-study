@@ -1,0 +1,92 @@
+[project]
+site_name = "Buenos Aires Residential Building Air-Permeability Study"
+site_description = "Residential air-permeability results, blower-door methods, and reproducible analysis for Buenos Aires."
+site_url = "https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door-Analysis/"
+repo_url = "https://github.com/NEU-ABLE-LAB/2026-11-ITBA-Blower-Door-Analysis"
+repo_name = "NEU-ABLE-LAB/2026-11-ITBA-Blower-Door-Analysis"
+docs_dir = "docs"
+site_dir = "site"
+extra_javascript = [
+    "javascripts/mathjax.js",
+    "https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js",
+    "javascripts/notebook.js",
+]
+extra_css = ["stylesheets/notebook.css"]
+nav = [
+    { "Introduction" = "index.md" },
+    { "Getting started" = "getting-started.md" },
+    { "Analysis" = "analysis.md" },
+    { "Reference" = "reference/" },
+    { "Contributing" = [
+        { "Development" = "contributing/development.md" },
+        { "Documentation" = "contributing/docs.md" },
+    ] },
+]
+
+[project.theme]
+name = "material"
+variant = "classic"
+language = "en"
+features = [
+    "navigation.instant",
+    "navigation.tracking",
+    "navigation.sections",
+    "navigation.indexes",
+    "content.code.copy",
+]
+
+# Automatic (follow OS preference)
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+# Light
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+# Dark
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[project.markdown_extensions]
+admonition = {}
+pymdownx.details = {}
+pymdownx.superfences.custom_fences = [
+    { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+attr_list = {}
+footnotes = {}
+pymdownx.arithmatex.generic = true
+md_in_html = {}
+tables = {}
+toc.permalink = true
+
+[project.plugins.api-autonav]
+modules = ["itba_infiltration_calcs"]
+nav_section_title = "Reference"
+api_root_uri = "reference"
+
+[project.plugins.autorefs]
+
+[project.plugins.mkdocstrings.handlers.python]
+paths = ["."]
+
+[project.plugins.mkdocstrings.handlers.python.options]
+# Leave members unset: an explicit value overrides these name filters.
+docstring_section_style = "table"
+filters = ["!^_"]
+members_order = "source"
+separate_signature = true
+# show_attribute_values = false
+show_if_no_docstring = true
+show_root_full_path = false
+show_root_heading = true
+show_signature_annotations = true
+show_source = true
