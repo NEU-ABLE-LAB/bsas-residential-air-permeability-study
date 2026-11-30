@@ -7,7 +7,7 @@ results, open [Analysis](analysis.md).
 
 ## Run in Google Colab
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NEU-ABLE-LAB/2026-11-ITBA-Blower-Door-Analysis/blob/main/infiltration_calcs.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NEU-ABLE-LAB/bsas-residential-air-permeability-study/blob/main/infiltration_calcs.ipynb)
 
 1. Open the notebook using the button above and connect to a CPU runtime with
    Python 3.13 or newer.
@@ -32,8 +32,8 @@ Jupyter-compatible editor. For VS Code, install its Python and Jupyter
 extensions. From a terminal:
 
 ```shell
-git clone https://github.com/NEU-ABLE-LAB/2026-11-ITBA-Blower-Door-Analysis.git
-cd 2026-11-ITBA-Blower-Door-Analysis
+git clone https://github.com/NEU-ABLE-LAB/bsas-residential-air-permeability-study.git
+cd bsas-residential-air-permeability-study
 uv sync --locked
 uv pip install -e .
 ```

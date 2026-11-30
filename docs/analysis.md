@@ -28,7 +28,7 @@ Invalid numerical inputs or failed calculations raise a schema error and stop ex
 
 The following building characteristics are reported for each building configuration. Geometry-changing and envelope-only scenarios are both configurations. A single geometry set applies to all configurations; with multiple sets, each non-baseline Scenario must exactly match its geometry header after trimming surrounding whitespace. Names such as Sunroom open and Sunroom opened do not match. No mapping table is required or used. Baselines are shared observations and need no geometry.
 
-See the [`TestMetadata`](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door-Analysis/reference/itba_infiltration_calcs/data/gsheets/metadata/#itba_infiltration_calcs.data.gsheets.metadata.TestMetadata) DataFrame model for field definitions.
+See the [`TestMetadata`](https://neu-able-lab.github.io/bsas-residential-air-permeability-study/reference/itba_infiltration_calcs/data/gsheets/metadata/#itba_infiltration_calcs.data.gsheets.metadata.TestMetadata) DataFrame model for field definitions.
 
 
 | Title | Variable | Symbol | Units | Description |
@@ -61,7 +61,7 @@ See the [`TestMetadata`](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door
 
 The following test metadata were recorded for each residence and shared across its envelope configurations.
 
-See the [`TestMetadata`](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door-Analysis/reference/itba_infiltration_calcs/data/gsheets/metadata/#itba_infiltration_calcs.data.gsheets.metadata.TestMetadata) DataFrame model for field definitions.
+See the [`TestMetadata`](https://neu-able-lab.github.io/bsas-residential-air-permeability-study/reference/itba_infiltration_calcs/data/gsheets/metadata/#itba_infiltration_calcs.data.gsheets.metadata.TestMetadata) DataFrame model for field definitions.
 
 
 | Title | Variable | Symbol | Units | Description |
@@ -101,7 +101,7 @@ See the [`TestMetadata`](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door
 
 The following blower-door measurements were obtained using Retrotec DM32 and Testo 400 gauges with a Retrotec series 1000 fan. Readings were transcribed from the gauges or extracted from timestamped photographs (see `prompt.md`); contextual photographs were also retained. Target-pressure labels preserved the recorded measurement sequence and direction, and envelope configuration labels identified changes to the building envelope. Missing scenario values were retained as missing.
 
-See the [`TestData`](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door-Analysis/reference/itba_infiltration_calcs/data/gsheets/data/#itba_infiltration_calcs.data.gsheets.data.TestData) DataFrame model for field definitions.
+See the [`TestData`](https://neu-able-lab.github.io/bsas-residential-air-permeability-study/reference/itba_infiltration_calcs/data/gsheets/data/#itba_infiltration_calcs.data.gsheets.data.TestData) DataFrame model for field definitions.
 
 
 | Title | Variable | Symbol | Units | Description |
@@ -139,7 +139,7 @@ The DM32 was configured for the C8 ring. Fan pressure was reconstructed from the
 
 The following fields were calculated for each measurement:
 
-See the [`CorrectedTestData`](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door-Analysis/reference/itba_infiltration_calcs/data/fan_correction/#itba_infiltration_calcs.data.fan_correction.CorrectedTestData) DataFrame model for field definitions.
+See the [`CorrectedTestData`](https://neu-able-lab.github.io/bsas-residential-air-permeability-study/reference/itba_infiltration_calcs/data/fan_correction/#itba_infiltration_calcs.data.fan_correction.CorrectedTestData) DataFrame model for field definitions.
 
 
 | Title | Variable | Symbol | Units | Description |
@@ -324,7 +324,7 @@ Fan flow rates were estimated using the installed fan ring and the port-B pressu
 
 The following fields were calculated for each Testo presure measurement:
 
-See the [`TestoFlowData`](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door-Analysis/reference/itba_infiltration_calcs/data/testo_flow_calc/#itba_infiltration_calcs.data.testo_flow_calc.TestoFlowData) DataFrame model for field definitions.
+See the [`TestoFlowData`](https://neu-able-lab.github.io/bsas-residential-air-permeability-study/reference/itba_infiltration_calcs/data/testo_flow_calc/#itba_infiltration_calcs.data.testo_flow_calc.TestoFlowData) DataFrame model for field definitions.
 
 
 | Title | Variable | Symbol | Units | Description |
@@ -514,7 +514,7 @@ The procedures and project-specific assumptions described below support explorat
 
 Each DM32 or Testo reading becomes an observation. Pressure-only baseline readings and calculation failures are retained; rows without instrument evidence are removed. Source row numbers preserve the original sequence even when timestamps repeat.
 
-See the [`InstrumentMeasurement`](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door-Analysis/reference/itba_infiltration_calcs/data/iso9972/models/#itba_infiltration_calcs.data.iso9972.models.InstrumentMeasurement) DataFrame model for field definitions.
+See the [`InstrumentMeasurement`](https://neu-able-lab.github.io/bsas-residential-air-permeability-study/reference/itba_infiltration_calcs/data/iso9972/models/#itba_infiltration_calcs.data.iso9972.models.InstrumentMeasurement) DataFrame model for field definitions.
 
 
 | Title | Variable | Symbol | Units | Description |
@@ -553,7 +553,7 @@ See the [`InstrumentMeasurement`](https://neu-able-lab.github.io/2026-11-ITBA-Bl
 
 Test metadata are extended with representative environmental conditions and indoor/outdoor density (ISO 9972:2015, Annex B). Each building configuration has its own dropdown view. Available start/end readings are averaged. Missing humidity uses dry air and missing pressure uses 101,300 Pa; these fallbacks are recorded in `environment_assumptions`. Source notes remain available separately. Invalid recorded values are preserved and can prevent density calculations.
 
-See the [`BuildingEnvironment`](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door-Analysis/reference/itba_infiltration_calcs/data/iso9972/models/#itba_infiltration_calcs.data.iso9972.models.BuildingEnvironment) DataFrame model for field definitions.
+See the [`BuildingEnvironment`](https://neu-able-lab.github.io/bsas-residential-air-permeability-study/reference/itba_infiltration_calcs/data/iso9972/models/#itba_infiltration_calcs.data.iso9972.models.BuildingEnvironment) DataFrame model for field definitions.
 
 
 | Title | Variable | Symbol | Units | Description |
@@ -593,7 +593,7 @@ See the [`BuildingEnvironment`](https://neu-able-lab.github.io/2026-11-ITBA-Blow
 
 Environmental values are extended with geometry, weather, timing, measurement-availability, and density checks. Density issues explain physical inconsistencies without changing source values or guessing units. For example, a barometric pressure below calculated water-vapour pressure cannot produce a valid air density. Each building configuration is a column in the transposed table; geometry and height checks use that configuration's dimensions.
 
-See the [`BuildingChecks`](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door-Analysis/reference/itba_infiltration_calcs/data/iso9972/models/#itba_infiltration_calcs.data.iso9972.models.BuildingChecks) DataFrame model for field definitions.
+See the [`BuildingChecks`](https://neu-able-lab.github.io/bsas-residential-air-permeability-study/reference/itba_infiltration_calcs/data/iso9972/models/#itba_infiltration_calcs.data.iso9972.models.BuildingChecks) DataFrame model for field definitions.
 
 
 | Title | Variable | Symbol | Units | Description |
@@ -638,7 +638,7 @@ See the [`BuildingChecks`](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Do
 
 Instrument observations are extended with pressure, flow, and ring checks; baseline candidates; pressure direction and nominal-level provenance; and paired-instrument comparisons. Missing partners leave numerical comparisons missing. Each home dropdown view contains calculation inputs, new values, numerical summaries, and categorical counts separated by instrument.
 
-See the [`CheckedMeasurements`](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door-Analysis/reference/itba_infiltration_calcs/data/iso9972/models/#itba_infiltration_calcs.data.iso9972.models.CheckedMeasurements) DataFrame model for field definitions.
+See the [`CheckedMeasurements`](https://neu-able-lab.github.io/bsas-residential-air-permeability-study/reference/itba_infiltration_calcs/data/iso9972/models/#itba_infiltration_calcs.data.iso9972.models.CheckedMeasurements) DataFrame model for field definitions.
 
 
 | Title | Variable | Symbol | Units | Description |
@@ -677,7 +677,7 @@ See the [`CheckedMeasurements`](https://neu-able-lab.github.io/2026-11-ITBA-Blow
 
 Checked observations are extended with source-specific baseline summaries and pressure/flow corrections (ISO 9972:2015, §§5.3.3 and 6.2). The closest contiguous candidate blocks before/after each configuration and direction supply offsets. Rows with Scenario Baseline are shared across configurations and need no geometry; configuration-specific baseline rows remain confined to their configuration. Baseline labels or readings within 5 Pa and raw flow within 10 CFM identify candidates; explicit nonzero targets take precedence for near-zero readings. These are project selection heuristics. Single-period and absent-period offsets remain provisional, and opening coverage and manufacturer flow conditions remain unverified. dropdown views show correction inputs, all added values, and counts of the new categorical values.
 
-See the [`CorrectedMeasurements`](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door-Analysis/reference/itba_infiltration_calcs/data/iso9972/models/#itba_infiltration_calcs.data.iso9972.models.CorrectedMeasurements) DataFrame model for field definitions.
+See the [`CorrectedMeasurements`](https://neu-able-lab.github.io/bsas-residential-air-permeability-study/reference/itba_infiltration_calcs/data/iso9972/models/#itba_infiltration_calcs.data.iso9972.models.CorrectedMeasurements) DataFrame model for field definitions.
 
 
 | Title | Variable | Symbol | Units | Description |
@@ -746,7 +746,7 @@ See the [`CorrectedMeasurements`](https://neu-able-lab.github.io/2026-11-ITBA-Bl
 
 A power-law curve is fitted in log space for each configuration and pressure direction, pooling eligible DM32 and Testo observations (ISO 9972:2015, §6.2 and Annex C). Two nominal levels permit exploratory fits; sequence acceptance is assessed separately. Conditional intervals describe the fitted mean curve and do not account for paired-instrument dependence or overall measurement uncertainty. Default tables show configuration, direction, and fields with existing ISO symbol metadata; full diagnostic views remain available.
 
-See the [`FitResults`](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door-Analysis/reference/itba_infiltration_calcs/data/iso9972/models/#itba_infiltration_calcs.data.iso9972.models.FitResults) DataFrame model for field definitions.
+See the [`FitResults`](https://neu-able-lab.github.io/bsas-residential-air-permeability-study/reference/itba_infiltration_calcs/data/iso9972/models/#itba_infiltration_calcs.data.iso9972.models.FitResults) DataFrame model for field definitions.
 
 
 | Title | Variable | Symbol | Units | Description |
@@ -827,7 +827,7 @@ See the [`FitResults`](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door-A
 
 Fit results are extended with standard-condition leakage quantities (ISO 9972:2015, §§6.2–6.3). Defaults evaluate leakage at 50 Pa and effective leakage area at 10 Pa. Tables show the new symbol-bearing outputs with configuration and direction; captions identify reference pressures.
 
-See the [`LeakageResults`](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door-Analysis/reference/itba_infiltration_calcs/data/iso9972/models/#itba_infiltration_calcs.data.iso9972.models.LeakageResults) DataFrame model for field definitions.
+See the [`LeakageResults`](https://neu-able-lab.github.io/bsas-residential-air-permeability-study/reference/itba_infiltration_calcs/data/iso9972/models/#itba_infiltration_calcs.data.iso9972.models.LeakageResults) DataFrame model for field definitions.
 
 
 | Title | Variable | Symbol | Units | Description |
@@ -897,7 +897,7 @@ Corrected observations are extended with predicted flow, log residuals, relative
 
 Each home and configuration has a dropdown view containing paired log flow residual and relative flow residual plots against induced pressure. dropdown view titles match the building metadata.
 
-See the [`FittedMeasurements`](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door-Analysis/reference/itba_infiltration_calcs/data/iso9972/models/#itba_infiltration_calcs.data.iso9972.models.FittedMeasurements) DataFrame model for field definitions.
+See the [`FittedMeasurements`](https://neu-able-lab.github.io/bsas-residential-air-permeability-study/reference/itba_infiltration_calcs/data/iso9972/models/#itba_infiltration_calcs.data.iso9972.models.FittedMeasurements) DataFrame model for field definitions.
 
 
 | Title | Variable | Symbol | Units | Description |

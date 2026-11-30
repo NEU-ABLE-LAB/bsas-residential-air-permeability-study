@@ -117,4 +117,4 @@ GitHub's automatic token with `contents: read`; deployment additionally needs
 is required.
 
 The site is published at the
-[project documentation root](https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door-Analysis/).
+[project documentation root](https://neu-able-lab.github.io/bsas-residential-air-permeability-study/).

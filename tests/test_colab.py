@@ -115,7 +115,7 @@ def test_notebook_installs_into_kernel_before_configuration(
     assert command[:4] == [sys.executable, "-m", "pip", "install"]
     assert command[-1] == (
         "git+https://github.com/NEU-ABLE-LAB/"
-        "2026-11-ITBA-Blower-Door-Analysis.git@main"
+        "bsas-residential-air-permeability-study.git@main"
     )
     assert [call[0] for call in events.mock_calls] == ["install", "configure"]
 

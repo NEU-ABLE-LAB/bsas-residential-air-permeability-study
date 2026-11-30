@@ -1,9 +1,9 @@
 [project]
 site_name = "Buenos Aires Residential Building Air-Permeability Study"
 site_description = "Residential air-permeability results, blower-door methods, and reproducible analysis for Buenos Aires."
-site_url = "https://neu-able-lab.github.io/2026-11-ITBA-Blower-Door-Analysis/"
-repo_url = "https://github.com/NEU-ABLE-LAB/2026-11-ITBA-Blower-Door-Analysis"
-repo_name = "NEU-ABLE-LAB/2026-11-ITBA-Blower-Door-Analysis"
+site_url = "https://neu-able-lab.github.io/bsas-residential-air-permeability-study/"
+repo_url = "https://github.com/NEU-ABLE-LAB/bsas-residential-air-permeability-study"
+repo_name = "NEU-ABLE-LAB/bsas-residential-air-permeability-study"
 docs_dir = "docs"
 site_dir = "site"
 extra_javascript = [
