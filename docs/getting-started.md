@@ -136,10 +136,9 @@ label on the `Building Geometry` row. For example, use `Sunroom closed` and
 Leading/trailing whitespace is removed; spelling and case must agree.
 `Sunroom open` does not match `Sunroom opened`.
 
-No mapping table is required or used. An unmatched scenario stops loading with
+An unmatched scenario stops loading with
 an error listing the available geometry names. Duplicate or missing geometry
-headers are also rejected. Old cached aliases connecting different names must
-be refreshed from Sheets after the source names have been corrected.
+headers are also rejected.
 
 Use `Baseline` in `Scenario` for zero-flow observations shared by all
 configurations in that building. These observations need no geometry.
@@ -160,16 +159,7 @@ URL between `/d/` and `/edit`.
 `raw/metadata.csv` contains one row per configuration, indexed in Python by
 `(id, bldg_config)`. `geometry_label` identifies its selected geometry and
 `geometry_count` records the number of source geometry sets. For multiple sets,
-`bldg_config` and `geometry_label` must agree. Unused geometry definitions may
-remain in metadata. Test conditions must agree within each building.
-Old single-row caches can be expanded from their measurement scenarios with:
-
-```shell
-uv run python -m itba_infiltration_calcs.data.gsheets.sanitize_cache
-```
-
-Migration repeats existing geometry; refresh from Sheets to obtain additional
-geometry sets that were never cached.
+`bldg_config` and `geometry_label` must agree. 
 
 The notebook's configuration cell contains:
 
