@@ -12,7 +12,7 @@ ts,target_pr,bldg_config,fan_range_real,fan_range_dm32,dm32_pr_a,dm32_flow,testo
 2026-11-25T09:53:00,A 0 Pa initial baseline,Baseline,C8,C8,-0.1,,,-0.1
 2026-11-25T09:54:00,A 0 Pa initial baseline,Baseline,C8,C8,-0.3,,,-0.2
 2026-11-25T10:04:00,,,,,-2.3,1435.0,,-0.1
-2026-11-25T10:09:00,B 10 Pa depr up,depressurization with unknown vent tape,B,C8,-7.9,1418.0,,292.9
+2026-11-25T10:09:00,,,,,-7.9,1418.0,,292.9
 2026-11-25T10:34:00,B 10 Pa depr up,depressurization with unknown vent tape,B,C8,-9.4,817.0,,104.4
 2026-11-25T10:35:00,B 10 Pa depr up,depressurization with unknown vent tape,B,C8,-10.2,821.7,,106.1
 2026-11-25T10:35:00,B 10 Pa depr up,depressurization with unknown vent tape,B,C8,-10.2,821.7,,105.0
