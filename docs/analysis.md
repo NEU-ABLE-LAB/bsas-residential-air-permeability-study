@@ -50,7 +50,7 @@ See the [`TestMetadata`](https://neu-able-lab.github.io/bsas-residential-air-per
 {
   "version_major": 2,
   "version_minor": 0,
-  "model_id": "f98ab8c07a9d41fe8e4511b1ec26e1ea"
+  "model_id": "9d4373eb91c94e018e099257375ed0c6"
 }
 </script>
 </div>
@@ -90,7 +90,7 @@ See the [`TestMetadata`](https://neu-able-lab.github.io/bsas-residential-air-per
 {
   "version_major": 2,
   "version_minor": 0,
-  "model_id": "560ab453fdbe4f88888c344d09ae56b6"
+  "model_id": "798013c0b20f48198e9a0ca62b007659"
 }
 </script>
 </div>
@@ -124,7 +124,7 @@ See the [`TestData`](https://neu-able-lab.github.io/bsas-residential-air-permeab
 {
   "version_major": 2,
   "version_minor": 0,
-  "model_id": "2156842779904b29b011eccfa417d965"
+  "model_id": "b63a1d9e9a0944ae9734f0d9ad58c44d"
 }
 </script>
 </div>
@@ -158,7 +158,7 @@ See the [`CorrectedTestData`](https://neu-able-lab.github.io/bsas-residential-ai
 {
   "version_major": 2,
   "version_minor": 0,
-  "model_id": "3e93bb779f2e4782851ae4fc07ef6e7f"
+  "model_id": "24f3b774237047d0b438cec5649b9cbe"
 }
 </script>
 </div>
@@ -171,7 +171,7 @@ See the [`CorrectedTestData`](https://neu-able-lab.github.io/bsas-residential-ai
 
 
 <!--| quarto-html-table-processing: none -->
-<table id="itables_dfa0bace_6a9d_4329_bbee_a2b6a5fcea80" hidden="hidden">
+<table id="itables_2deb41c4_1606_4275_977e_1be630e69f98" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href=https://itables.org/><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -270,7 +270,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
     </tr>
   </tbody>
 </table>
-<div id="itables_dfa0bace_6a9d_4329_bbee_a2b6a5fcea80_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_2deb41c4_1606_4275_977e_1be630e69f98_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href=https://itables.org/fallbacks/static_preview.html title="ITables v2.9.2 static preview">ⓘ</a></sup>Category</th>
       <th style="border:1px solid #ddd;padding:8px">1lxT</th>
       <th style="border:1px solid #ddd;padding:8px">13Be</th>
@@ -278,12 +278,12 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
     </tr></thead><tbody>
 <tr><td style="border:1px solid #ddd;padding:8px">No error</td><td style="border:1px solid #ddd;padding:8px">153</td><td style="border:1px solid #ddd;padding:8px">157</td><td style="border:1px solid #ddd;padding:8px">187</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">Not applicable</td><td style="border:1px solid #ddd;padding:8px">17</td><td style="border:1px solid #ddd;padding:8px">29</td><td style="border:1px solid #ddd;padding:8px">11</td></tr>
-</tbody></table></div><script>document.getElementById("itables_dfa0bace_6a9d_4329_bbee_a2b6a5fcea80")?.removeAttribute("hidden");document.getElementById("itables_dfa0bace_6a9d_4329_bbee_a2b6a5fcea80_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_2deb41c4_1606_4275_977e_1be630e69f98")?.removeAttribute("hidden");document.getElementById("itables_2deb41c4_1606_4275_977e_1be630e69f98_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_dfa0bace_6a9d_4329_bbee_a2b6a5fcea80:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_2deb41c4_1606_4275_977e_1be630e69f98:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -332,7 +332,7 @@ See the [`TestoFlowData`](https://neu-able-lab.github.io/bsas-residential-air-pe
 {
   "version_major": 2,
   "version_minor": 0,
-  "model_id": "94f96b56011b45cda4c4ad988dd7e7a4"
+  "model_id": "da62d5df03fe4c2a9ba11619c0f783d7"
 }
 </script>
 </div>
@@ -345,7 +345,7 @@ See the [`TestoFlowData`](https://neu-able-lab.github.io/bsas-residential-air-pe
 
 
 <!--| quarto-html-table-processing: none -->
-<table id="itables_ec4fea70_c47f_4d0d_a417_5afa75251245" hidden="hidden">
+<table id="itables_73aacf2e_f028_4709_b319_baae3cf509fd" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href=https://itables.org/><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -444,7 +444,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
     </tr>
   </tbody>
 </table>
-<div id="itables_ec4fea70_c47f_4d0d_a417_5afa75251245_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_73aacf2e_f028_4709_b319_baae3cf509fd_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href=https://itables.org/fallbacks/static_preview.html title="ITables v2.9.2 static preview">ⓘ</a></sup>Category</th>
       <th style="border:1px solid #ddd;padding:8px">1lxT</th>
       <th style="border:1px solid #ddd;padding:8px">13Be</th>
@@ -452,12 +452,12 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
     </tr></thead><tbody>
 <tr><td style="border:1px solid #ddd;padding:8px">No error</td><td style="border:1px solid #ddd;padding:8px">46</td><td style="border:1px solid #ddd;padding:8px">157</td><td style="border:1px solid #ddd;padding:8px">187</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">Not applicable</td><td style="border:1px solid #ddd;padding:8px">124</td><td style="border:1px solid #ddd;padding:8px">29</td><td style="border:1px solid #ddd;padding:8px">11</td></tr>
-</tbody></table></div><script>document.getElementById("itables_ec4fea70_c47f_4d0d_a417_5afa75251245")?.removeAttribute("hidden");document.getElementById("itables_ec4fea70_c47f_4d0d_a417_5afa75251245_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody></table></div><script>document.getElementById("itables_73aacf2e_f028_4709_b319_baae3cf509fd")?.removeAttribute("hidden");document.getElementById("itables_73aacf2e_f028_4709_b319_baae3cf509fd_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_ec4fea70_c47f_4d0d_a417_5afa75251245:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_73aacf2e_f028_4709_b319_baae3cf509fd:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -522,7 +522,7 @@ See the [`InstrumentMeasurement`](https://neu-able-lab.github.io/bsas-residentia
 {
   "version_major": 2,
   "version_minor": 0,
-  "model_id": "6fdf257878d64aaba94d701f5b96eb88"
+  "model_id": "804e0b46f59d4efda21a2a9185d36189"
 }
 </script>
 </div>
@@ -562,7 +562,7 @@ See the [`BuildingEnvironment`](https://neu-able-lab.github.io/bsas-residential-
 {
   "version_major": 2,
   "version_minor": 0,
-  "model_id": "aff467e219604eec97fc5034f818f095"
+  "model_id": "80f66bca6e144cf3a70e9fd7cee37324"
 }
 </script>
 </div>
@@ -607,7 +607,7 @@ See the [`BuildingChecks`](https://neu-able-lab.github.io/bsas-residential-air-p
 {
   "version_major": 2,
   "version_minor": 0,
-  "model_id": "7d37f3e9f7374e5aba8266cc87c82fda"
+  "model_id": "c5e04f2d27ab41cdaafa554f3af0eb15"
 }
 </script>
 </div>
@@ -646,7 +646,7 @@ See the [`CheckedMeasurements`](https://neu-able-lab.github.io/bsas-residential-
 {
   "version_major": 2,
   "version_minor": 0,
-  "model_id": "8b7ac9acffb4418d9abb08a8ce6d3f7b"
+  "model_id": "ae7774b6819e49f9b560f5f31d1cf3f6"
 }
 </script>
 </div>
@@ -715,7 +715,7 @@ See the [`CorrectedMeasurements`](https://neu-able-lab.github.io/bsas-residentia
 {
   "version_major": 2,
   "version_minor": 0,
-  "model_id": "edcc3ead9901454d99590708c18ea5f5"
+  "model_id": "c953d3704696400e8023f6fecbc2eb53"
 }
 </script>
 </div>
@@ -796,7 +796,7 @@ See the [`FitResults`](https://neu-able-lab.github.io/bsas-residential-air-perme
 {
   "version_major": 2,
   "version_minor": 0,
-  "model_id": "e7f53a68340947dab61476aaa8b619dd"
+  "model_id": "09c2cf82014b4a08aa34f2e090519580"
 }
 </script>
 </div>
@@ -835,7 +835,7 @@ See the [`LeakageResults`](https://neu-able-lab.github.io/bsas-residential-air-p
 {
   "version_major": 2,
   "version_minor": 1,
-  "model_id": "d98864a0cd464b50859b5522bab17823"
+  "model_id": "4cee76f1ce5240fd83f4c622d3bb7d36"
 }
 </script>
 </div>
@@ -864,7 +864,7 @@ Warning: building 1eUT, configuration Baseline: no usable envelope flows.
 {
   "version_major": 2,
   "version_minor": 0,
-  "model_id": "33bf606d832b4c56a1cea41dc244a678"
+  "model_id": "ff4d1f06fc154923a013cff8f6eee154"
 }
 </script>
 </div>
@@ -896,7 +896,7 @@ See the [`FittedMeasurements`](https://neu-able-lab.github.io/bsas-residential-a
 {
   "version_major": 2,
   "version_minor": 0,
-  "model_id": "08e04824745d4152b43beebf3e26ecff"
+  "model_id": "0859de80e7b74adabe87fd040d58fd28"
 }
 </script>
 </div>
@@ -909,7 +909,7 @@ See the [`FittedMeasurements`](https://neu-able-lab.github.io/bsas-residential-a
 
 
 <!--| quarto-html-table-processing: none -->
-<table id="itables_338cbc73_b76d_4ebe_8b6e_af51b50fba6d" hidden="hidden">
+<table id="itables_0a6109b5_2e5e_4c08_bbda_1551c37bf19d" hidden="hidden">
   <tbody>
     <tr>
       <td style="vertical-align:middle; text-align:left"><a href=https://itables.org/><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -1008,7 +1008,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
     </tr>
   </tbody>
 </table>
-<div id="itables_338cbc73_b76d_4ebe_8b6e_af51b50fba6d_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+<div id="itables_0a6109b5_2e5e_4c08_bbda_1551c37bf19d_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href=https://itables.org/fallbacks/static_preview.html title="ITables v2.9.2 static preview">ⓘ</a></sup>Variable</th>
       <th style="border:1px solid #ddd;padding:8px">Instrument</th>
       <th style="border:1px solid #ddd;padding:8px">Category</th>
@@ -1026,12 +1026,12 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 <tr><td style="border:1px solid #ddd;padding:8px">fit_diagnostic_reason</td><td style="border:1px solid #ddd;padding:8px">testo</td><td style="border:1px solid #ddd;padding:8px">labelled baseline</td><td style="border:1px solid #ddd;padding:8px">0</td><td style="border:1px solid #ddd;padding:8px">24</td><td style="border:1px solid #ddd;padding:8px">10</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">used_in_fit</td><td style="border:1px solid #ddd;padding:8px">dm32</td><td style="border:1px solid #ddd;padding:8px">(missing)</td><td style="border:1px solid #ddd;padding:8px">0</td><td style="border:1px solid #ddd;padding:8px">0</td><td style="border:1px solid #ddd;padding:8px">0</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">used_in_fit</td><td style="border:1px solid #ddd;padding:8px">dm32</td><td style="border:1px solid #ddd;padding:8px">False</td><td style="border:1px solid #ddd;padding:8px">11</td><td style="border:1px solid #ddd;padding:8px">62</td><td style="border:1px solid #ddd;padding:8px">11</td></tr>
-</tbody><tfoot><tr><td colspan="6" style="border:none;padding:8px;text-align:center">(4 more rows not shown)</td></tr></tfoot></table></div><script>document.getElementById("itables_338cbc73_b76d_4ebe_8b6e_af51b50fba6d")?.removeAttribute("hidden");document.getElementById("itables_338cbc73_b76d_4ebe_8b6e_af51b50fba6d_fallback")?.setAttribute("hidden", "hidden");</script>
+</tbody><tfoot><tr><td colspan="6" style="border:none;padding:8px;text-align:center">(4 more rows not shown)</td></tr></tfoot></table></div><script>document.getElementById("itables_0a6109b5_2e5e_4c08_bbda_1551c37bf19d")?.removeAttribute("hidden");document.getElementById("itables_0a6109b5_2e5e_4c08_bbda_1551c37bf19d_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_338cbc73_b76d_4ebe_8b6e_af51b50fba6d:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_0a6109b5_2e5e_4c08_bbda_1551c37bf19d:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -1057,7 +1057,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 {
   "version_major": 2,
   "version_minor": 0,
-  "model_id": "132fd5e824f0421db4257e3f792c99d9"
+  "model_id": "e43312bd5cf844488d6395cbfe4e06bf"
 }
 </script>
 </div>
@@ -1069,7 +1069,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 <script type="application/vnd.jupyter.widget-state+json">
 {
   "state": {
-    "68a5b17f25ac4169acc45ea277562e14": {
+    "f486984a26f14c24a30de6c9d27f3040": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -1122,7 +1122,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "5dc0272c159f415b922cf9d088f4de5b": {
+    "d7f524ce409541f7a46e283fd166c897": {
       "model_name": "DescriptionStyleModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -1137,7 +1137,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "description_width": "initial"
       }
     },
-    "336a6278033a4430a5751f425f07cf7d": {
+    "f086875aef3c4592b1356355de7c4455": {
       "model_name": "DropdownModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -1165,13 +1165,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "description_allow_html": false,
         "disabled": false,
         "index": 0,
-        "layout": "IPY_MODEL_68a5b17f25ac4169acc45ea277562e14",
-        "style": "IPY_MODEL_5dc0272c159f415b922cf9d088f4de5b",
+        "layout": "IPY_MODEL_f486984a26f14c24a30de6c9d27f3040",
+        "style": "IPY_MODEL_d7f524ce409541f7a46e283fd166c897",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "cdcc55e21bf54f64bbc422baca497f68": {
+    "fa185a75d1ff4c4fa76643255258c709": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -1224,7 +1224,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "71cd9c6f1c864dd39dbb6b10fae98b5a": {
+    "c9c8009202fb4ec0b44b8b403634fc2c": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -1262,13 +1262,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_cdcc55e21bf54f64bbc422baca497f68",
+        "layout": "IPY_MODEL_fa185a75d1ff4c4fa76643255258c709",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "e3a8799f3cb84ddf98c4bfc52fb74bee": {
+    "5080230f8825483eb3ef87cd30b7216b": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -1321,7 +1321,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "59f77d57ac454939948459f4063ed251": {
+    "ff7a295ff62340e08565201986373dd5": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -1359,13 +1359,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_e3a8799f3cb84ddf98c4bfc52fb74bee",
+        "layout": "IPY_MODEL_5080230f8825483eb3ef87cd30b7216b",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "a34e745481014619a74b6da82c1d9618": {
+    "12697d9890d244ccab9c5a01e69bccf3": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -1418,7 +1418,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "fc76df858ac949bc972e14b1e0206ac8": {
+    "61936287be8c4ddfa788e048b1e16781": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -1456,13 +1456,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_a34e745481014619a74b6da82c1d9618",
+        "layout": "IPY_MODEL_12697d9890d244ccab9c5a01e69bccf3",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "e0ae16938b004271a3f65380009e20d1": {
+    "597d474be7704f859f62514ca7e1f020": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -1515,7 +1515,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "a98a6d66a5b441f6a24fd9b9b2a1b473": {
+    "7d0bb67f781649378edf1098b7479da8": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -1553,13 +1553,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_e0ae16938b004271a3f65380009e20d1",
+        "layout": "IPY_MODEL_597d474be7704f859f62514ca7e1f020",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "3bf086cd05ab42738b2388b5ee45b867": {
+    "cc43854e8f7446e7a1af99d94de9f6c7": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -1612,7 +1612,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "0bd816acf73048629c86d8b05f9e5fff": {
+    "422a1b6d00cf4342b813705d8bd9d56b": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -1650,13 +1650,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_3bf086cd05ab42738b2388b5ee45b867",
+        "layout": "IPY_MODEL_cc43854e8f7446e7a1af99d94de9f6c7",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "e81e4c7132e045b09265e2a42c59b0ef": {
+    "9529f0d342ef461790b36108c3117ad2": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -1709,7 +1709,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "a5653cabd62647b590bb33c64516c460": {
+    "d56f19c2fe554b208bb6b2cf3d7ef0fe": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -1747,13 +1747,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_e81e4c7132e045b09265e2a42c59b0ef",
+        "layout": "IPY_MODEL_9529f0d342ef461790b36108c3117ad2",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "bfd5ba24c39a4e4386ad1556c548d97a": {
+    "46a59201e34e4236a8b93134f5594cce": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -1806,7 +1806,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "79ff25548c154f69ba6d29daa9632f7f": {
+    "1839b2bf895649fb823673674211163d": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -1844,13 +1844,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_bfd5ba24c39a4e4386ad1556c548d97a",
+        "layout": "IPY_MODEL_46a59201e34e4236a8b93134f5594cce",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "674efb94fef7410c9fbfabc1ca5ee5ca": {
+    "c0b6b5eac05248738abe17684377322f": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -1903,7 +1903,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "81b1260702d248409c90e9619f251594": {
+    "9efba1204e0b4dd9bbce7f2e7b4fa894": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -1941,13 +1941,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_674efb94fef7410c9fbfabc1ca5ee5ca",
+        "layout": "IPY_MODEL_c0b6b5eac05248738abe17684377322f",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "585fb33660ef413da1b22eaa6bd13e18": {
+    "3aebe8c6747046d4be68dc20f73adb0b": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -2000,7 +2000,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "8acb03b32b4d4637a83343bf7440dceb": {
+    "d5d955c316ff4cf4922e370816589712": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -2038,13 +2038,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_585fb33660ef413da1b22eaa6bd13e18",
+        "layout": "IPY_MODEL_3aebe8c6747046d4be68dc20f73adb0b",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "e0e4fcc0ac784990a359c3b126b36588": {
+    "3f6df816b88a48eea7451a99a2e10d6e": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -2097,7 +2097,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "27ed550ffea445a3a689f8660765af3e": {
+    "80153c022379470c8b43482b8477d45e": {
       "model_name": "StackModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -2112,17 +2112,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "StackView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_71cd9c6f1c864dd39dbb6b10fae98b5a",
-          "IPY_MODEL_59f77d57ac454939948459f4063ed251",
-          "IPY_MODEL_fc76df858ac949bc972e14b1e0206ac8",
-          "IPY_MODEL_a98a6d66a5b441f6a24fd9b9b2a1b473",
-          "IPY_MODEL_0bd816acf73048629c86d8b05f9e5fff",
-          "IPY_MODEL_a5653cabd62647b590bb33c64516c460",
-          "IPY_MODEL_79ff25548c154f69ba6d29daa9632f7f",
-          "IPY_MODEL_81b1260702d248409c90e9619f251594",
-          "IPY_MODEL_8acb03b32b4d4637a83343bf7440dceb"
+          "IPY_MODEL_c9c8009202fb4ec0b44b8b403634fc2c",
+          "IPY_MODEL_ff7a295ff62340e08565201986373dd5",
+          "IPY_MODEL_61936287be8c4ddfa788e048b1e16781",
+          "IPY_MODEL_7d0bb67f781649378edf1098b7479da8",
+          "IPY_MODEL_422a1b6d00cf4342b813705d8bd9d56b",
+          "IPY_MODEL_d56f19c2fe554b208bb6b2cf3d7ef0fe",
+          "IPY_MODEL_1839b2bf895649fb823673674211163d",
+          "IPY_MODEL_9efba1204e0b4dd9bbce7f2e7b4fa894",
+          "IPY_MODEL_d5d955c316ff4cf4922e370816589712"
         ],
-        "layout": "IPY_MODEL_e0e4fcc0ac784990a359c3b126b36588",
+        "layout": "IPY_MODEL_3f6df816b88a48eea7451a99a2e10d6e",
         "selected_index": 0,
         "tabbable": null,
         "titles": [
@@ -2139,7 +2139,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "tooltip": null
       }
     },
-    "3f513748338140d8ad386f2636576b90": {
+    "649fb1b35b16492ea63873d6a8178254": {
       "model_name": "DirectionalLinkModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -2152,16 +2152,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_module_version": "2.0.0",
         "_view_name": null,
         "source": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
           "index"
         ],
         "target": [
-          "IPY_MODEL_27ed550ffea445a3a689f8660765af3e",
+          "IPY_MODEL_80153c022379470c8b43482b8477d45e",
           "selected_index"
         ]
       }
     },
-    "562235ef5cd448dd9c242f846382fc9f": {
+    "31bc1014ff38425096d82b33089772e7": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -2214,7 +2214,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "f98ab8c07a9d41fe8e4511b1ec26e1ea": {
+    "9d4373eb91c94e018e099257375ed0c6": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -2229,15 +2229,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
-          "IPY_MODEL_27ed550ffea445a3a689f8660765af3e"
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
+          "IPY_MODEL_80153c022379470c8b43482b8477d45e"
         ],
-        "layout": "IPY_MODEL_562235ef5cd448dd9c242f846382fc9f",
+        "layout": "IPY_MODEL_31bc1014ff38425096d82b33089772e7",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "d0c7ddd1d427439aa9ae8efdb17f871f": {
+    "a2330561fbd34f309e54971bd43be005": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -2290,7 +2290,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "dccbfad192664b90b90db5bd5aa52822": {
+    "e40063d7cd9646d0a8b669f5fe758226": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -2328,13 +2328,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_d0c7ddd1d427439aa9ae8efdb17f871f",
+        "layout": "IPY_MODEL_a2330561fbd34f309e54971bd43be005",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "cf4d0579b46947b9a6fdaee56dd7bb9e": {
+    "1b1188721b944c368d197e6a81f234b4": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -2387,7 +2387,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "23cf274ea60c417c82a8094722aa3648": {
+    "c56eaccb0b3643b3b29d9e244a579660": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -2425,13 +2425,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_cf4d0579b46947b9a6fdaee56dd7bb9e",
+        "layout": "IPY_MODEL_1b1188721b944c368d197e6a81f234b4",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "80c94ffa0f184bb5aff6f139adc4006d": {
+    "7d31f529572f493bb646695ffe3b5ffe": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -2484,7 +2484,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "9a601edae7de46ea96cf1ceebb02138c": {
+    "85689bc6f7084aa18fe6a946e8f368c6": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -2522,13 +2522,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_80c94ffa0f184bb5aff6f139adc4006d",
+        "layout": "IPY_MODEL_7d31f529572f493bb646695ffe3b5ffe",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "1a15c4c5096f4dd89f93a9d85de2587e": {
+    "2afa2d5b5afe47d68ce2f4dec5cf9102": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -2581,7 +2581,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "9660b41a9e3a42078912a29fe5196698": {
+    "d52160d29113401fb5967e93d2443490": {
       "model_name": "StackModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -2596,17 +2596,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "StackView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_dccbfad192664b90b90db5bd5aa52822",
-          "IPY_MODEL_23cf274ea60c417c82a8094722aa3648",
-          "IPY_MODEL_23cf274ea60c417c82a8094722aa3648",
-          "IPY_MODEL_23cf274ea60c417c82a8094722aa3648",
-          "IPY_MODEL_23cf274ea60c417c82a8094722aa3648",
-          "IPY_MODEL_23cf274ea60c417c82a8094722aa3648",
-          "IPY_MODEL_23cf274ea60c417c82a8094722aa3648",
-          "IPY_MODEL_9a601edae7de46ea96cf1ceebb02138c",
-          "IPY_MODEL_9a601edae7de46ea96cf1ceebb02138c"
+          "IPY_MODEL_e40063d7cd9646d0a8b669f5fe758226",
+          "IPY_MODEL_c56eaccb0b3643b3b29d9e244a579660",
+          "IPY_MODEL_c56eaccb0b3643b3b29d9e244a579660",
+          "IPY_MODEL_c56eaccb0b3643b3b29d9e244a579660",
+          "IPY_MODEL_c56eaccb0b3643b3b29d9e244a579660",
+          "IPY_MODEL_c56eaccb0b3643b3b29d9e244a579660",
+          "IPY_MODEL_c56eaccb0b3643b3b29d9e244a579660",
+          "IPY_MODEL_85689bc6f7084aa18fe6a946e8f368c6",
+          "IPY_MODEL_85689bc6f7084aa18fe6a946e8f368c6"
         ],
-        "layout": "IPY_MODEL_1a15c4c5096f4dd89f93a9d85de2587e",
+        "layout": "IPY_MODEL_2afa2d5b5afe47d68ce2f4dec5cf9102",
         "selected_index": 0,
         "tabbable": null,
         "titles": [
@@ -2623,7 +2623,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "tooltip": null
       }
     },
-    "4fe0b35c49f249f09fb896635fe834b1": {
+    "de192e7f4dc74cfc8d91eb7955f2765c": {
       "model_name": "DirectionalLinkModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -2636,16 +2636,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_module_version": "2.0.0",
         "_view_name": null,
         "source": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
           "index"
         ],
         "target": [
-          "IPY_MODEL_9660b41a9e3a42078912a29fe5196698",
+          "IPY_MODEL_d52160d29113401fb5967e93d2443490",
           "selected_index"
         ]
       }
     },
-    "16d44f0e89eb41ada7d666c2bd8dd095": {
+    "3ec997a04ca44b15aaf30fc1542c6969": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -2698,7 +2698,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "560ab453fdbe4f88888c344d09ae56b6": {
+    "798013c0b20f48198e9a0ca62b007659": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -2713,15 +2713,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
-          "IPY_MODEL_9660b41a9e3a42078912a29fe5196698"
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
+          "IPY_MODEL_d52160d29113401fb5967e93d2443490"
         ],
-        "layout": "IPY_MODEL_16d44f0e89eb41ada7d666c2bd8dd095",
+        "layout": "IPY_MODEL_3ec997a04ca44b15aaf30fc1542c6969",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "b4ae255cf9f34c7aa23348184305984d": {
+    "8a826a308f8a4e6cb046b340e3f573e4": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -2774,7 +2774,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "624eb444b827479996ecbf5615b8a803": {
+    "092933235c4d4a75931ca0a29ec9528b": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -2789,8 +2789,8 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
             "bottomStart": "info",
             "bottomEnd": "paging"
           },
-          "order": [],
           "text_in_header_can_be_selected": true,
+          "order": [],
           "table_html": "\u003ctable>\u003cthead>\n    \u003ctr style=\"text-align: right;\">\n      \n      \u003cth>ts\u003c/th>\n      \u003cth>target_pr\u003c/th>\n      \u003cth>bldg_config\u003c/th>\n      \u003cth>fan_range_real\u003c/th>\n      \u003cth>fan_range_dm32\u003c/th>\n      \u003cth>dm32_pr_a\u003c/th>\n      \u003cth>dm32_flow\u003c/th>\n      \u003cth>testo_pr_a\u003c/th>\n      \u003cth>testo_pr_b\u003c/th>\n    \u003c/tr>\n  \u003c/thead>\u003c/table>",
           "data_json": "[[\"2026-11-17 09:42:00\", \"A 0 Pa Baseline without fan cover\", \"Standard\", 4, 4, [\"0.1\", 0.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:42:30\", \"A 0 Pa Baseline without fan cover\", \"Standard\", 4, 4, [\"0.0\", 0.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:43:00\", \"A 0 Pa Baseline without fan cover\", \"Standard\", 4, 4, [\"0.3\", 0.3], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:43:30\", \"A 0 Pa Baseline without fan cover\", \"Standard\", 4, 4, [\"0.1\", 0.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:44:00\", \"A 0 Pa Baseline without fan cover\", \"Standard\", 4, 4, [\"-0.1\", -0.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:44:30\", \"A 0 Pa Baseline without fan cover\", \"Standard\", 4, 4, [\"0.5\", 0.5], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:45:00\", \"A 0 Pa Baseline without fan cover\", \"Standard\", 4, 4, [\"0.7\", 0.7], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:45:30\", \"A 0 Pa Baseline without fan cover\", \"Standard\", 4, 4, [\"-0.3\", -0.3], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:46:00\", \"A 0 Pa Baseline without fan cover\", \"Standard\", 4, 4, [\"-0.1\", -0.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:46:30\", \"A 0 Pa Baseline without fan cover\", \"Standard\", 4, 4, [\"-0.9\", -0.9], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:47:00\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-10.9\", -10.9], [\"1373.0\", 1373.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:47:30\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-11.9\", -11.9], [\"1371.0\", 1371.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:48:00\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-9.6\", -9.6], [\"1377.0\", 1377.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:48:30\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-10.7\", -10.7], [\"1376.0\", 1376.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:49:00\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-11.1\", -11.1], [\"1377.0\", 1377.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:49:30\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-11.9\", -11.9], [\"1377.0\", 1377.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:50:00\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-11.5\", -11.5], [\"1377.0\", 1377.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:50:30\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-10.4\", -10.4], [\"1374.0\", 1374.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:51:00\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-12.0\", -12.0], [\"1370.0\", 1370.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:51:30\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-12.0\", -12.0], [\"1372.0\", 1372.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:52:00\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-19.0\", -19.0], [\"887.6\", 887.6], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:52:30\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-19.4\", -19.4], [\"877.5\", 877.5], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:53:00\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-19.9\", -19.9], [\"879.0\", 879.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:53:30\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-19.9\", -19.9], [\"880.5\", 880.5], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:54:00\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-20.5\", -20.5], [\"878.7\", 878.7], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:54:30\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-22.6\", -22.6], [\"880.0\", 880.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:55:00\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-20.1\", -20.1], [\"869.8\", 869.8], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:55:30\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-20.5\", -20.5], [\"863.0\", 863.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:56:00\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-20.7\", -20.7], [\"849.0\", 849.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:56:30\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-20.9\", -20.9], [\"852.5\", 852.5], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:57:00\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-29.2\", -29.2], [\"1097.0\", 1097.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:57:30\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-28.4\", -28.4], [\"1093.0\", 1093.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:58:00\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-29.4\", -29.4], [\"1101.0\", 1101.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:58:30\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-29.4\", -29.4], [\"1101.0\", 1101.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:59:00\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-28.8\", -28.8], [\"1099.0\", 1099.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 09:59:30\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-28.4\", -28.4], [\"1105.0\", 1105.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:00:00\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-30.5\", -30.5], [\"1109.0\", 1109.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:00:30\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-30.3\", -30.3], [\"1110.0\", 1110.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:01:00\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-30.1\", -30.1], [\"1102.0\", 1102.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:01:30\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-29.9\", -29.9], [\"1109.0\", 1109.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:02:00\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-40.5\", -40.5], [\"800.0\", 800.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:02:30\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-40.3\", -40.3], [\"799.4\", 799.4], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:03:00\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-41.2\", -41.2], [\"799.1\", 799.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:03:30\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-41.0\", -41.0], [\"793.8\", 793.8], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:04:00\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-42.2\", -42.2], [\"796.2\", 796.2], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:04:30\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-42.0\", -42.0], [\"796.2\", 796.2], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:05:00\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-42.0\", -42.0], [\"805.6\", 805.6], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:05:30\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-41.8\", -41.8], [\"803.5\", 803.5], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:06:00\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-41.8\", -41.8], [\"792.3\", 792.3], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:06:30\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-42.7\", -42.7], [\"799.4\", 799.4], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:07:00\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-52.1\", -52.1], [\"899.3\", 899.3], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:07:30\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-51.0\", -51.0], [\"901.4\", 901.4], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:08:00\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-50.6\", -50.6], [\"910.5\", 910.5], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:08:30\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-49.6\", -49.6], [\"909.3\", 909.3], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:09:00\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-51.8\", -51.8], [\"902.9\", 902.9], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:09:30\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-51.0\", -51.0], [\"901.4\", 901.4], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:10:00\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-53.3\", -53.3], [\"905.0\", 905.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:10:30\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-49.6\", -49.6], [\"906.9\", 906.9], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:11:00\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-51.4\", -51.4], [\"907.0\", 907.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:11:30\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-50.6\", -50.6], [\"914.1\", 914.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:11:30\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-57.9\", -57.9], [\"123.0\", 123.0]], [\"2026-11-17 10:12:00\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-49.5\", -49.5], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"123.0\", 123.0]], [\"2026-11-17 10:54:51\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-52.1\", -52.1], [\"902.2\", 902.2], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:54:53\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-51.9\", -51.9], [\"900.7\", 900.7], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:55:14\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-51.9\", -51.9], [\"902.2\", 902.2], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:55:34\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-53.4\", -53.4], [\"907.2\", 907.2], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:55:54\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-52.7\", -52.7], [\"897.2\", 897.2], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:56:14\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-52.7\", -52.7], [\"903.6\", 903.6], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:56:34\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-52.5\", -52.5], [\"905.0\", 905.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:56:54\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-51.8\", -51.8], [\"912.7\", 912.7], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:57:04\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-51.8\", -51.8], [\"901.4\", 901.4], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:57:14\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-52.1\", -52.1], [\"910.7\", 910.7], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:58:27\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-41.6\", -41.6], [\"789.8\", 789.8], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:58:36\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-42.3\", -42.3], [\"776.3\", 776.3], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:58:56\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-39.0\", -39.0], [\"773.6\", 773.6], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:59:16\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-39.7\", -39.7], [\"776.9\", 776.9], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:59:36\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-41.0\", -41.0], [\"772.2\", 772.2], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:59:46\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-41.0\", -41.0], [\"770.6\", 770.6], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 10:59:56\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-42.5\", -42.5], [\"769.9\", 769.9], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:00:16\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-38.6\", -38.6], [\"776.8\", 776.8], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:00:33\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-39.0\", -39.0], [\"779.3\", 779.3], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:00:36\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-39.5\", -39.5], [\"778.5\", 778.5], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:00:56\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-39.3\", -39.3], [\"771.2\", 771.2], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:01:16\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-39.5\", -39.5], [\"767.2\", 767.2], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:01:36\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-40.5\", -40.5], [\"772.1\", 772.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:01:56\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-40.6\", -40.6], [\"770.5\", 770.5], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:02:16\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-40.8\", -40.8], [\"771.4\", 771.4], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:02:36\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-41.0\", -41.0], [\"773.0\", 773.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:02:56\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-40.6\", -40.6], [\"769.7\", 769.7], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:03:16\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-40.5\", -40.5], [\"775.4\", 775.4], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:04:06\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-29.5\", -29.5], [\"651.3\", 651.3], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:04:28\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-29.4\", -29.4], [\"649.4\", 649.4], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:04:48\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-27.7\", -27.7], [\"656.8\", 656.8], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:05:08\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-28.2\", -28.2], [\"649.3\", 649.3], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:05:28\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-28.6\", -28.6], [\"648.4\", 648.4], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:05:48\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-30.1\", -30.1], [\"644.8\", 644.8], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:06:08\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-29.2\", -29.2], [\"648.5\", 648.5], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:06:28\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-29.4\", -29.4], [\"647.6\", 647.6], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:06:48\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-29.9\", -29.9], [\"644.8\", 644.8], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:07:08\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-30.3\", -30.3], [\"643.9\", 643.9], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:07:28\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-29.4\", -29.4], [\"642.8\", 642.8], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:09:38\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-19.9\", -19.9], [\"853.4\", 853.4], [\"NaN\", \"___NaN___\"], [\"106.4\", 106.4]], [\"2026-11-17 11:10:00\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-21.3\", -21.3], [\"857.2\", 857.2], [\"NaN\", \"___NaN___\"], [\"109.2\", 109.2]], [\"2026-11-17 11:10:20\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-20.1\", -20.1], [\"856.3\", 856.3], [\"NaN\", \"___NaN___\"], [\"105.8\", 105.8]], [\"2026-11-17 11:10:40\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-19.9\", -19.9], [\"852.6\", 852.6], [\"NaN\", \"___NaN___\"], [\"107.2\", 107.2]], [\"2026-11-17 11:11:00\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-20.9\", -20.9], [\"852.7\", 852.7], [\"NaN\", \"___NaN___\"], [\"109.2\", 109.2]], [\"2026-11-17 11:11:20\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-20.9\", -20.9], [\"851.2\", 851.2], [\"NaN\", \"___NaN___\"], [\"106.3\", 106.3]], [\"2026-11-17 11:11:40\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-19.9\", -19.9], [\"856.3\", 856.3], [\"NaN\", \"___NaN___\"], [\"107.5\", 107.5]], [\"2026-11-17 11:12:00\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-20.5\", -20.5], [\"851.9\", 851.9], [\"NaN\", \"___NaN___\"], [\"105.5\", 105.5]], [\"2026-11-17 11:12:20\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-20.7\", -20.7], [\"844.5\", 844.5], [\"NaN\", \"___NaN___\"], [\"103.6\", 103.6]], [\"2026-11-17 11:12:40\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-19.6\", -19.6], [\"848.1\", 848.1], [\"NaN\", \"___NaN___\"], [\"106.7\", 106.7]], [\"2026-11-17 11:12:58\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-21.1\", -21.1], [\"851.2\", 851.2], [\"NaN\", \"___NaN___\"], [\"106.9\", 106.9]], [\"2026-11-17 11:13:00\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-20.9\", -20.9], [\"851.2\", 851.2], [\"NaN\", \"___NaN___\"], [\"105.9\", 105.9]], [\"2026-11-17 11:13:20\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-17.5\", -17.5], [\"853.9\", 853.9], [\"NaN\", \"___NaN___\"], [\"108.8\", 108.8]], [\"2026-11-17 11:13:40\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-19.2\", -19.2], [\"847.3\", 847.3], [\"NaN\", \"___NaN___\"], [\"105.3\", 105.3]], [\"2026-11-17 11:14:00\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-20.1\", -20.1], [\"845.9\", 845.9], [\"NaN\", \"___NaN___\"], [\"106.2\", 106.2]], [\"2026-11-17 11:17:28\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"18.6\", 18.6], [\"763.0\", 763.0], [\"NaN\", \"___NaN___\"], [\"99.5\", 99.5]], [\"2026-11-17 11:17:50\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"18.8\", 18.8], [\"752.3\", 752.3], [\"NaN\", \"___NaN___\"], [\"103.4\", 103.4]], [\"2026-11-17 11:18:10\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"18.3\", 18.3], [\"758.1\", 758.1], [\"NaN\", \"___NaN___\"], [\"103.6\", 103.6]], [\"2026-11-17 11:18:29\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"21.1\", 21.1], [\"748.4\", 748.4], [\"NaN\", \"___NaN___\"], [\"104.7\", 104.7]], [\"2026-11-17 11:18:49\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"22.0\", 22.0], [\"759.2\", 759.2], [\"NaN\", \"___NaN___\"], [\"107.8\", 107.8]], [\"2026-11-17 11:19:10\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"19.6\", 19.6], [\"763.1\", 763.1], [\"NaN\", \"___NaN___\"], [\"103.4\", 103.4]], [\"2026-11-17 11:19:29\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"19.2\", 19.2], [\"760.6\", 760.6], [\"NaN\", \"___NaN___\"], [\"104.4\", 104.4]], [\"2026-11-17 11:19:50\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"19.9\", 19.9], [\"768.0\", 768.0], [\"NaN\", \"___NaN___\"], [\"108.3\", 108.3]], [\"2026-11-17 11:20:10\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"19.8\", 19.8], [\"792.8\", 792.8], [\"NaN\", \"___NaN___\"], [\"114.6\", 114.6]], [\"2026-11-17 11:20:29\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"19.8\", 19.8], [\"763.9\", 763.9], [\"NaN\", \"___NaN___\"], [\"105.0\", 105.0]], [\"2026-11-17 11:20:49\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"20.9\", 20.9], [\"763.2\", 763.2], [\"NaN\", \"___NaN___\"], [\"105.4\", 105.4]], [\"2026-11-17 11:21:10\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"21.8\", 21.8], [\"740.1\", 740.1], [\"NaN\", \"___NaN___\"], [\"104.4\", 104.4]], [\"2026-11-17 11:23:24\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"30.1\", 30.1], [\"992.7\", 992.7], [\"NaN\", \"___NaN___\"], [\"175.1\", 175.1]], [\"2026-11-17 11:24:44\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"32.6\", 32.6], [\"1008.0\", 1008.0], [\"NaN\", \"___NaN___\"], [\"186.3\", 186.3]], [\"2026-11-17 11:25:03\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"31.1\", 31.1], [\"1032.0\", 1032.0], [\"NaN\", \"___NaN___\"], [\"185.5\", 185.5]], [\"2026-11-17 11:25:23\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"31.8\", 31.8], [\"1022.0\", 1022.0], [\"NaN\", \"___NaN___\"], [\"185.1\", 185.1]], [\"2026-11-17 11:25:43\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"34.8\", 34.8], [\"994.4\", 994.4], [\"NaN\", \"___NaN___\"], [\"179.6\", 179.6]], [\"2026-11-17 11:26:04\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"33.1\", 33.1], [\"1003.0\", 1003.0], [\"NaN\", \"___NaN___\"], [\"181.5\", 181.5]], [\"2026-11-17 11:26:22\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"32.0\", 32.0], [\"1015.0\", 1015.0], [\"NaN\", \"___NaN___\"], [\"185.4\", 185.4]], [\"2026-11-17 11:26:23\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"32.0\", 32.0], [\"1016.0\", 1016.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:26:43\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"32.7\", 32.7], [\"1001.0\", 1001.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:27:03\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"34.4\", 34.4], [\"1009.0\", 1009.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:27:23\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"32.4\", 32.4], [\"1022.0\", 1022.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:27:43\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"32.6\", 32.6], [\"1024.0\", 1024.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:28:03\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"31.4\", 31.4], [\"1020.0\", 1020.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:28:23\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"31.8\", 31.8], [\"1015.0\", 1015.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:29:32\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"38.0\", 38.0], [\"1151.0\", 1151.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:29:52\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"38.4\", 38.4], [\"1152.0\", 1152.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:30:12\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"39.0\", 39.0], [\"1145.0\", 1145.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:30:32\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"41.8\", 41.8], [\"1148.0\", 1148.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:30:52\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"41.0\", 41.0], [\"1151.0\", 1151.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:31:12\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"40.8\", 40.8], [\"1154.0\", 1154.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:31:13\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"40.8\", 40.8], [\"1154.0\", 1154.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:31:33\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"41.2\", 41.2], [\"1152.0\", 1152.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:31:52\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"39.9\", 39.9], [\"1163.0\", 1163.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:32:12\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"39.1\", 39.1], [\"1172.0\", 1172.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:32:32\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"40.1\", 40.1], [\"1156.0\", 1156.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:32:52\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"39.9\", 39.9], [\"1154.0\", 1154.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:35:55\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"52.7\", 52.7], [\"810.3\", 810.3], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:36:15\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"51.8\", 51.8], [\"811.0\", 811.0], [\"NaN\", \"___NaN___\"], [\"149.6\", 149.6]], [\"2026-11-17 11:36:35\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"53.3\", 53.3], [\"797.1\", 797.1], [\"NaN\", \"___NaN___\"], [\"145.7\", 145.7]], [\"2026-11-17 11:36:54\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"51.9\", 51.9], [\"799.3\", 799.3], [\"NaN\", \"___NaN___\"], [\"145.4\", 145.4]], [\"2026-11-17 11:37:14\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"51.8\", 51.8], [\"801.7\", 801.7], [\"NaN\", \"___NaN___\"], [\"143.1\", 143.1]], [\"2026-11-17 11:37:35\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"51.2\", 51.2], [\"790.6\", 790.6], [\"NaN\", \"___NaN___\"], [\"144.5\", 144.5]], [\"2026-11-17 11:37:55\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"51.6\", 51.6], [\"798.5\", 798.5], [\"NaN\", \"___NaN___\"], [\"144.7\", 144.7]], [\"2026-11-17 11:38:15\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"50.6\", 50.6], [\"797.7\", 797.7], [\"NaN\", \"___NaN___\"], [\"143.1\", 143.1]], [\"2026-11-17 11:38:34\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"51.4\", 51.4], [\"804.0\", 804.0], [\"NaN\", \"___NaN___\"], [\"144.9\", 144.9]], [\"2026-11-17 11:38:55\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"51.9\", 51.9], [\"803.3\", 803.3], [\"NaN\", \"___NaN___\"], [\"147.2\", 147.2]], [\"2026-11-17 11:39:14\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"51.6\", 51.6], [\"801.7\", 801.7], [\"NaN\", \"___NaN___\"], [\"144.7\", 144.7]], [\"2026-11-17 10:58:19\", \"&lt;NA&gt;\", \"&lt;NA&gt;\", 0, 4, [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:07:34\", \"&lt;NA&gt;\", \"&lt;NA&gt;\", 0, 4, [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:07:58\", \"&lt;NA&gt;\", \"&lt;NA&gt;\", 0, 4, [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:15:00\", \"&lt;NA&gt;\", \"&lt;NA&gt;\", 0, 4, [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-17 11:33:46\", \"&lt;NA&gt;\", \"&lt;NA&gt;\", 0, 4, [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]]]",
           "columnDefs": [
@@ -2841,13 +2841,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_b4ae255cf9f34c7aa23348184305984d",
+        "layout": "IPY_MODEL_8a826a308f8a4e6cb046b340e3f573e4",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "fbfa277c203041a586f0c3dead4354e8": {
+    "5d1c9191d0ea412e815e5e5042121c80": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -2900,7 +2900,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "59d0a6f9329244a297e738f8b4a77ee3": {
+    "e4cbb15b4f4f437ba37d57a8790081ea": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -2915,8 +2915,8 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
             "bottomStart": "info",
             "bottomEnd": "paging"
           },
-          "order": [],
           "text_in_header_can_be_selected": true,
+          "order": [],
           "table_html": "\u003ctable>\u003cthead>\n    \u003ctr style=\"text-align: right;\">\n      \n      \u003cth>ts\u003c/th>\n      \u003cth>target_pr\u003c/th>\n      \u003cth>bldg_config\u003c/th>\n      \u003cth>fan_range_real\u003c/th>\n      \u003cth>fan_range_dm32\u003c/th>\n      \u003cth>dm32_pr_a\u003c/th>\n      \u003cth>dm32_flow\u003c/th>\n      \u003cth>testo_pr_a\u003c/th>\n      \u003cth>testo_pr_b\u003c/th>\n    \u003c/tr>\n  \u003c/thead>\u003c/table>",
           "data_json": "[[\"2026-11-19 13:48:54\", \"&lt;NA&gt;\", \"&lt;NA&gt;\", 0, 0, [\"-0.1\", -0.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-19 14:35:41\", \"A 0 Pa Baseline without fan cover\", \"Closet closed\", 0, 0, [\"0.1\", 0.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"0.3\", 0.3]], [\"2026-11-19 14:36:01\", \"A 0 Pa Baseline without fan cover\", \"Closet closed\", 0, 0, [\"0.1\", 0.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.1\", -0.1]], [\"2026-11-19 14:36:21\", \"A 0 Pa Baseline without fan cover\", \"Closet closed\", 0, 0, [\"-0.1\", -0.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.1\", -0.1]], [\"2026-11-19 14:36:40\", \"A 0 Pa Baseline without fan cover\", \"Closet closed\", 0, 0, [\"0.0\", 0.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.2\", -0.2]], [\"2026-11-19 14:36:51\", \"A 0 Pa Baseline without fan cover\", \"Closet closed\", 0, 0, [\"0.0\", 0.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"0.5\", 0.5]], [\"2026-11-19 14:36:51\", \"A 0 Pa Baseline without fan cover\", \"Closet closed\", 0, 0, [\"0.0\", 0.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"0.8\", 0.8]], [\"2026-11-19 14:37:03\", \"A 0 Pa Baseline without fan cover\", \"Closet closed\", 0, 0, [\"0.0\", 0.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.3\", -0.3]], [\"2026-11-19 14:37:20\", \"A 0 Pa Baseline without fan cover\", \"Closet closed\", 0, 0, [\"0.0\", 0.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"0.0\", 0.0]], [\"2026-11-19 14:37:41\", \"A 0 Pa Baseline without fan cover\", \"Closet closed\", 0, 0, [\"-0.1\", -0.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.1\", -0.1]], [\"2026-11-19 14:38:01\", \"A 0 Pa Baseline without fan cover\", \"Closet closed\", 0, 0, [\"0.0\", 0.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.2\", -0.2]], [\"2026-11-19 14:38:20\", \"A 0 Pa Baseline without fan cover\", \"Closet closed\", 0, 0, [\"0.0\", 0.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"0.1\", 0.1]], [\"2026-11-19 14:38:41\", \"A 0 Pa Baseline without fan cover\", \"Closet closed\", 0, 0, [\"0.0\", 0.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.1\", -0.1]], [\"2026-11-19 14:57:21\", \"B 0 Pa Baseline after concern about not reaching 20 Pa\", \"Closet closed\", 0, 0, [\"-0.1\", -0.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"0.2\", 0.2]], [\"2026-11-19 14:57:41\", \"B 0 Pa Baseline after concern about not reaching 20 Pa\", \"Closet closed\", 0, 0, [\"0.1\", 0.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.2\", -0.2]], [\"2026-11-19 14:58:00\", \"B 0 Pa Baseline after concern about not reaching 20 Pa\", \"Closet closed\", 0, 0, [\"0.3\", 0.3], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.1\", -0.1]], [\"2026-11-19 14:58:20\", \"B 0 Pa Baseline after concern about not reaching 20 Pa\", \"Closet closed\", 0, 0, [\"0.0\", 0.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.2\", -0.2]], [\"2026-11-19 14:58:40\", \"B 0 Pa Baseline after concern about not reaching 20 Pa\", \"Closet closed\", 0, 0, [\"0.0\", 0.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.2\", -0.2]], [\"2026-11-19 14:59:00\", \"B 0 Pa Baseline after concern about not reaching 20 Pa\", \"Closet closed\", 0, 0, [\"0.5\", 0.5], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"0.1\", 0.1]], [\"2026-11-19 14:59:22\", \"B 0 Pa Baseline after concern about not reaching 20 Pa\", \"Closet closed\", 0, 0, [\"0.5\", 0.5], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"0.0\", 0.0]], [\"2026-11-19 14:59:41\", \"B 0 Pa Baseline after concern about not reaching 20 Pa\", \"Closet closed\", 0, 0, [\"0.0\", 0.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.1\", -0.1]], [\"2026-11-19 15:00:00\", \"B 0 Pa Baseline after concern about not reaching 20 Pa\", \"Closet closed\", 0, 0, [\"0.3\", 0.3], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"0.1\", 0.1]], [\"2026-11-19 15:00:21\", \"B 0 Pa Baseline after concern about not reaching 20 Pa\", \"Closet closed\", 0, 0, [\"-0.1\", -0.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"0.1\", 0.1]], [\"2026-11-19 15:00:41\", \"B 0 Pa Baseline after concern about not reaching 20 Pa\", \"Closet closed\", 0, 0, [\"0.3\", 0.3], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.2\", -0.2]], [\"2026-11-19 15:01:01\", \"B 0 Pa Baseline after concern about not reaching 20 Pa\", \"Closet closed\", 0, 0, [\"0.0\", 0.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"0.1\", 0.1]], [\"2026-11-19 15:02:20\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-19.9\", -19.9], [\"827.8\", 827.8], [\"NaN\", \"___NaN___\"], [\"106.5\", 106.5]], [\"2026-11-19 15:02:40\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-19.6\", -19.6], [\"816.2\", 816.2], [\"NaN\", \"___NaN___\"], [\"103.4\", 103.4]], [\"2026-11-19 15:03:00\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-19.4\", -19.4], [\"815.5\", 815.5], [\"NaN\", \"___NaN___\"], [\"106.5\", 106.5]], [\"2026-11-19 15:03:20\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-20.5\", -20.5], [\"820.2\", 820.2], [\"NaN\", \"___NaN___\"], [\"104.1\", 104.1]], [\"2026-11-19 15:03:40\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-20.1\", -20.1], [\"821.7\", 821.7], [\"NaN\", \"___NaN___\"], [\"104.7\", 104.7]], [\"2026-11-19 15:04:01\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-19.9\", -19.9], [\"818.6\", 818.6], [\"NaN\", \"___NaN___\"], [\"105.6\", 105.6]], [\"2026-11-19 15:04:20\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-19.6\", -19.6], [\"820.9\", 820.9], [\"NaN\", \"___NaN___\"], [\"104.6\", 104.6]], [\"2026-11-19 15:04:40\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-18.8\", -18.8], [\"822.3\", 822.3], [\"NaN\", \"___NaN___\"], [\"104.5\", 104.5]], [\"2026-11-19 15:05:00\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-19.4\", -19.4], [\"822.4\", 822.4], [\"NaN\", \"___NaN___\"], [\"105.8\", 105.8]], [\"2026-11-19 15:05:20\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-19.8\", -19.8], [\"820.1\", 820.1], [\"NaN\", \"___NaN___\"], [\"103.1\", 103.1]], [\"2026-11-19 15:08:40\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-30.7\", -30.7], [\"536.0\", 536.0], [\"NaN\", \"___NaN___\"], [\"44.7\", 44.7]], [\"2026-11-19 15:09:01\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-31.6\", -31.6], [\"541.7\", 541.7], [\"NaN\", \"___NaN___\"], [\"46.1\", 46.1]], [\"2026-11-19 15:09:20\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-31.4\", -31.4], [\"542.8\", 542.8], [\"NaN\", \"___NaN___\"], [\"47.0\", 47.0]], [\"2026-11-19 15:09:21\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-31.4\", -31.4], [\"542.8\", 542.8], [\"NaN\", \"___NaN___\"], [\"48.0\", 48.0]], [\"2026-11-19 15:09:40\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-32.0\", -32.0], [\"546.2\", 546.2], [\"NaN\", \"___NaN___\"], [\"49.7\", 49.7]], [\"2026-11-19 15:10:00\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-31.6\", -31.6], [\"542.8\", 542.8], [\"NaN\", \"___NaN___\"], [\"47.6\", 47.6]], [\"2026-11-19 15:10:20\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-31.8\", -31.8], [\"541.7\", 541.7], [\"NaN\", \"___NaN___\"], [\"46.2\", 46.2]], [\"2026-11-19 15:10:40\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-31.4\", -31.4], [\"538.3\", 538.3], [\"NaN\", \"___NaN___\"], [\"45.7\", 45.7]], [\"2026-11-19 15:11:01\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-30.7\", -30.7], [\"547.1\", 547.1], [\"NaN\", \"___NaN___\"], [\"47.7\", 47.7]], [\"2026-11-19 15:11:20\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-31.1\", -31.1], [\"541.6\", 541.6], [\"NaN\", \"___NaN___\"], [\"46.6\", 46.6]], [\"2026-11-19 15:11:40\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-31.6\", -31.6], [\"545.0\", 545.0], [\"NaN\", \"___NaN___\"], [\"48.2\", 48.2]], [\"2026-11-19 15:12:20\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-40.3\", -40.3], [\"619.8\", 619.8], [\"NaN\", \"___NaN___\"], [\"62.1\", 62.1]], [\"2026-11-19 15:12:40\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-40.6\", -40.6], [\"628.6\", 628.6], [\"NaN\", \"___NaN___\"], [\"61.5\", 61.5]], [\"2026-11-19 15:13:01\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-40.3\", -40.3], [\"631.5\", 631.5], [\"NaN\", \"___NaN___\"], [\"63.2\", 63.2]], [\"2026-11-19 15:13:21\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-41.2\", -41.2], [\"626.7\", 626.7], [\"NaN\", \"___NaN___\"], [\"62.2\", 62.2]], [\"2026-11-19 15:13:41\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-40.5\", -40.5], [\"622.7\", 622.7], [\"NaN\", \"___NaN___\"], [\"61.5\", 61.5]], [\"2026-11-19 15:14:00\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-40.1\", -40.1], [\"625.6\", 625.6], [\"NaN\", \"___NaN___\"], [\"60.8\", 60.8]], [\"2026-11-19 15:14:20\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-39.5\", -39.5], [\"625.6\", 625.6], [\"NaN\", \"___NaN___\"], [\"61.1\", 61.1]], [\"2026-11-19 15:14:40\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-40.8\", -40.8], [\"622.8\", 622.8], [\"NaN\", \"___NaN___\"], [\"60.2\", 60.2]], [\"2026-11-19 15:15:01\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-41.0\", -41.0], [\"617.9\", 617.9], [\"NaN\", \"___NaN___\"], [\"60.8\", 60.8]], [\"2026-11-19 15:15:20\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-40.6\", -40.6], [\"620.8\", 620.8], [\"NaN\", \"___NaN___\"], [\"60.8\", 60.8]], [\"2026-11-19 15:42:01\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-49.7\", -49.7], [\"696.1\", 696.1], [\"NaN\", \"___NaN___\"], [\"75.3\", 75.3]], [\"2026-11-19 15:42:20\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-49.5\", -49.5], [\"692.5\", 692.5], [\"NaN\", \"___NaN___\"], [\"75.1\", 75.1]], [\"2026-11-19 15:42:41\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-48.6\", -48.6], [\"697.7\", 697.7], [\"NaN\", \"___NaN___\"], [\"75.0\", 75.0]], [\"2026-11-19 15:43:00\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-44.8\", -44.8], [\"704.4\", 704.4], [\"NaN\", \"___NaN___\"], [\"77.1\", 77.1]], [\"2026-11-19 15:43:21\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-39.0\", -39.0], [\"714.3\", 714.3], [\"NaN\", \"___NaN___\"], [\"80.8\", 80.8]], [\"2026-11-19 15:43:40\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-37.8\", -37.8], [\"716.8\", 716.8], [\"NaN\", \"___NaN___\"], [\"79.8\", 79.8]], [\"2026-11-19 15:44:01\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-37.1\", -37.1], [\"722.8\", 722.8], [\"NaN\", \"___NaN___\"], [\"82.2\", 82.2]], [\"2026-11-19 15:44:20\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-36.5\", -36.5], [\"716.7\", 716.7], [\"NaN\", \"___NaN___\"], [\"81.0\", 81.0]], [\"2026-11-19 15:44:41\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-35.4\", -35.4], [\"722.6\", 722.6], [\"NaN\", \"___NaN___\"], [\"82.9\", 82.9]], [\"2026-11-19 15:45:00\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-36.5\", -36.5], [\"723.6\", 723.6], [\"NaN\", \"___NaN___\"], [\"80.5\", 80.5]], [\"2026-11-19 15:49:00\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-31.2\", -31.2], [\"681.9\", 681.9], [\"NaN\", \"___NaN___\"], [\"72.7\", 72.7]], [\"2026-11-19 15:49:21\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-30.7\", -30.7], [\"682.7\", 682.7], [\"NaN\", \"___NaN___\"], [\"72.0\", 72.0]], [\"2026-11-19 15:49:40\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-30.3\", -30.3], [\"685.4\", 685.4], [\"NaN\", \"___NaN___\"], [\"73.2\", 73.2]], [\"2026-11-19 15:50:00\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-30.3\", -30.3], [\"680.0\", 680.0], [\"NaN\", \"___NaN___\"], [\"73.2\", 73.2]], [\"2026-11-19 15:50:20\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-31.1\", -31.1], [\"686.3\", 686.3], [\"NaN\", \"___NaN___\"], [\"72.8\", 72.8]], [\"2026-11-19 15:50:40\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-30.1\", -30.1], [\"683.6\", 683.6], [\"NaN\", \"___NaN___\"], [\"73.3\", 73.3]], [\"2026-11-19 15:51:00\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-30.3\", -30.3], [\"680.9\", 680.9], [\"NaN\", \"___NaN___\"], [\"72.0\", 72.0]], [\"2026-11-19 15:51:20\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-31.6\", -31.6], [\"681.9\", 681.9], [\"NaN\", \"___NaN___\"], [\"72.5\", 72.5]], [\"2026-11-19 15:51:40\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-31.2\", -31.2], [\"681.9\", 681.9], [\"NaN\", \"___NaN___\"], [\"71.9\", 71.9]], [\"2026-11-19 15:52:00\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-30.9\", -30.9], [\"684.5\", 684.5], [\"NaN\", \"___NaN___\"], [\"74.6\", 74.6]], [\"2026-11-19 15:52:21\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-30.7\", -30.7], [\"682.7\", 682.7], [\"NaN\", \"___NaN___\"], [\"75.0\", 75.0]], [\"2026-11-19 15:52:40\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-31.1\", -31.1], [\"681.8\", 681.8], [\"NaN\", \"___NaN___\"], [\"72.1\", 72.1]], [\"2026-11-19 15:53:00\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-31.4\", -31.4], [\"681.9\", 681.9], [\"NaN\", \"___NaN___\"], [\"73.2\", 73.2]], [\"2026-11-19 15:53:20\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-29.9\", -29.9], [\"683.5\", 683.5], [\"NaN\", \"___NaN___\"], [\"74.2\", 74.2]], [\"2026-11-19 15:53:40\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-30.7\", -30.7], [\"684.5\", 684.5], [\"NaN\", \"___NaN___\"], [\"72.5\", 72.5]], [\"2026-11-19 15:54:40\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-21.1\", -21.1], [\"539.4\", 539.4], [\"NaN\", \"___NaN___\"], [\"47.5\", 47.5]], [\"2026-11-19 15:55:00\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-20.7\", -20.7], [\"543.8\", 543.8], [\"NaN\", \"___NaN___\"], [\"47.7\", 47.7]], [\"2026-11-19 15:55:20\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-20.7\", -20.7], [\"530.3\", 530.3], [\"NaN\", \"___NaN___\"], [\"46.2\", 46.2]], [\"2026-11-19 15:55:40\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-20.1\", -20.1], [\"529.1\", 529.1], [\"NaN\", \"___NaN___\"], [\"47.1\", 47.1]], [\"2026-11-19 15:56:00\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-20.7\", -20.7], [\"529.2\", 529.2], [\"NaN\", \"___NaN___\"], [\"45.9\", 45.9]], [\"2026-11-19 15:56:20\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-19.2\", -19.2], [\"529.0\", 529.0], [\"NaN\", \"___NaN___\"], [\"43.9\", 43.9]], [\"2026-11-19 15:56:40\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-19.9\", -19.9], [\"528.0\", 528.0], [\"NaN\", \"___NaN___\"], [\"44.0\", 44.0]], [\"2026-11-19 15:57:00\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-19.6\", -19.6], [\"526.8\", 526.8], [\"NaN\", \"___NaN___\"], [\"44.6\", 44.6]], [\"2026-11-19 15:57:20\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-19.9\", -19.9], [\"526.8\", 526.8], [\"NaN\", \"___NaN___\"], [\"44.1\", 44.1]], [\"2026-11-19 15:57:20\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-19.9\", -19.9], [\"526.8\", 526.8], [\"NaN\", \"___NaN___\"], [\"44.0\", 44.0]], [\"2026-11-19 15:57:40\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-20.3\", -20.3], [\"524.6\", 524.6], [\"NaN\", \"___NaN___\"], [\"43.0\", 43.0]], [\"2026-11-19 15:59:00\", \"&lt;NA&gt;\", \"&lt;NA&gt;\", 0, 0, [\"0.3\", 0.3], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-19 16:02:00\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"20.7\", 20.7], [\"534.8\", 534.8], [\"NaN\", \"___NaN___\"], [\"67.3\", 67.3]], [\"2026-11-19 16:02:20\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.2\", 19.2], [\"515.2\", 515.2], [\"NaN\", \"___NaN___\"], [\"56.7\", 56.7]], [\"2026-11-19 16:02:40\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.6\", 19.6], [\"521.1\", 521.1], [\"NaN\", \"___NaN___\"], [\"65.0\", 65.0]], [\"2026-11-19 16:03:01\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.8\", 19.8], [\"537.0\", 537.0], [\"NaN\", \"___NaN___\"], [\"65.2\", 65.2]], [\"2026-11-19 16:03:40\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.8\", 19.8], [\"537.0\", 537.0], [\"NaN\", \"___NaN___\"], [\"67.3\", 67.3]], [\"2026-11-19 16:04:00\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"20.7\", 20.7], [\"534.8\", 534.8], [\"NaN\", \"___NaN___\"], [\"66.3\", 66.3]], [\"2026-11-19 16:04:20\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.6\", 19.6], [\"532.5\", 532.5], [\"NaN\", \"___NaN___\"], [\"63.5\", 63.5]], [\"2026-11-19 16:04:40\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"18.8\", 18.8], [\"525.6\", 525.6], [\"NaN\", \"___NaN___\"], [\"63.5\", 63.5]], [\"2026-11-19 16:05:00\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.2\", 19.2], [\"538.0\", 538.0], [\"NaN\", \"___NaN___\"], [\"63.9\", 63.9]], [\"2026-11-19 16:05:21\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"18.8\", 18.8], [\"516.3\", 516.3], [\"NaN\", \"___NaN___\"], [\"61.3\", 61.3]], [\"2026-11-19 16:05:40\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.6\", 19.6], [\"540.3\", 540.3], [\"NaN\", \"___NaN___\"], [\"61.8\", 61.8]], [\"2026-11-19 16:06:00\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.4\", 19.4], [\"536.9\", 536.9], [\"NaN\", \"___NaN___\"], [\"64.2\", 64.2]], [\"2026-11-19 16:07:21\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.3\", 30.3], [\"669.0\", 669.0], [\"NaN\", \"___NaN___\"], [\"102.0\", 102.0]], [\"2026-11-19 16:07:40\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"29.9\", 29.9], [\"664.4\", 664.4], [\"NaN\", \"___NaN___\"], [\"101.1\", 101.1]], [\"2026-11-19 16:08:00\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"29.7\", 29.7], [\"664.4\", 664.4], [\"NaN\", \"___NaN___\"], [\"100.8\", 100.8]], [\"2026-11-19 16:08:20\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.1\", 30.1], [\"680.0\", 680.0], [\"NaN\", \"___NaN___\"], [\"105.0\", 105.0]], [\"2026-11-19 16:08:40\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.5\", 30.5], [\"665.4\", 665.4], [\"NaN\", \"___NaN___\"], [\"100.5\", 100.5]], [\"2026-11-19 16:09:00\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.9\", 30.9], [\"674.6\", 674.6], [\"NaN\", \"___NaN___\"], [\"102.5\", 102.5]], [\"2026-11-19 16:09:20\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.5\", 30.5], [\"668.1\", 668.1], [\"NaN\", \"___NaN___\"], [\"99.2\", 99.2]], [\"2026-11-19 16:09:40\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.3\", 30.3], [\"677.3\", 677.3], [\"NaN\", \"___NaN___\"], [\"105.3\", 105.3]], [\"2026-11-19 16:10:00\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"29.9\", 29.9], [\"671.8\", 671.8], [\"NaN\", \"___NaN___\"], [\"103.9\", 103.9]], [\"2026-11-19 16:10:20\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"31.1\", 31.1], [\"659.9\", 659.9], [\"NaN\", \"___NaN___\"], [\"100.2\", 100.2]], [\"2026-11-19 16:16:21\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"48.0\", 48.0], [\"645.6\", 645.6], [\"NaN\", \"___NaN___\"], [\"113.0\", 113.0]], [\"2026-11-19 16:17:40\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"49.9\", 49.9], [\"641.0\", 641.0], [\"NaN\", \"___NaN___\"], [\"115.3\", 115.3]], [\"2026-11-19 16:18:00\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"49.9\", 49.9], [\"640.1\", 640.1], [\"NaN\", \"___NaN___\"], [\"114.1\", 114.1]], [\"2026-11-19 16:18:20\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"50.4\", 50.4], [\"648.7\", 648.7], [\"NaN\", \"___NaN___\"], [\"115.6\", 115.6]], [\"2026-11-19 16:18:40\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"50.1\", 50.1], [\"644.9\", 644.9], [\"NaN\", \"___NaN___\"], [\"116.6\", 116.6]], [\"2026-11-19 16:19:01\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"50.8\", 50.8], [\"645.9\", 645.9], [\"NaN\", \"___NaN___\"], [\"114.4\", 114.4]], [\"2026-11-19 16:19:20\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"49.3\", 49.3], [\"657.0\", 657.0], [\"NaN\", \"___NaN___\"], [\"119.9\", 119.9]], [\"2026-11-19 16:19:40\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"50.1\", 50.1], [\"649.6\", 649.6], [\"NaN\", \"___NaN___\"], [\"115.8\", 115.8]], [\"2026-11-19 16:19:41\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"50.1\", 50.1], [\"649.6\", 649.6], [\"NaN\", \"___NaN___\"], [\"117.1\", 117.1]], [\"2026-11-19 16:20:00\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"49.9\", 49.9], [\"656.1\", 656.1], [\"NaN\", \"___NaN___\"], [\"116.9\", 116.9]], [\"2026-11-19 16:20:20\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"48.7\", 48.7], [\"663.4\", 663.4], [\"NaN\", \"___NaN___\"], [\"117.9\", 117.9]], [\"2026-11-19 16:20:40\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"49.3\", 49.3], [\"653.3\", 653.3], [\"NaN\", \"___NaN___\"], [\"114.5\", 114.5]], [\"2026-11-19 16:21:01\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"48.9\", 48.9], [\"667.1\", 667.1], [\"NaN\", \"___NaN___\"], [\"116.0\", 116.0]], [\"2026-11-19 16:26:40\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"40.6\", 40.6], [\"599.9\", 599.9], [\"NaN\", \"___NaN___\"], [\"94.2\", 94.2]], [\"2026-11-19 16:27:00\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"40.5\", 40.5], [\"588.6\", 588.6], [\"NaN\", \"___NaN___\"], [\"95.7\", 95.7]], [\"2026-11-19 16:27:21\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"39.9\", 39.9], [\"584.4\", 584.4], [\"NaN\", \"___NaN___\"], [\"95.7\", 95.7]], [\"2026-11-19 16:27:40\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"40.6\", 40.6], [\"584.5\", 584.5], [\"NaN\", \"___NaN___\"], [\"94.9\", 94.9]], [\"2026-11-19 16:28:00\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"39.3\", 39.3], [\"582.3\", 582.3], [\"NaN\", \"___NaN___\"], [\"93.1\", 93.1]], [\"2026-11-19 16:28:20\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"40.1\", 40.1], [\"589.6\", 589.6], [\"NaN\", \"___NaN___\"], [\"97.6\", 97.6]], [\"2026-11-19 16:28:40\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"41.2\", 41.2], [\"582.5\", 582.5], [\"NaN\", \"___NaN___\"], [\"95.3\", 95.3]], [\"2026-11-19 16:29:00\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"40.3\", 40.3], [\"580.3\", 580.3], [\"NaN\", \"___NaN___\"], [\"95.4\", 95.4]], [\"2026-11-19 16:29:20\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"41.0\", 41.0], [\"595.9\", 595.9], [\"NaN\", \"___NaN___\"], [\"97.5\", 97.5]], [\"2026-11-19 16:29:40\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"40.1\", 40.1], [\"612.8\", 612.8], [\"NaN\", \"___NaN___\"], [\"100.4\", 100.4]], [\"2026-11-19 16:30:00\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"40.3\", 40.3], [\"598.8\", 598.8], [\"NaN\", \"___NaN___\"], [\"96.5\", 96.5]], [\"2026-11-19 16:31:41\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"29.5\", 29.5], [\"487.9\", 487.9], [\"NaN\", \"___NaN___\"], [\"69.1\", 69.1]], [\"2026-11-19 16:32:00\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"30.7\", 30.7], [\"520.1\", 520.1], [\"NaN\", \"___NaN___\"], [\"73.4\", 73.4]], [\"2026-11-19 16:32:20\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"30.5\", 30.5], [\"507.2\", 507.2], [\"NaN\", \"___NaN___\"], [\"70.3\", 70.3]], [\"2026-11-19 16:32:40\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"32.0\", 32.0], [\"509.8\", 509.8], [\"NaN\", \"___NaN___\"], [\"71.7\", 71.7]], [\"2026-11-19 16:33:00\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"30.7\", 30.7], [\"514.3\", 514.3], [\"NaN\", \"___NaN___\"], [\"71.5\", 71.5]], [\"2026-11-19 16:33:21\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"31.1\", 31.1], [\"517.8\", 517.8], [\"NaN\", \"___NaN___\"], [\"72.2\", 72.2]], [\"2026-11-19 16:33:40\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"29.2\", 29.2], [\"512.9\", 512.9], [\"NaN\", \"___NaN___\"], [\"68.8\", 68.8]], [\"2026-11-19 16:34:00\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"32.6\", 32.6], [\"519.2\", 519.2], [\"NaN\", \"___NaN___\"], [\"76.5\", 76.5]], [\"2026-11-19 16:34:20\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"32.0\", 32.0], [\"521.4\", 521.4], [\"NaN\", \"___NaN___\"], [\"75.9\", 75.9]], [\"2026-11-19 16:34:40\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"33.3\", 33.3], [\"522.7\", 522.7], [\"NaN\", \"___NaN___\"], [\"78.2\", 78.2]], [\"2026-11-19 16:35:01\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"33.1\", 33.1], [\"545.2\", 545.2], [\"NaN\", \"___NaN___\"], [\"80.0\", 80.0]], [\"2026-11-19 16:39:41\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"21.3\", 21.3], [\"832.4\", 832.4], [\"NaN\", \"___NaN___\"], [\"125.5\", 125.5]], [\"2026-11-19 16:40:01\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"20.7\", 20.7], [\"816.3\", 816.3], [\"NaN\", \"___NaN___\"], [\"124.6\", 124.6]], [\"2026-11-19 16:40:20\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"20.7\", 20.7], [\"834.7\", 834.7], [\"NaN\", \"___NaN___\"], [\"129.4\", 129.4]], [\"2026-11-19 16:40:41\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"21.1\", 21.1], [\"835.4\", 835.4], [\"NaN\", \"___NaN___\"], [\"129.1\", 129.1]], [\"2026-11-19 16:41:00\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"21.6\", 21.6], [\"826.4\", 826.4], [\"NaN\", \"___NaN___\"], [\"129.7\", 129.7]], [\"2026-11-19 16:41:00\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"21.6\", 21.6], [\"827.1\", 827.1], [\"NaN\", \"___NaN___\"], [\"129.7\", 129.7]], [\"2026-11-19 16:41:00\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"21.6\", 21.6], [\"826.4\", 826.4], [\"NaN\", \"___NaN___\"], [\"129.7\", 129.7]], [\"2026-11-19 16:41:00\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"21.6\", 21.6], [\"827.1\", 827.1], [\"NaN\", \"___NaN___\"], [\"129.7\", 129.7]], [\"2026-11-19 16:41:20\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"20.9\", 20.9], [\"832.4\", 832.4], [\"NaN\", \"___NaN___\"], [\"128.4\", 128.4]], [\"2026-11-19 16:41:40\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"21.1\", 21.1], [\"821.7\", 821.7], [\"NaN\", \"___NaN___\"], [\"125.7\", 125.7]], [\"2026-11-19 16:42:00\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"21.1\", 21.1], [\"833.2\", 833.2], [\"NaN\", \"___NaN___\"], [\"132.1\", 132.1]], [\"2026-11-19 16:42:20\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"20.3\", 20.3], [\"837.7\", 837.7], [\"NaN\", \"___NaN___\"], [\"128.9\", 128.9]], [\"2026-11-19 16:42:40\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"20.3\", 20.3], [\"827.8\", 827.8], [\"NaN\", \"___NaN___\"], [\"125.5\", 125.5]], [\"2026-11-19 16:44:31\", \"&lt;NA&gt;\", \"&lt;NA&gt;\", 0, 0, [\"0.0\", 0.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-19 16:47:20\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.9\", 19.9], [\"525.7\", 525.7], [\"NaN\", \"___NaN___\"], [\"63.5\", 63.5]], [\"2026-11-19 16:47:40\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.9\", 19.9], [\"538.1\", 538.1], [\"NaN\", \"___NaN___\"], [\"66.3\", 66.3]], [\"2026-11-19 16:48:00\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.9\", 19.9], [\"526.8\", 526.8], [\"NaN\", \"___NaN___\"], [\"65.4\", 65.4]], [\"2026-11-19 16:48:20\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.2\", 19.2], [\"540.3\", 540.3], [\"NaN\", \"___NaN___\"], [\"69.8\", 69.8]], [\"2026-11-19 16:48:40\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.8\", 19.8], [\"545.9\", 545.9], [\"NaN\", \"___NaN___\"], [\"64.7\", 64.7]], [\"2026-11-19 16:49:00\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"20.1\", 20.1], [\"529.1\", 529.1], [\"NaN\", \"___NaN___\"], [\"63.6\", 63.6]], [\"2026-11-19 16:49:20\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"21.1\", 21.1], [\"558.0\", 558.0], [\"NaN\", \"___NaN___\"], [\"74.3\", 74.3]], [\"2026-11-19 16:49:40\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"20.3\", 20.3], [\"541.5\", 541.5], [\"NaN\", \"___NaN___\"], [\"64.9\", 64.9]], [\"2026-11-19 16:50:00\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"20.7\", 20.7], [\"559.1\", 559.1], [\"NaN\", \"___NaN___\"], [\"73.4\", 73.4]], [\"2026-11-19 16:50:20\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"20.1\", 20.1], [\"551.4\", 551.4], [\"NaN\", \"___NaN___\"], [\"67.6\", 67.6]], [\"2026-11-19 16:51:00\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"29.5\", 29.5], [\"683.5\", 683.5], [\"NaN\", \"___NaN___\"], [\"101.4\", 101.4]], [\"2026-11-19 16:51:20\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.3\", 30.3], [\"658.9\", 658.9], [\"NaN\", \"___NaN___\"], [\"98.7\", 98.7]], [\"2026-11-19 16:51:40\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.5\", 30.5], [\"680.9\", 680.9], [\"NaN\", \"___NaN___\"], [\"103.4\", 103.4]], [\"2026-11-19 16:52:00\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"31.1\", 31.1], [\"665.4\", 665.4], [\"NaN\", \"___NaN___\"], [\"99.9\", 99.9]], [\"2026-11-19 16:52:20\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.3\", 30.3], [\"689.0\", 689.0], [\"NaN\", \"___NaN___\"], [\"106.9\", 106.9]], [\"2026-11-19 16:52:40\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.7\", 30.7], [\"684.5\", 684.5], [\"NaN\", \"___NaN___\"], [\"101.7\", 101.7]], [\"2026-11-19 16:53:00\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.5\", 30.5], [\"677.3\", 677.3], [\"NaN\", \"___NaN___\"], [\"102.5\", 102.5]], [\"2026-11-19 16:53:20\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"31.4\", 31.4], [\"677.4\", 677.4], [\"NaN\", \"___NaN___\"], [\"105.2\", 105.2]], [\"2026-11-19 16:53:40\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"31.4\", 31.4], [\"674.6\", 674.6], [\"NaN\", \"___NaN___\"], [\"103.3\", 103.3]], [\"2026-11-19 16:54:01\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.5\", 30.5], [\"687.2\", 687.2], [\"NaN\", \"___NaN___\"], [\"106.4\", 106.4]], [\"2026-11-19 16:54:37\", \"&lt;NA&gt;\", \"&lt;NA&gt;\", 0, 4, [\"35.2\", 35.2], [\"737.0\", 737.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-19 16:54:56\", \"&lt;NA&gt;\", \"&lt;NA&gt;\", 0, 0, [\"1.3\", 1.3], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]]]",
           "columnDefs": [
@@ -2967,13 +2967,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_fbfa277c203041a586f0c3dead4354e8",
+        "layout": "IPY_MODEL_5d1c9191d0ea412e815e5e5042121c80",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "0fe7e1231847467ca5d846252306203a": {
+    "26a5544ec8c4416bb108ff54328aafd5": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -3026,7 +3026,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "982c2889c4494bcbac48fcfcfb0b4db8": {
+    "560f830576184c2da00148ab275ac8dd": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -3041,8 +3041,8 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
             "bottomStart": "info",
             "bottomEnd": "paging"
           },
-          "order": [],
           "text_in_header_can_be_selected": true,
+          "order": [],
           "table_html": "\u003ctable>\u003cthead>\n    \u003ctr style=\"text-align: right;\">\n      \n      \u003cth>ts\u003c/th>\n      \u003cth>target_pr\u003c/th>\n      \u003cth>bldg_config\u003c/th>\n      \u003cth>fan_range_real\u003c/th>\n      \u003cth>fan_range_dm32\u003c/th>\n      \u003cth>dm32_pr_a\u003c/th>\n      \u003cth>dm32_flow\u003c/th>\n      \u003cth>testo_pr_a\u003c/th>\n      \u003cth>testo_pr_b\u003c/th>\n    \u003c/tr>\n  \u003c/thead>\u003c/table>",
           "data_json": "[[\"2026-11-20 09:42:39\", \"&lt;NA&gt;\", \"&lt;NA&gt;\", 0, 0, [\"-1.5\", -1.5], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [\"2026-11-20 09:58:05\", \"A 0 Pa initial baseline\", \"Baseline\", 0, 0, [\"-0.1\", -0.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.5\", -0.5]], [\"2026-11-20 09:58:22\", \"A 0 Pa initial baseline\", \"Baseline\", 0, 0, [\"-0.1\", -0.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.5\", -0.5]], [\"2026-11-20 09:58:41\", \"A 0 Pa initial baseline\", \"Baseline\", 0, 0, [\"-0.1\", -0.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.7\", -0.7]], [\"2026-11-20 09:59:03\", \"A 0 Pa initial baseline\", \"Baseline\", 0, 0, [\"-0.1\", -0.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.6\", -0.6]], [\"2026-11-20 09:59:22\", \"A 0 Pa initial baseline\", \"Baseline\", 0, 0, [\"0.0\", 0.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.5\", -0.5]], [\"2026-11-20 09:59:42\", \"A 0 Pa initial baseline\", \"Baseline\", 0, 0, [\"-0.1\", -0.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.5\", -0.5]], [\"2026-11-20 10:00:02\", \"A 0 Pa initial baseline\", \"Baseline\", 0, 0, [\"-0.3\", -0.3], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.5\", -0.5]], [\"2026-11-20 10:00:22\", \"A 0 Pa initial baseline\", \"Baseline\", 0, 0, [\"-0.5\", -0.5], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.6\", -0.6]], [\"2026-11-20 10:00:42\", \"A 0 Pa initial baseline\", \"Baseline\", 0, 0, [\"-0.5\", -0.5], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.6\", -0.6]], [\"2026-11-20 10:01:02\", \"A 0 Pa initial baseline\", \"Baseline\", 0, 0, [\"-0.5\", -0.5], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"-0.7\", -0.7]], [\"2026-11-20 10:02:42\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-20.1\", -20.1], [\"703.1\", 703.1], [\"NaN\", \"___NaN___\"], [\"76.8\", 76.8]], [\"2026-11-20 10:03:05\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-19.6\", -19.6], [\"687.1\", 687.1], [\"NaN\", \"___NaN___\"], [\"74.8\", 74.8]], [\"2026-11-20 10:03:22\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-19.9\", -19.9], [\"692.5\", 692.5], [\"NaN\", \"___NaN___\"], [\"75.2\", 75.2]], [\"2026-11-20 10:03:42\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-19.8\", -19.8], [\"692.4\", 692.4], [\"NaN\", \"___NaN___\"], [\"75.8\", 75.8]], [\"2026-11-20 10:04:01\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-20.1\", -20.1], [\"701.3\", 701.3], [\"NaN\", \"___NaN___\"], [\"78.5\", 78.5]], [\"2026-11-20 10:04:22\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-20.9\", -20.9], [\"709.3\", 709.3], [\"NaN\", \"___NaN___\"], [\"78.8\", 78.8]], [\"2026-11-20 10:04:41\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-20.3\", -20.3], [\"707.5\", 707.5], [\"NaN\", \"___NaN___\"], [\"78.1\", 78.1]], [\"2026-11-20 10:05:02\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-20.3\", -20.3], [\"707.5\", 707.5], [\"NaN\", \"___NaN___\"], [\"79.4\", 79.4]], [\"2026-11-20 10:05:21\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-20.9\", -20.9], [\"719.6\", 719.6], [\"NaN\", \"___NaN___\"], [\"80.5\", 80.5]], [\"2026-11-20 10:05:42\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-21.3\", -21.3], [\"718.0\", 718.0], [\"NaN\", \"___NaN___\"], [\"81.7\", 81.7]], [\"2026-11-20 10:06:02\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-20.1\", -20.1], [\"701.3\", 701.3], [\"NaN\", \"___NaN___\"], [\"77.8\", 77.8]], [\"2026-11-20 10:06:22\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-20.1\", -20.1], [\"701.3\", 701.3], [\"NaN\", \"___NaN___\"], [\"77.0\", 77.0]], [\"2026-11-20 10:07:41\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-29.4\", -29.4], [\"898.4\", 898.4], [\"NaN\", \"___NaN___\"], [\"124.4\", 124.4]], [\"2026-11-20 10:08:02\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-30.3\", -30.3], [\"911.2\", 911.2], [\"NaN\", \"___NaN___\"], [\"128.5\", 128.5]], [\"2026-11-20 10:08:22\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-29.9\", -29.9], [\"910.5\", 910.5], [\"NaN\", \"___NaN___\"], [\"128.2\", 128.2]], [\"2026-11-20 10:08:42\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-29.9\", -29.9], [\"910.5\", 910.5], [\"NaN\", \"___NaN___\"], [\"128.8\", 128.8]], [\"2026-11-20 10:09:02\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-29.4\", -29.4], [\"899.8\", 899.8], [\"NaN\", \"___NaN___\"], [\"124.6\", 124.6]], [\"2026-11-20 10:09:22\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-30.1\", -30.1], [\"902.7\", 902.7], [\"NaN\", \"___NaN___\"], [\"126.8\", 126.8]], [\"2026-11-20 10:09:41\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-29.2\", -29.2], [\"882.6\", 882.6], [\"NaN\", \"___NaN___\"], [\"119.2\", 119.2]], [\"2026-11-20 10:10:01\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-29.5\", -29.5], [\"891.3\", 891.3], [\"NaN\", \"___NaN___\"], [\"124.3\", 124.3]], [\"2026-11-20 10:10:22\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-29.0\", -29.0], [\"886.9\", 886.9], [\"NaN\", \"___NaN___\"], [\"120.9\", 120.9]], [\"2026-11-20 10:10:42\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-29.2\", -29.2], [\"881.9\", 881.9], [\"NaN\", \"___NaN___\"], [\"119.8\", 119.8]], [\"2026-11-20 10:12:01\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-41.4\", -41.4], [\"1101.0\", 1101.0], [\"NaN\", \"___NaN___\"], [\"183.6\", 183.6]], [\"2026-11-20 10:12:22\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-41.0\", -41.0], [\"1093.0\", 1093.0], [\"NaN\", \"___NaN___\"], [\"180.6\", 180.6]], [\"2026-11-20 10:12:42\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-41.6\", -41.6], [\"1103.0\", 1103.0], [\"NaN\", \"___NaN___\"], [\"185.5\", 185.5]], [\"2026-11-20 10:13:01\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-42.2\", -42.2], [\"1109.0\", 1109.0], [\"NaN\", \"___NaN___\"], [\"184.6\", 184.6]], [\"2026-11-20 10:13:22\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-41.8\", -41.8], [\"1104.0\", 1104.0], [\"NaN\", \"___NaN___\"], [\"181.7\", 181.7]], [\"2026-11-20 10:13:42\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-42.0\", -42.0], [\"1107.0\", 1107.0], [\"NaN\", \"___NaN___\"], [\"185.5\", 185.5]], [\"2026-11-20 10:14:01\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-41.8\", -41.8], [\"1104.0\", 1104.0], [\"NaN\", \"___NaN___\"], [\"185.3\", 185.3]], [\"2026-11-20 10:14:22\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-42.0\", -42.0], [\"1102.0\", 1102.0], [\"NaN\", \"___NaN___\"], [\"184.2\", 184.2]], [\"2026-11-20 10:14:42\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-41.0\", -41.0], [\"1099.0\", 1099.0], [\"NaN\", \"___NaN___\"], [\"184.4\", 184.4]], [\"2026-11-20 10:15:01\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-41.6\", -41.6], [\"1105.0\", 1105.0], [\"NaN\", \"___NaN___\"], [\"184.3\", 184.3]], [\"2026-11-20 10:15:21\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-42.0\", -42.0], [\"1098.0\", 1098.0], [\"NaN\", \"___NaN___\"], [\"185.4\", 185.4]], [\"2026-11-20 10:15:52\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.7\", -49.7], [\"1242.0\", 1242.0], [\"NaN\", \"___NaN___\"], [\"228.1\", 228.1]], [\"2026-11-20 10:16:01\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.5\", -49.5], [\"1240.0\", 1240.0], [\"NaN\", \"___NaN___\"], [\"231.4\", 231.4]], [\"2026-11-20 10:16:21\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-50.2\", -50.2], [\"1243.0\", 1243.0], [\"NaN\", \"___NaN___\"], [\"230.6\", 230.6]], [\"2026-11-20 10:16:42\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.7\", -49.7], [\"1243.0\", 1243.0], [\"NaN\", \"___NaN___\"], [\"228.9\", 228.9]], [\"2026-11-20 10:17:02\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.9\", -49.9], [\"1242.0\", 1242.0], [\"NaN\", \"___NaN___\"], [\"230.0\", 230.0]], [\"2026-11-20 10:17:22\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-50.1\", -50.1], [\"1247.0\", 1247.0], [\"NaN\", \"___NaN___\"], [\"228.5\", 228.5]], [\"2026-11-20 10:17:42\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.9\", -49.9], [\"1246.0\", 1246.0], [\"NaN\", \"___NaN___\"], [\"234.4\", 234.4]], [\"2026-11-20 10:18:01\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.7\", -49.7], [\"1245.0\", 1245.0], [\"NaN\", \"___NaN___\"], [\"232.5\", 232.5]], [\"2026-11-20 10:18:22\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.9\", -49.9], [\"1248.0\", 1248.0], [\"NaN\", \"___NaN___\"], [\"229.4\", 229.4]], [\"2026-11-20 10:18:42\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.7\", -49.7], [\"1251.0\", 1251.0], [\"NaN\", \"___NaN___\"], [\"231.9\", 231.9]], [\"2026-11-20 10:19:01\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.5\", -49.5], [\"1245.0\", 1245.0], [\"NaN\", \"___NaN___\"], [\"229.7\", 229.7]], [\"2026-11-20 10:19:19\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.7\", -49.7], [\"1248.0\", 1248.0], [\"NaN\", \"___NaN___\"], [\"234.1\", 234.1]], [\"2026-11-20 10:19:21\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.7\", -49.7], [\"1248.0\", 1248.0], [\"NaN\", \"___NaN___\"], [\"232.8\", 232.8]], [\"2026-11-20 10:21:09\", \"F 50 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-45.7\", -45.7], [\"1267.0\", 1267.0], [\"NaN\", \"___NaN___\"], [\"238.3\", 238.3]], [\"2026-11-20 10:23:02\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-49.1\", -49.1], [\"621.7\", 621.7], [\"NaN\", \"___NaN___\"], [\"59.8\", 59.8]], [\"2026-11-20 10:23:21\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-49.5\", -49.5], [\"622.7\", 622.7], [\"NaN\", \"___NaN___\"], [\"61.8\", 61.8]], [\"2026-11-20 10:23:42\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-48.0\", -48.0], [\"613.7\", 613.7], [\"NaN\", \"___NaN___\"], [\"59.3\", 59.3]], [\"2026-11-20 10:24:02\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-48.7\", -48.7], [\"616.7\", 616.7], [\"NaN\", \"___NaN___\"], [\"58.2\", 58.2]], [\"2026-11-20 10:24:20\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-49.9\", -49.9], [\"625.6\", 625.6], [\"NaN\", \"___NaN___\"], [\"62.6\", 62.6]], [\"2026-11-20 10:24:21\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-49.9\", -49.9], [\"625.6\", 625.6], [\"NaN\", \"___NaN___\"], [\"62.8\", 62.8]], [\"2026-11-20 10:24:42\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-51.2\", -51.2], [\"637.4\", 637.4], [\"NaN\", \"___NaN___\"], [\"63.5\", 63.5]], [\"2026-11-20 10:25:01\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-50.2\", -50.2], [\"630.5\", 630.5], [\"NaN\", \"___NaN___\"], [\"63.9\", 63.9]], [\"2026-11-20 10:25:22\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-53.1\", -53.1], [\"649.9\", 649.9], [\"NaN\", \"___NaN___\"], [\"65.8\", 65.8]], [\"2026-11-20 10:25:42\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-51.6\", -51.6], [\"639.3\", 639.3], [\"NaN\", \"___NaN___\"], [\"63.2\", 63.2]], [\"2026-11-20 10:26:02\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-51.4\", -51.4], [\"642.1\", 642.1], [\"NaN\", \"___NaN___\"], [\"62.7\", 62.7]], [\"2026-11-20 10:26:22\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-51.6\", -51.6], [\"640.3\", 640.3], [\"NaN\", \"___NaN___\"], [\"63.5\", 63.5]], [\"2026-11-20 10:26:41\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-52.7\", -52.7], [\"641.3\", 641.3], [\"NaN\", \"___NaN___\"], [\"65.6\", 65.6]], [\"2026-11-20 10:27:02\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-51.2\", -51.2], [\"630.6\", 630.6], [\"NaN\", \"___NaN___\"], [\"62.7\", 62.7]], [\"2026-11-20 10:27:21\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-49.9\", -49.9], [\"628.5\", 628.5], [\"NaN\", \"___NaN___\"], [\"61.2\", 61.2]], [\"2026-11-20 10:31:02\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.7\", -39.7], [\"1167.0\", 1167.0], [\"NaN\", \"___NaN___\"], [\"202.6\", 202.6]], [\"2026-11-20 10:31:22\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.7\", -39.7], [\"1161.0\", 1161.0], [\"NaN\", \"___NaN___\"], [\"204.9\", 204.9]], [\"2026-11-20 10:31:42\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.1\", -39.1], [\"1165.0\", 1165.0], [\"NaN\", \"___NaN___\"], [\"203.8\", 203.8]], [\"2026-11-20 10:32:01\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.5\", -39.5], [\"1161.0\", 1161.0], [\"NaN\", \"___NaN___\"], [\"202.4\", 202.4]], [\"2026-11-20 10:32:22\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.0\", -39.0], [\"1148.0\", 1148.0], [\"NaN\", \"___NaN___\"], [\"199.2\", 199.2]], [\"2026-11-20 10:32:41\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.5\", -39.5], [\"1151.0\", 1151.0], [\"NaN\", \"___NaN___\"], [\"200.4\", 200.4]], [\"2026-11-20 10:33:02\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.1\", -39.1], [\"1159.0\", 1159.0], [\"NaN\", \"___NaN___\"], [\"202.3\", 202.3]], [\"2026-11-20 10:33:22\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.1\", -39.1], [\"1157.0\", 1157.0], [\"NaN\", \"___NaN___\"], [\"203.9\", 203.9]], [\"2026-11-20 10:33:42\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.0\", -39.0], [\"1153.0\", 1153.0], [\"NaN\", \"___NaN___\"], [\"201.1\", 201.1]], [\"2026-11-20 10:34:02\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-38.6\", -38.6], [\"1151.0\", 1151.0], [\"NaN\", \"___NaN___\"], [\"199.9\", 199.9]], [\"2026-11-20 10:34:21\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.5\", -39.5], [\"1162.0\", 1162.0], [\"NaN\", \"___NaN___\"], [\"203.9\", 203.9]], [\"2026-11-20 10:34:41\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.3\", -39.3], [\"1166.0\", 1166.0], [\"NaN\", \"___NaN___\"], [\"205.4\", 205.4]], [\"2026-11-20 10:35:01\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.0\", -39.0], [\"1164.0\", 1164.0], [\"NaN\", \"___NaN___\"], [\"204.0\", 204.0]], [\"2026-11-20 10:35:22\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.7\", -39.7], [\"1171.0\", 1171.0], [\"NaN\", \"___NaN___\"], [\"207.1\", 207.1]], [\"2026-11-20 10:35:41\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.5\", -39.5], [\"1171.0\", 1171.0], [\"NaN\", \"___NaN___\"], [\"202.0\", 202.0]], [\"2026-11-20 10:35:47\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.1\", -39.1], [\"1161.0\", 1161.0], [\"NaN\", \"___NaN___\"], [\"202.2\", 202.2]], [\"2026-11-20 10:36:02\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.0\", -39.0], [\"1162.0\", 1162.0], [\"NaN\", \"___NaN___\"], [\"203.2\", 203.2]], [\"2026-11-20 10:36:21\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-38.4\", -38.4], [\"1157.0\", 1157.0], [\"NaN\", \"___NaN___\"], [\"200.6\", 200.6]], [\"2026-11-20 10:37:01\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-30.7\", -30.7], [\"996.7\", 996.7], [\"NaN\", \"___NaN___\"], [\"149.7\", 149.7]], [\"2026-11-20 10:37:21\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-31.1\", -31.1], [\"999.4\", 999.4], [\"NaN\", \"___NaN___\"], [\"152.1\", 152.1]], [\"2026-11-20 10:37:41\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-30.5\", -30.5], [\"991.5\", 991.5], [\"NaN\", \"___NaN___\"], [\"150.0\", 150.0]], [\"2026-11-20 10:38:02\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-30.3\", -30.3], [\"984.8\", 984.8], [\"NaN\", \"___NaN___\"], [\"148.1\", 148.1]], [\"2026-11-20 10:38:22\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-30.1\", -30.1], [\"984.2\", 984.2], [\"NaN\", \"___NaN___\"], [\"148.8\", 148.8]], [\"2026-11-20 10:38:41\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-29.7\", -29.7], [\"989.4\", 989.4], [\"NaN\", \"___NaN___\"], [\"149.1\", 149.1]], [\"2026-11-20 10:39:02\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-29.5\", -29.5], [\"985.5\", 985.5], [\"NaN\", \"___NaN___\"], [\"149.0\", 149.0]], [\"2026-11-20 10:39:22\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-29.5\", -29.5], [\"980.8\", 980.8], [\"NaN\", \"___NaN___\"], [\"146.4\", 146.4]], [\"2026-11-20 10:39:42\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-29.9\", -29.9], [\"984.8\", 984.8], [\"NaN\", \"___NaN___\"], [\"146.9\", 146.9]], [\"2026-11-20 10:40:01\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-29.7\", -29.7], [\"980.2\", 980.2], [\"NaN\", \"___NaN___\"], [\"147.8\", 147.8]], [\"2026-11-20 10:40:21\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-29.2\", -29.2], [\"974.1\", 974.1], [\"NaN\", \"___NaN___\"], [\"146.8\", 146.8]], [\"2026-11-20 10:40:41\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-29.5\", -29.5], [\"974.2\", 974.2], [\"NaN\", \"___NaN___\"], [\"146.2\", 146.2]], [\"2026-11-20 10:41:02\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-30.5\", -30.5], [\"987.5\", 987.5], [\"NaN\", \"___NaN___\"], [\"148.8\", 148.8]], [\"2026-11-20 10:42:41\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.9\", -19.9], [\"735.7\", 735.7], [\"NaN\", \"___NaN___\"], [\"84.4\", 84.4]], [\"2026-11-20 10:43:01\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.4\", -19.4], [\"736.5\", 736.5], [\"NaN\", \"___NaN___\"], [\"86.2\", 86.2]], [\"2026-11-20 10:43:22\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.4\", -19.4], [\"725.5\", 725.5], [\"NaN\", \"___NaN___\"], [\"83.2\", 83.2]], [\"2026-11-20 10:43:41\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-20.9\", -20.9], [\"751.7\", 751.7], [\"NaN\", \"___NaN___\"], [\"88.5\", 88.5]], [\"2026-11-20 10:44:02\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.9\", -19.9], [\"749.1\", 749.1], [\"NaN\", \"___NaN___\"], [\"88.5\", 88.5]], [\"2026-11-20 10:44:24\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.6\", -19.6], [\"746.6\", 746.6], [\"NaN\", \"___NaN___\"], [\"87.2\", 87.2]], [\"2026-11-20 10:44:41\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.2\", -19.2], [\"739.0\", 739.0], [\"NaN\", \"___NaN___\"], [\"85.2\", 85.2]], [\"2026-11-20 10:45:02\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.0\", -19.0], [\"739.0\", 739.0], [\"NaN\", \"___NaN___\"], [\"85.0\", 85.0]], [\"2026-11-20 10:45:21\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-18.8\", -18.8], [\"732.3\", 732.3], [\"NaN\", \"___NaN___\"], [\"85.1\", 85.1]], [\"2026-11-20 10:45:41\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.2\", -19.2], [\"742.4\", 742.4], [\"NaN\", \"___NaN___\"], [\"87.9\", 87.9]], [\"2026-11-20 10:45:59\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.2\", -19.2], [\"738.2\", 738.2], [\"NaN\", \"___NaN___\"], [\"85.7\", 85.7]], [\"2026-11-20 10:46:00\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.4\", -19.4], [\"738.2\", 738.2], [\"NaN\", \"___NaN___\"], [\"85.8\", 85.8]], [\"2026-11-20 10:46:01\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.4\", -19.4], [\"737.4\", 737.4], [\"NaN\", \"___NaN___\"], [\"85.4\", 85.4]], [\"2026-11-20 10:46:22\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-20.5\", -20.5], [\"740.0\", 740.0], [\"NaN\", \"___NaN___\"], [\"86.1\", 86.1]], [\"2026-11-20 10:46:41\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-20.5\", -20.5], [\"742.5\", 742.5], [\"NaN\", \"___NaN___\"], [\"88.2\", 88.2]], [\"2026-11-20 11:03:41\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.2\", 19.2], [\"810.0\", 810.0], [\"NaN\", \"___NaN___\"], [\"120.6\", 120.6]], [\"2026-11-20 11:04:02\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.4\", 19.4], [\"796.0\", 796.0], [\"NaN\", \"___NaN___\"], [\"118.3\", 118.3]], [\"2026-11-20 11:04:22\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.6\", 19.6], [\"785.7\", 785.7], [\"NaN\", \"___NaN___\"], [\"115.6\", 115.6]], [\"2026-11-20 11:04:41\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.2\", 19.2], [\"786.4\", 786.4], [\"NaN\", \"___NaN___\"], [\"116.0\", 116.0]], [\"2026-11-20 11:05:01\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.4\", 19.4], [\"792.8\", 792.8], [\"NaN\", \"___NaN___\"], [\"120.2\", 120.2]], [\"2026-11-20 11:05:21\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.9\", 19.9], [\"795.2\", 795.2], [\"NaN\", \"___NaN___\"], [\"118.8\", 118.8]], [\"2026-11-20 11:05:41\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.9\", 19.9], [\"789.7\", 789.7], [\"NaN\", \"___NaN___\"], [\"120.8\", 120.8]], [\"2026-11-20 11:06:01\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"20.5\", 20.5], [\"793.7\", 793.7], [\"NaN\", \"___NaN___\"], [\"121.9\", 121.9]], [\"2026-11-20 11:06:01\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"20.5\", 20.5], [\"795.3\", 795.3], [\"NaN\", \"___NaN___\"], [\"118.8\", 118.8]], [\"2026-11-20 11:06:21\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.6\", 19.6], [\"788.1\", 788.1], [\"NaN\", \"___NaN___\"], [\"117.4\", 117.4]], [\"2026-11-20 11:06:22\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.6\", 19.6], [\"788.1\", 788.1], [\"NaN\", \"___NaN___\"], [\"116.0\", 116.0]], [\"2026-11-20 11:06:42\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.0\", 19.0], [\"776.0\", 776.0], [\"NaN\", \"___NaN___\"], [\"114.8\", 114.8]], [\"2026-11-20 11:07:02\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"18.4\", 18.4], [\"791.9\", 791.9], [\"NaN\", \"___NaN___\"], [\"115.2\", 115.2]], [\"2026-11-20 11:08:23\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"30.9\", 30.9], [\"1061.0\", 1061.0], [\"NaN\", \"___NaN___\"], [\"196.5\", 196.5]], [\"2026-11-20 11:08:41\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"31.2\", 31.2], [\"1052.0\", 1052.0], [\"NaN\", \"___NaN___\"], [\"200.4\", 200.4]], [\"2026-11-20 11:09:01\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"31.4\", 31.4], [\"1053.0\", 1053.0], [\"NaN\", \"___NaN___\"], [\"196.5\", 196.5]], [\"2026-11-20 11:09:21\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"31.1\", 31.1], [\"1045.0\", 1045.0], [\"NaN\", \"___NaN___\"], [\"196.7\", 196.7]], [\"2026-11-20 11:09:41\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"30.7\", 30.7], [\"1037.0\", 1037.0], [\"NaN\", \"___NaN___\"], [\"195.8\", 195.8]], [\"2026-11-20 11:10:01\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"31.2\", 31.2], [\"1049.0\", 1049.0], [\"NaN\", \"___NaN___\"], [\"203.1\", 203.1]], [\"2026-11-20 11:10:22\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"32.4\", 32.4], [\"1069.0\", 1069.0], [\"NaN\", \"___NaN___\"], [\"203.5\", 203.5]], [\"2026-11-20 11:10:42\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"32.4\", 32.4], [\"1067.0\", 1067.0], [\"NaN\", \"___NaN___\"], [\"206.4\", 206.4]], [\"2026-11-20 11:11:01\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"32.2\", 32.2], [\"1067.0\", 1067.0], [\"NaN\", \"___NaN___\"], [\"212.3\", 212.3]], [\"2026-11-20 11:11:22\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"32.6\", 32.6], [\"1084.0\", 1084.0], [\"NaN\", \"___NaN___\"], [\"209.2\", 209.2]], [\"2026-11-20 11:12:22\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"39.5\", 39.5], [\"1245.0\", 1245.0], [\"NaN\", \"___NaN___\"], [\"270.8\", 270.8]], [\"2026-11-20 11:12:41\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"41.2\", 41.2], [\"1239.0\", 1239.0], [\"NaN\", \"___NaN___\"], [\"270.4\", 270.4]], [\"2026-11-20 11:13:01\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"40.3\", 40.3], [\"1243.0\", 1243.0], [\"NaN\", \"___NaN___\"], [\"271.9\", 271.9]], [\"2026-11-20 11:13:21\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"39.0\", 39.0], [\"1242.0\", 1242.0], [\"NaN\", \"___NaN___\"], [\"268.3\", 268.3]], [\"2026-11-20 11:13:41\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"39.9\", 39.9], [\"1237.0\", 1237.0], [\"NaN\", \"___NaN___\"], [\"268.9\", 268.9]], [\"2026-11-20 11:14:02\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"40.3\", 40.3], [\"1243.0\", 1243.0], [\"NaN\", \"___NaN___\"], [\"268.0\", 268.0]], [\"2026-11-20 11:14:21\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"40.1\", 40.1], [\"1241.0\", 1241.0], [\"NaN\", \"___NaN___\"], [\"270.0\", 270.0]], [\"2026-11-20 11:14:41\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"41.0\", 41.0], [\"1245.0\", 1245.0], [\"NaN\", \"___NaN___\"], [\"268.6\", 268.6]], [\"2026-11-20 11:15:01\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"41.0\", 41.0], [\"1247.0\", 1247.0], [\"NaN\", \"___NaN___\"], [\"278.5\", 278.5]], [\"2026-11-20 11:15:22\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"41.0\", 41.0], [\"1255.0\", 1255.0], [\"NaN\", \"___NaN___\"], [\"278.8\", 278.8]], [\"2026-11-20 11:18:26\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"50.8\", 50.8], [\"688.2\", 688.2], [\"NaN\", \"___NaN___\"], [\"120.5\", 120.5]], [\"2026-11-20 11:18:41\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"50.1\", 50.1], [\"677.3\", 677.3], [\"NaN\", \"___NaN___\"], [\"118.1\", 118.1]], [\"2026-11-20 11:19:01\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"48.0\", 48.0], [\"658.7\", 658.7], [\"NaN\", \"___NaN___\"], [\"118.5\", 118.5]], [\"2026-11-20 11:19:22\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"49.7\", 49.7], [\"663.5\", 663.5], [\"NaN\", \"___NaN___\"], [\"119.8\", 119.8]], [\"2026-11-20 11:19:41\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"49.5\", 49.5], [\"659.8\", 659.8], [\"NaN\", \"___NaN___\"], [\"118.4\", 118.4]], [\"2026-11-20 11:20:02\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"49.7\", 49.7], [\"669.0\", 669.0], [\"NaN\", \"___NaN___\"], [\"118.5\", 118.5]], [\"2026-11-20 11:20:21\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"49.7\", 49.7], [\"664.5\", 664.5], [\"NaN\", \"___NaN___\"], [\"116.0\", 116.0]], [\"2026-11-20 11:20:42\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"48.7\", 48.7], [\"652.3\", 652.3], [\"NaN\", \"___NaN___\"], [\"115.7\", 115.7]], [\"2026-11-20 11:21:02\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"47.2\", 47.2], [\"649.3\", 649.3], [\"NaN\", \"___NaN___\"], [\"114.3\", 114.3]], [\"2026-11-20 11:21:21\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"47.4\", 47.4], [\"657.7\", 657.7], [\"NaN\", \"___NaN___\"], [\"118.2\", 118.2]], [\"2026-11-20 11:21:42\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"46.1\", 46.1], [\"639.7\", 639.7], [\"NaN\", \"___NaN___\"], [\"112.0\", 112.0]], [\"2026-11-20 11:22:01\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"47.6\", 47.6], [\"652.2\", 652.2], [\"NaN\", \"___NaN___\"], [\"113.3\", 113.3]], [\"2026-11-20 11:22:22\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"46.7\", 46.7], [\"644.5\", 644.5], [\"NaN\", \"___NaN___\"], [\"113.6\", 113.6]], [\"2026-11-20 11:28:21\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"50.6\", 50.6], [\"627.7\", 627.7], [\"NaN\", \"___NaN___\"], [\"111.9\", 111.9]], [\"2026-11-20 11:28:42\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"49.1\", 49.1], [\"614.8\", 614.8], [\"NaN\", \"___NaN___\"], [\"109.8\", 109.8]], [\"2026-11-20 11:29:01\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"48.9\", 48.9], [\"640.0\", 640.0], [\"NaN\", \"___NaN___\"], [\"111.2\", 111.2]], [\"2026-11-20 11:29:21\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"51.0\", 51.0], [\"632.5\", 632.5], [\"NaN\", \"___NaN___\"], [\"112.9\", 112.9]], [\"2026-11-20 11:29:41\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"49.7\", 49.7], [\"627.6\", 627.6], [\"NaN\", \"___NaN___\"], [\"109.5\", 109.5]], [\"2026-11-20 11:30:01\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"49.9\", 49.9], [\"623.7\", 623.7], [\"NaN\", \"___NaN___\"], [\"110.7\", 110.7]], [\"2026-11-20 11:30:21\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"50.2\", 50.2], [\"621.8\", 621.8], [\"NaN\", \"___NaN___\"], [\"111.8\", 111.8]], [\"2026-11-20 11:30:41\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"49.5\", 49.5], [\"609.8\", 609.8], [\"NaN\", \"___NaN___\"], [\"108.3\", 108.3]], [\"2026-11-20 11:31:01\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"48.6\", 48.6], [\"621.6\", 621.6], [\"NaN\", \"___NaN___\"], [\"112.8\", 112.8]], [\"2026-11-20 11:31:21\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"51.2\", 51.2], [\"620.9\", 620.9], [\"NaN\", \"___NaN___\"], [\"114.9\", 114.9]], [\"2026-11-20 11:31:41\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"50.1\", 50.1], [\"623.7\", 623.7], [\"NaN\", \"___NaN___\"], [\"110.4\", 110.4]], [\"2026-11-20 11:32:01\", \"O 40 Pa pres down\", \"Sunroom closed\", 3, 4, [\"49.7\", 49.7], [\"623.7\", 623.7], [\"NaN\", \"___NaN___\"], [\"108.5\", 108.5]], [\"2026-11-20 11:34:41\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"40.1\", 40.1], [\"1122.0\", 1122.0], [\"NaN\", \"___NaN___\"], [\"231.2\", 231.2]], [\"2026-11-20 11:35:01\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"40.8\", 40.8], [\"1126.0\", 1126.0], [\"NaN\", \"___NaN___\"], [\"236.2\", 236.2]], [\"2026-11-20 11:35:21\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"39.0\", 39.0], [\"1131.0\", 1131.0], [\"NaN\", \"___NaN___\"], [\"236.8\", 236.8]], [\"2026-11-20 11:35:42\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"38.6\", 38.6], [\"1138.0\", 1138.0], [\"NaN\", \"___NaN___\"], [\"235.7\", 235.7]], [\"2026-11-20 11:36:01\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"37.8\", 37.8], [\"1135.0\", 1135.0], [\"NaN\", \"___NaN___\"], [\"225.8\", 225.8]], [\"2026-11-20 11:36:21\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"39.3\", 39.3], [\"1134.0\", 1134.0], [\"NaN\", \"___NaN___\"], [\"233.1\", 233.1]], [\"2026-11-20 11:36:41\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"41.6\", 41.6], [\"1144.0\", 1144.0], [\"NaN\", \"___NaN___\"], [\"238.8\", 238.8]], [\"2026-11-20 11:37:01\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"41.0\", 41.0], [\"1136.0\", 1136.0], [\"NaN\", \"___NaN___\"], [\"235.0\", 235.0]], [\"2026-11-20 11:37:21\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"40.3\", 40.3], [\"1140.0\", 1140.0], [\"NaN\", \"___NaN___\"], [\"238.9\", 238.9]], [\"2026-11-20 11:37:41\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"40.6\", 40.6], [\"1147.0\", 1147.0], [\"NaN\", \"___NaN___\"], [\"239.2\", 239.2]], [\"2026-11-20 11:38:26\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"29.9\", 29.9], [\"961.4\", 961.4], [\"NaN\", \"___NaN___\"], [\"171.3\", 171.3]], [\"2026-11-20 11:38:41\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"30.3\", 30.3], [\"944.5\", 944.5], [\"NaN\", \"___NaN___\"], [\"171.2\", 171.2]], [\"2026-11-20 11:38:41\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"30.3\", 30.3], [\"944.5\", 944.5], [\"NaN\", \"___NaN___\"], [\"171.2\", 171.2]], [\"2026-11-20 11:39:01\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"28.8\", 28.8], [\"958.0\", 958.0], [\"NaN\", \"___NaN___\"], [\"169.1\", 169.1]], [\"2026-11-20 11:39:22\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"29.0\", 29.0], [\"943.7\", 943.7], [\"NaN\", \"___NaN___\"], [\"164.6\", 164.6]], [\"2026-11-20 11:39:42\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"28.6\", 28.6], [\"925.8\", 925.8], [\"NaN\", \"___NaN___\"], [\"162.2\", 162.2]], [\"2026-11-20 11:40:01\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"29.0\", 29.0], [\"922.3\", 922.3], [\"NaN\", \"___NaN___\"], [\"159.7\", 159.7]], [\"2026-11-20 11:40:22\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"28.8\", 28.8], [\"934.1\", 934.1], [\"NaN\", \"___NaN___\"], [\"164.1\", 164.1]], [\"2026-11-20 11:40:41\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"29.0\", 29.0], [\"943.0\", 943.0], [\"NaN\", \"___NaN___\"], [\"166.1\", 166.1]], [\"2026-11-20 11:41:01\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"30.1\", 30.1], [\"924.5\", 924.5], [\"NaN\", \"___NaN___\"], [\"157.2\", 157.2]], [\"2026-11-20 11:41:21\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"29.4\", 29.4], [\"924.4\", 924.4], [\"NaN\", \"___NaN___\"], [\"161.0\", 161.0]]]",
           "columnDefs": [
@@ -3093,13 +3093,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_0fe7e1231847467ca5d846252306203a",
+        "layout": "IPY_MODEL_26a5544ec8c4416bb108ff54328aafd5",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "e70a074655aa40f1baa0b3a46020fcb9": {
+    "174f098cccc243f898943bb35b0b5af0": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -3152,7 +3152,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "11d9d67749c84485a3695474999d50f3": {
+    "96a468f0a2c5480a8fa9088333ac04af": {
       "model_name": "StackModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -3167,17 +3167,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "StackView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_624eb444b827479996ecbf5615b8a803",
-          "IPY_MODEL_59d0a6f9329244a297e738f8b4a77ee3",
-          "IPY_MODEL_59d0a6f9329244a297e738f8b4a77ee3",
-          "IPY_MODEL_59d0a6f9329244a297e738f8b4a77ee3",
-          "IPY_MODEL_59d0a6f9329244a297e738f8b4a77ee3",
-          "IPY_MODEL_59d0a6f9329244a297e738f8b4a77ee3",
-          "IPY_MODEL_59d0a6f9329244a297e738f8b4a77ee3",
-          "IPY_MODEL_982c2889c4494bcbac48fcfcfb0b4db8",
-          "IPY_MODEL_982c2889c4494bcbac48fcfcfb0b4db8"
+          "IPY_MODEL_092933235c4d4a75931ca0a29ec9528b",
+          "IPY_MODEL_e4cbb15b4f4f437ba37d57a8790081ea",
+          "IPY_MODEL_e4cbb15b4f4f437ba37d57a8790081ea",
+          "IPY_MODEL_e4cbb15b4f4f437ba37d57a8790081ea",
+          "IPY_MODEL_e4cbb15b4f4f437ba37d57a8790081ea",
+          "IPY_MODEL_e4cbb15b4f4f437ba37d57a8790081ea",
+          "IPY_MODEL_e4cbb15b4f4f437ba37d57a8790081ea",
+          "IPY_MODEL_560f830576184c2da00148ab275ac8dd",
+          "IPY_MODEL_560f830576184c2da00148ab275ac8dd"
         ],
-        "layout": "IPY_MODEL_e70a074655aa40f1baa0b3a46020fcb9",
+        "layout": "IPY_MODEL_174f098cccc243f898943bb35b0b5af0",
         "selected_index": 0,
         "tabbable": null,
         "titles": [
@@ -3194,7 +3194,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "tooltip": null
       }
     },
-    "d25aa8923eeb4fb6a913a4e09955734d": {
+    "75185a7add264962a6841e2177815629": {
       "model_name": "DirectionalLinkModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -3207,16 +3207,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_module_version": "2.0.0",
         "_view_name": null,
         "source": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
           "index"
         ],
         "target": [
-          "IPY_MODEL_11d9d67749c84485a3695474999d50f3",
+          "IPY_MODEL_96a468f0a2c5480a8fa9088333ac04af",
           "selected_index"
         ]
       }
     },
-    "1995ca9669f84ffaab4015001d688272": {
+    "948b08f49cfa4248968b2f31f01c2550": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -3269,7 +3269,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "2156842779904b29b011eccfa417d965": {
+    "b63a1d9e9a0944ae9734f0d9ad58c44d": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -3284,15 +3284,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
-          "IPY_MODEL_11d9d67749c84485a3695474999d50f3"
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
+          "IPY_MODEL_96a468f0a2c5480a8fa9088333ac04af"
         ],
-        "layout": "IPY_MODEL_1995ca9669f84ffaab4015001d688272",
+        "layout": "IPY_MODEL_948b08f49cfa4248968b2f31f01c2550",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "6efd06d45ee143cb8db3c1c663b0d3f1": {
+    "fb66469d26b14540aa9c830b8daab2af": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -3345,7 +3345,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "9d6e2de4d9874000a9f94ac92f70044a": {
+    "bc69b79f9d5b47ab8359984b3d1a50ed": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -3360,8 +3360,8 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
             "bottomStart": "info",
             "bottomEnd": "paging"
           },
-          "order": [],
           "text_in_header_can_be_selected": true,
+          "order": [],
           "table_html": "\u003ctable>\u003cthead>\n    \u003ctr style=\"text-align: right;\">\n      \u003cth>\u003c/th>\n      \u003cth>ts\u003c/th>\n      \u003cth>target_pr\u003c/th>\n      \u003cth>bldg_config\u003c/th>\n      \u003cth>fan_range_real\u003c/th>\n      \u003cth>fan_range_dm32\u003c/th>\n      \u003cth>dm32_pr_a\u003c/th>\n      \u003cth>dm32_flow\u003c/th>\n      \u003cth>dm32_pr_b_est\u003c/th>\n      \u003cth>dm32_flow_est_error\u003c/th>\n      \u003cth>dm32_flow_corrected\u003c/th>\n      \u003cth>dm32_flow_error_message\u003c/th>\n    \u003c/tr>\n  \u003c/thead>\u003c/table>",
           "data_json": "[[10, \"2026-11-17 09:47:00\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-10.9\", -10.9], [\"1373.0\", 1373.0], [\"274.173458\", 274.173457570573], [\"0.000000e+00\", 0.0], [\"1373.000000\", 1373.0], 1], [11, \"2026-11-17 09:47:30\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-11.9\", -11.9], [\"1371.0\", 1371.0], [\"273.432887\", 273.43288729682695], [\"0.000000e+00\", 0.0], [\"1371.000000\", 1371.0], 1], [12, \"2026-11-17 09:48:00\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-9.6\", -9.6], [\"1377.0\", 1377.0], [\"275.643954\", 275.64395356906306], [\"-4.547474e-13\", -4.547473508864641e-13], [\"1377.000000\", 1377.0000000000005], 1], [13, \"2026-11-17 09:48:30\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-10.7\", -10.7], [\"1376.0\", 1376.0], [\"275.262067\", 275.2620674550459], [\"0.000000e+00\", 0.0], [\"1376.000000\", 1376.0], 1], [14, \"2026-11-17 09:49:00\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-11.1\", -11.1], [\"1377.0\", 1377.0], [\"275.616840\", 275.6168401277968], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"1377.000000\", 1377.0000000000002], 1], [15, \"2026-11-17 09:49:30\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-11.9\", -11.9], [\"1377.0\", 1377.0], [\"275.602380\", 275.6023796425324], [\"2.273737e-13\", 2.2737367544323206e-13], [\"1377.000000\", 1376.9999999999998], 1], [16, \"2026-11-17 09:50:00\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-11.5\", -11.5], [\"1377.0\", 1377.0], [\"275.609610\", 275.6096098837086], [\"0.000000e+00\", 0.0], [\"1377.000000\", 1377.0], 1], [17, \"2026-11-17 09:50:30\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-10.4\", -10.4], [\"1374.0\", 1374.0], [\"274.543994\", 274.5439939703487], [\"0.000000e+00\", 0.0], [\"1374.000000\", 1374.0], 1], [18, \"2026-11-17 09:51:00\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-12.0\", -12.0], [\"1370.0\", 1370.0], [\"273.070090\", 273.07008999415194], [\"0.000000e+00\", 0.0], [\"1370.000000\", 1370.0], 1], [19, \"2026-11-17 09:51:30\", \"B -10 Pa depr up\", \"Standard\", 4, 4, [\"-12.0\", -12.0], [\"1372.0\", 1372.0], [\"273.792237\", 273.7922367872912], [\"2.273737e-13\", 2.2737367544323206e-13], [\"1372.000000\", 1371.9999999999998], 1], [20, \"2026-11-17 09:52:00\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-19.0\", -19.0], [\"887.6\", 887.6], [\"121.370204\", 121.37020362327948], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"1926.620535\", 1926.6205348074354], 1], [21, \"2026-11-17 09:52:30\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-19.4\", -19.4], [\"877.5\", 877.5], [\"118.732152\", 118.73215172765416], [\"1.136868e-13\", 1.1368683772161603e-13], [\"1905.567397\", 1905.5673973989562], 1], [22, \"2026-11-17 09:53:00\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-19.9\", -19.9], [\"879.0\", 879.0], [\"119.111694\", 119.11169410837509], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"1908.610661\", 1908.6106612205722], 1], [23, \"2026-11-17 09:53:30\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-19.9\", -19.9], [\"880.5\", 880.5], [\"119.501332\", 119.50133171800644], [\"0.000000e+00\", 0.0], [\"1911.729832\", 1911.7298315271873], 1], [24, \"2026-11-17 09:54:00\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-20.5\", -20.5], [\"878.7\", 878.7], [\"119.022377\", 119.02237682456723], [\"0.000000e+00\", 0.0], [\"1907.894930\", 1907.8949301122336], 1], [25, \"2026-11-17 09:54:30\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-22.6\", -22.6], [\"880.0\", 880.0], [\"119.319848\", 119.3198484396825], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"1910.277635\", 1910.2776350668578], 1], [26, \"2026-11-17 09:55:00\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-20.1\", -20.1], [\"869.8\", 869.8], [\"116.730099\", 116.73009912270865], [\"0.000000e+00\", 0.0], [\"1889.433328\", 1889.4333283773803], 1], [27, \"2026-11-17 09:55:30\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-20.5\", -20.5], [\"863.0\", 863.0], [\"114.978279\", 114.97827850310894], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"1875.201948\", 1875.2019483639062], 1], [28, \"2026-11-17 09:56:00\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-20.7\", -20.7], [\"849.0\", 849.0], [\"111.419351\", 111.41935057746038], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"1845.952221\", 1845.9522212530635], 1], [29, \"2026-11-17 09:56:30\", \"C -20 Pa depr up\", \"Standard\", 3, 4, [\"-20.9\", -20.9], [\"852.5\", 852.5], [\"112.299758\", 112.29975780165623], [\"1.136868e-13\", 1.1368683772161603e-13], [\"1853.230992\", 1853.2309920688692], 1], [30, \"2026-11-17 09:57:00\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-29.2\", -29.2], [\"1097.0\", 1097.0], [\"181.050564\", 181.05056399590237], [\"2.273737e-13\", 2.2737367544323206e-13], [\"2353.098384\", 2353.098384219156], 1], [31, \"2026-11-17 09:57:30\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-28.4\", -28.4], [\"1093.0\", 1093.0], [\"179.830879\", 179.83087898732225], [\"0.000000e+00\", 0.0], [\"2345.158920\", 2345.158920336516], 1], [32, \"2026-11-17 09:58:00\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-29.4\", -29.4], [\"1101.0\", 1101.0], [\"182.284824\", 182.28482364978152], [\"2.273737e-13\", 2.2737367544323206e-13], [\"2361.105543\", 2361.1055432959215], 1], [33, \"2026-11-17 09:58:30\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-29.4\", -29.4], [\"1101.0\", 1101.0], [\"182.284824\", 182.28482364978152], [\"2.273737e-13\", 2.2737367544323206e-13], [\"2361.105543\", 2361.1055432959215], 1], [34, \"2026-11-17 09:59:00\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-28.8\", -28.8], [\"1099.0\", 1099.0], [\"181.676605\", 181.67660472049988], [\"0.000000e+00\", 0.0], [\"2357.163172\", 2357.1631717618016], 1], [35, \"2026-11-17 09:59:30\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-28.4\", -28.4], [\"1105.0\", 1105.0], [\"183.544824\", 183.5448239261574], [\"2.273737e-13\", 2.2737367544323206e-13], [\"2369.251779\", 2369.251779186656], 1], [36, \"2026-11-17 10:00:00\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-30.5\", -30.5], [\"1109.0\", 1109.0], [\"184.750363\", 184.75036287951488], [\"0.000000e+00\", 0.0], [\"2377.019774\", 2377.019774496928], 1], [37, \"2026-11-17 10:00:30\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-30.3\", -30.3], [\"1110.0\", 1110.0], [\"185.065789\", 185.06578911139295], [\"0.000000e+00\", 0.0], [\"2379.048065\", 2379.048064529402], 1], [38, \"2026-11-17 10:01:00\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-30.1\", -30.1], [\"1102.0\", 1102.0], [\"182.581787\", 182.58178697934835], [\"0.000000e+00\", 0.0], [\"2363.028019\", 2363.0280193783447], 1], [39, \"2026-11-17 10:01:30\", \"D -30 Pa depr up\", \"Standard\", 3, 4, [\"-29.9\", -29.9], [\"1109.0\", 1109.0], [\"184.761548\", 184.7615483679405], [\"0.000000e+00\", 0.0], [\"2377.091730\", 2377.0917303089127], 1], [40, \"2026-11-17 10:02:00\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-40.5\", -40.5], [\"800.0\", 800.0], [\"98.981085\", 98.98108453219223], [\"0.000000e+00\", 0.0], [\"2713.969753\", 2713.9697529740865], 1], [41, \"2026-11-17 10:02:30\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-40.3\", -40.3], [\"799.4\", 799.4], [\"98.841031\", 98.84103051244674], [\"0.000000e+00\", 0.0], [\"2711.894166\", 2711.8941664395225], 1], [42, \"2026-11-17 10:03:00\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-41.2\", -41.2], [\"799.1\", 799.1], [\"98.751803\", 98.75180347491529], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2711.603198\", 2711.6031982356117], 1], [43, \"2026-11-17 10:03:30\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-41.0\", -41.0], [\"793.8\", 793.8], [\"97.488923\", 97.48892346127217], [\"0.000000e+00\", 0.0], [\"2694.435238\", 2694.43523771557], 1], [44, \"2026-11-17 10:04:00\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-42.2\", -42.2], [\"796.2\", 796.2], [\"98.038558\", 98.03855806826085], [\"0.000000e+00\", 0.0], [\"2703.042017\", 2703.0420171305136], 1], [45, \"2026-11-17 10:04:30\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-42.0\", -42.0], [\"796.2\", 796.2], [\"98.042406\", 98.04240600147405], [\"2.273737e-13\", 2.2737367544323206e-13], [\"2702.892189\", 2702.892189381535], 1], [46, \"2026-11-17 10:05:00\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-42.0\", -42.0], [\"805.6\", 805.6], [\"100.299750\", 100.2997503990863], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2733.054112\", 2733.054111992202], 1], [47, \"2026-11-17 10:05:30\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-41.8\", -41.8], [\"803.5\", 803.5], [\"99.797341\", 99.79734119478736], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2726.169781\", 2726.169781495841], 1], [48, \"2026-11-17 10:06:00\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-41.8\", -41.8], [\"792.3\", 792.3], [\"97.116324\", 97.11632396009617], [\"2.273737e-13\", 2.2737367544323206e-13], [\"2690.219072\", 2690.219072020543], 1], [49, \"2026-11-17 10:06:30\", \"E -40 Pa depr up\", \"Standard\", 2, 4, [\"-42.7\", -42.7], [\"799.4\", 799.4], [\"98.794869\", 98.7948686243537], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2713.685845\", 2713.6858448891826], 1], [50, \"2026-11-17 10:07:00\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-52.1\", -52.1], [\"899.3\", 899.3], [\"123.817501\", 123.81750109573315], [\"1.136868e-13\", 1.1368683772161603e-13], [\"3038.757920\", 3038.757920121981], 1], [51, \"2026-11-17 10:07:30\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-51.0\", -51.0], [\"901.4\", 901.4], [\"124.394537\", 124.39453706824017], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"3044.670388\", 3044.6703881406343], 1], [52, \"2026-11-17 10:08:00\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-50.6\", -50.6], [\"910.5\", 910.5], [\"126.824037\", 126.82403651452772], [\"0.000000e+00\", 0.0], [\"3073.198241\", 3073.198240727525], 1], [53, \"2026-11-17 10:08:30\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-49.6\", -49.6], [\"909.3\", 909.3], [\"126.522569\", 126.52256883245195], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"3068.739716\", 3068.7397160700807], 1], [54, \"2026-11-17 10:09:00\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-51.8\", -51.8], [\"902.9\", 902.9], [\"124.777145\", 124.77714523956554], [\"0.000000e+00\", 0.0], [\"3049.952425\", 3049.952425028254], 1], [55, \"2026-11-17 10:09:30\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-51.0\", -51.0], [\"901.4\", 901.4], [\"124.394537\", 124.39453706824017], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"3044.670388\", 3044.6703881406343], 1], [56, \"2026-11-17 10:10:00\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-53.3\", -53.3], [\"905.0\", 905.0], [\"125.306475\", 125.30647461090278], [\"0.000000e+00\", 0.0], [\"3057.595929\", 3057.595928804298], 1], [57, \"2026-11-17 10:10:30\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-49.6\", -49.6], [\"906.9\", 906.9], [\"125.882600\", 125.88259982379543], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"3061.145809\", 3061.1458085827517], 1], [58, \"2026-11-17 10:11:00\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-51.4\", -51.4], [\"907.0\", 907.0], [\"125.874966\", 125.87496622567959], [\"1.136868e-13\", 1.1368683772161603e-13], [\"3062.658628\", 3062.658628198228], 1], [59, \"2026-11-17 10:11:30\", \"F -50 Pa depr up\", \"Standard\", 2, 4, [\"-50.6\", -50.6], [\"914.1\", 914.1], [\"127.787608\", 127.78760796140904], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"3084.580856\", 3084.5808561168587], 1], [62, \"2026-11-17 10:54:51\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-52.1\", -52.1], [\"902.2\", 902.2], [\"124.585701\", 124.5857008907153], [\"0.000000e+00\", 0.0], [\"3047.937329\", 3047.937329163162], 1], [63, \"2026-11-17 10:54:53\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-51.9\", -51.9], [\"900.7\", 900.7], [\"124.191914\", 124.19191416979751], [\"0.000000e+00\", 0.0], [\"3043.056042\", 3043.056041501006], 1], [64, \"2026-11-17 10:55:14\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-51.9\", -51.9], [\"902.2\", 902.2], [\"124.589511\", 124.58951062127458], [\"0.000000e+00\", 0.0], [\"3047.803810\", 3047.803809935119], 1], [65, \"2026-11-17 10:55:34\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-53.4\", -53.4], [\"907.2\", 907.2], [\"125.890171\", 125.8901711934543], [\"0.000000e+00\", 0.0], [\"3064.619784\", 3064.6197835900994], 1], [66, \"2026-11-17 10:55:54\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-52.7\", -52.7], [\"897.2\", 897.2], [\"123.251046\", 123.25104607765464], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"3032.511283\", 3032.5112825680712], 1], [67, \"2026-11-17 10:56:14\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-52.7\", -52.7], [\"903.6\", 903.6], [\"124.945851\", 124.94585113339524], [\"0.000000e+00\", 0.0], [\"3052.767584\", 3052.767584474977], 1], [68, \"2026-11-17 10:56:34\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-52.5\", -52.5], [\"905.0\", 905.0], [\"125.321709\", 125.32170934386455], [\"0.000000e+00\", 0.0], [\"3057.063435\", 3057.063434766947], 1], [69, \"2026-11-17 10:56:54\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-51.8\", -51.8], [\"912.7\", 912.7], [\"127.389684\", 127.38968361121586], [\"1.136868e-13\", 1.1368683772161603e-13], [\"3080.947881\", 3080.9478806539532], 1], [70, \"2026-11-17 10:57:04\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-51.8\", -51.8], [\"901.4\", 901.4], [\"124.379297\", 124.37929694755653], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"3045.204959\", 3045.2049590254546], 1], [71, \"2026-11-17 10:57:14\", \"G -50 Pa depr down\", \"Standard\", 2, 4, [\"-52.1\", -52.1], [\"910.7\", 910.7], [\"126.848938\", 126.84893798823532], [\"1.136868e-13\", 1.1368683772161603e-13], [\"3074.823902\", 3074.8239017553483], 1], [72, \"2026-11-17 10:58:27\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-41.6\", -41.6], [\"789.8\", 789.8], [\"96.526115\", 96.52611529593369], [\"1.136868e-13\", 1.1368683772161603e-13], [\"2682.037747\", 2682.037746965192], 1], [73, \"2026-11-17 10:58:36\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-42.3\", -42.3], [\"776.3\", 776.3], [\"93.332492\", 93.33249153289115], [\"1.136868e-13\", 1.1368683772161603e-13], [\"2639.172980\", 2639.17298049655], 1], [74, \"2026-11-17 10:58:56\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-39.0\", -39.0], [\"773.6\", 773.6], [\"92.765726\", 92.76572621725653], [\"1.136868e-13\", 1.1368683772161603e-13], [\"2627.948520\", 2627.9485195912985], 1], [75, \"2026-11-17 10:59:16\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-39.7\", -39.7], [\"776.9\", 776.9], [\"93.522943\", 93.52294251509963], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2639.110404\", 2639.1104043541236], 1], [76, \"2026-11-17 10:59:36\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-41.0\", -41.0], [\"772.2\", 772.2], [\"92.401050\", 92.40104969029001], [\"0.000000e+00\", 0.0], [\"2624.981353\", 2624.981353417094], 1], [77, \"2026-11-17 10:59:46\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-41.0\", -41.0], [\"770.6\", 770.6], [\"92.028964\", 92.02896381979417], [\"1.136868e-13\", 1.1368683772161603e-13], [\"2619.830678\", 2619.830678379492], 1], [78, \"2026-11-17 10:59:56\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-42.5\", -42.5], [\"769.9\", 769.9], [\"91.837458\", 91.83745796494175], [\"1.136868e-13\", 1.1368683772161603e-13], [\"2618.735735\", 2618.735735284533], 1], [79, \"2026-11-17 11:00:16\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-38.6\", -38.6], [\"776.8\", 776.8], [\"93.520747\", 93.5207465757823], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2637.945062\", 2637.945061869761], 1], [80, \"2026-11-17 11:00:33\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-39.0\", -39.0], [\"779.3\", 779.3], [\"94.098717\", 94.0987167807269], [\"0.000000e+00\", 0.0], [\"2646.298959\", 2646.2989592372455], 1], [81, \"2026-11-17 11:00:36\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-39.5\", -39.5], [\"778.5\", 778.5], [\"93.901489\", 93.90148860304625], [\"0.000000e+00\", 0.0], [\"2644.106718\", 2644.1067182151214], 1], [82, \"2026-11-17 11:00:56\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-39.3\", -39.3], [\"771.2\", 771.2], [\"92.201199\", 92.20119856053766], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2620.450457\", 2620.4504572410046], 1], [83, \"2026-11-17 11:01:16\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-39.5\", -39.5], [\"767.2\", 767.2], [\"91.269422\", 91.26942158690773], [\"0.000000e+00\", 0.0], [\"2607.719871\", 2607.7198708152528], 1], [84, \"2026-11-17 11:01:36\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-40.5\", -40.5], [\"772.1\", 772.1], [\"92.387415\", 92.38741538682729], [\"0.000000e+00\", 0.0], [\"2624.274108\", 2624.2741083579053], 1], [85, \"2026-11-17 11:01:56\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-40.6\", -40.6], [\"770.5\", 770.5], [\"92.013444\", 92.0134439981829], [\"0.000000e+00\", 0.0], [\"2619.199874\", 2619.1998738457623], 1], [86, \"2026-11-17 11:02:16\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-40.8\", -40.8], [\"771.4\", 771.4], [\"92.218780\", 92.21878020358069], [\"0.000000e+00\", 0.0], [\"2622.251855\", 2622.2518550511318], 1], [87, \"2026-11-17 11:02:36\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-41.0\", -41.0], [\"773.0\", 773.0], [\"92.587342\", 92.58734153394325], [\"0.000000e+00\", 0.0], [\"2627.556389\", 2627.5563886991367], 1], [88, \"2026-11-17 11:02:56\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-40.6\", -40.6], [\"769.7\", 769.7], [\"91.827671\", 91.82767142412547], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2616.623917\", 2616.623916955751], 1], [89, \"2026-11-17 11:03:16\", \"H -40 Pa depr down\", \"Standard\", 2, 4, [\"-40.5\", -40.5], [\"775.4\", 775.4], [\"93.156850\", 93.15684952034114], [\"1.136868e-13\", 1.1368683772161603e-13], [\"2634.896425\", 2634.8964254308203], 1], [90, \"2026-11-17 11:04:06\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-29.5\", -29.5], [\"651.3\", 651.3], [\"66.420495\", 66.42049501503502], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2223.388694\", 2223.388693858964], 1], [91, \"2026-11-17 11:04:28\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-29.4\", -29.4], [\"649.4\", 649.4], [\"66.042230\", 66.04223014709336], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2217.093908\", 2217.0939077291537], 1], [92, \"2026-11-17 11:04:48\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-27.7\", -27.7], [\"656.8\", 656.8], [\"67.561764\", 67.5617640638919], [\"1.136868e-13\", 1.1368683772161603e-13], [\"2239.726391\", 2239.726391497101], 1], [93, \"2026-11-17 11:05:08\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-28.2\", -28.2], [\"649.3\", 649.3], [\"66.045620\", 66.04562034445155], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2215.678208\", 2215.678208102649], 1], [94, \"2026-11-17 11:05:28\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-28.6\", -28.6], [\"648.4\", 648.4], [\"65.858102\", 65.85810245163356], [\"1.136868e-13\", 1.1368683772161603e-13], [\"2213.101171\", 2213.101171110032], 1], [95, \"2026-11-17 11:05:48\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-30.1\", -30.1], [\"644.8\", 644.8], [\"65.112208\", 65.11220817579337], [\"1.136868e-13\", 1.1368683772161603e-13], [\"2202.708591\", 2202.7085906393445], 1], [96, \"2026-11-17 11:06:08\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-29.2\", -29.2], [\"648.5\", 648.5], [\"65.866373\", 65.86637342419455], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2213.973031\", 2213.9730308726757], 1], [97, \"2026-11-17 11:06:28\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-29.4\", -29.4], [\"647.6\", 647.6], [\"65.682949\", 65.68294882245962], [\"1.136868e-13\", 1.1368683772161603e-13], [\"2211.215348\", 2211.2153476977724], 1], [98, \"2026-11-17 11:06:48\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-29.9\", -29.9], [\"644.8\", 644.8], [\"65.116105\", 65.11610515117373], [\"0.000000e+00\", 0.0], [\"2202.525983\", 2202.5259827844707], 1], [99, \"2026-11-17 11:07:08\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-30.3\", -30.3], [\"643.9\", 643.9], [\"64.929703\", 64.92970255564867], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2199.952089\", 2199.952088513562], 1], [100, \"2026-11-17 11:07:28\", \"I -30 Pa depr down\", \"Standard\", 2, 4, [\"-29.4\", -29.4], [\"642.8\", 642.8], [\"64.729247\", 64.7292468605971], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2195.535452\", 2195.5354520325363], 1], [101, \"2026-11-17 11:09:38\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-19.9\", -19.9], [\"853.4\", 853.4], [\"112.546762\", 112.54676172260548], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"1855.267968\", 1855.2679683635492], 1], [102, \"2026-11-17 11:10:00\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-21.3\", -21.3], [\"857.2\", 857.2], [\"113.484276\", 113.48427582294163], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"1862.979131\", 1862.9791307651828], 1], [103, \"2026-11-17 11:10:20\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-20.1\", -20.1], [\"856.3\", 856.3], [\"113.278525\", 113.27852474328314], [\"1.136868e-13\", 1.1368683772161603e-13], [\"1861.289540\", 1861.2895404623603], 1], [104, \"2026-11-17 11:10:40\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-19.9\", -19.9], [\"852.6\", 852.6], [\"112.344206\", 112.34420631234015], [\"1.136868e-13\", 1.1368683772161603e-13], [\"1853.597712\", 1853.5977123979383], 1], [105, \"2026-11-17 11:11:00\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-20.9\", -20.9], [\"852.7\", 852.7], [\"112.350377\", 112.35037722320979], [\"1.136868e-13\", 1.1368683772161603e-13], [\"1853.648619\", 1853.6486194699517], 1], [106, \"2026-11-17 11:11:20\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-20.9\", -20.9], [\"851.2\", 851.2], [\"111.970973\", 111.97097288605949], [\"0.000000e+00\", 0.0], [\"1850.516111\", 1850.5161107529887], 1], [107, \"2026-11-17 11:11:40\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-19.9\", -19.9], [\"856.3\", 856.3], [\"113.282351\", 113.28235141331497], [\"0.000000e+00\", 0.0], [\"1861.320978\", 1861.3209783751088], 1], [108, \"2026-11-17 11:12:00\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-20.5\", -20.5], [\"851.9\", 851.9], [\"112.155615\", 112.15561545091236], [\"1.136868e-13\", 1.1368683772161603e-13], [\"1852.041253\", 1852.0412528818345], 1], [109, \"2026-11-17 11:12:20\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-20.7\", -20.7], [\"844.5\", 844.5], [\"110.286941\", 110.2869411457707], [\"1.136868e-13\", 1.1368683772161603e-13], [\"1836.547606\", 1836.5476060241556], 1], [110, \"2026-11-17 11:12:40\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-19.6\", -19.6], [\"848.1\", 848.1], [\"111.213530\", 111.21352950432069], [\"0.000000e+00\", 0.0], [\"1844.246452\", 1844.2464516179675], 1], [111, \"2026-11-17 11:12:58\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-21.1\", -21.1], [\"851.2\", 851.2], [\"111.967144\", 111.96714437432065], [\"1.136868e-13\", 1.1368683772161603e-13], [\"1850.484474\", 1850.4844740571932], 1], [112, \"2026-11-17 11:13:00\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-20.9\", -20.9], [\"851.2\", 851.2], [\"111.970973\", 111.97097288605949], [\"0.000000e+00\", 0.0], [\"1850.516111\", 1850.5161107529887], 1], [113, \"2026-11-17 11:13:20\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-17.5\", -17.5], [\"853.9\", 853.9], [\"112.719370\", 112.71936972907322], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"1856.690095\", 1856.6900946531628], 1], [114, \"2026-11-17 11:13:40\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-19.2\", -19.2], [\"847.3\", 847.3], [\"111.019685\", 111.01968493627287], [\"0.000000e+00\", 0.0], [\"1842.638495\", 1842.6384949548556], 1], [115, \"2026-11-17 11:14:00\", \"J -20 Pa depr down\", \"Standard\", 3, 4, [\"-20.1\", -20.1], [\"845.9\", 845.9], [\"110.650199\", 110.65019864130069], [\"0.000000e+00\", 0.0], [\"1839.569683\", 1839.5696829448348], 1], [116, \"2026-11-17 11:17:28\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"18.6\", 18.6], [\"763.0\", 763.0], [\"109.302879\", 109.30287889908567], [\"0.000000e+00\", 0.0], [\"1665.523177\", 1665.5231765100698], 1], [117, \"2026-11-17 11:17:50\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"18.8\", 18.8], [\"752.3\", 752.3], [\"107.049404\", 107.04940382541345], [\"0.000000e+00\", 0.0], [\"1642.842898\", 1642.8428981445652], 1], [118, \"2026-11-17 11:18:10\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"18.3\", 18.3], [\"758.1\", 758.1], [\"107.883173\", 107.88317266166226], [\"0.000000e+00\", 0.0], [\"1655.211002\", 1655.211001506848], 1], [119, \"2026-11-17 11:18:29\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"21.1\", 21.1], [\"748.4\", 748.4], [\"108.419566\", 108.41956640044134], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"1634.165095\", 1634.1650946665252], 1], [120, \"2026-11-17 11:18:49\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"22.0\", 22.0], [\"759.2\", 759.2], [\"111.763868\", 111.76386846307987], [\"0.000000e+00\", 0.0], [\"1656.879501\", 1656.8795012933433], 1], [121, \"2026-11-17 11:19:10\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"19.6\", 19.6], [\"763.1\", 763.1], [\"110.306617\", 110.30661700439404], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"1665.557496\", 1665.557496461971], 1], [122, \"2026-11-17 11:19:29\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"19.2\", 19.2], [\"760.6\", 760.6], [\"109.339252\", 109.33925171255086], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"1660.340337\", 1660.3403365365089], 1], [123, \"2026-11-17 11:19:50\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"19.9\", 19.9], [\"768.0\", 768.0], [\"111.732719\", 111.73271930940777], [\"2.273737e-13\", 2.2737367544323206e-13], [\"1675.864367\", 1675.864367134398], 1], [124, \"2026-11-17 11:20:10\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"19.8\", 19.8], [\"792.8\", 792.8], [\"117.458732\", 117.45873220039583], [\"0.000000e+00\", 0.0], [\"1728.206704\", 1728.2067044108032], 1], [125, \"2026-11-17 11:20:29\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"19.8\", 19.8], [\"763.9\", 763.9], [\"110.687129\", 110.68712935277958], [\"0.000000e+00\", 0.0], [\"1667.213959\", 1667.2139592058124], 1], [126, \"2026-11-17 11:20:49\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"20.9\", 20.9], [\"763.2\", 763.2], [\"111.604569\", 111.60456918679864], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"1665.538695\", 1665.5386953132186], 1], [127, \"2026-11-17 11:21:10\", \"K +20 Pa pres up\", \"Standard\", 3, 4, [\"21.8\", 21.8], [\"740.1\", 740.1], [\"107.234996\", 107.23499614568497], [\"0.000000e+00\", 0.0], [\"1616.434260\", 1616.4342601502321], 1], [128, \"2026-11-17 11:23:24\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"30.1\", 30.1], [\"992.7\", 992.7], [\"180.069979\", 180.06997875402263], [\"0.000000e+00\", 0.0], [\"2141.619485\", 2141.6194852965755], 1], [129, \"2026-11-17 11:24:44\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"32.6\", 32.6], [\"1008.0\", 1008.0], [\"186.929747\", 186.9297472342806], [\"-3.410605e-13\", -3.410605131648481e-13], [\"2172.525922\", 2172.5259220580924], 1], [130, \"2026-11-17 11:25:03\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"31.1\", 31.1], [\"1032.0\", 1032.0], [\"192.476233\", 192.47623317492503], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"2221.569639\", 2221.569639468115], 1], [131, \"2026-11-17 11:25:23\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"31.8\", 31.8], [\"1022.0\", 1022.0], [\"190.223261\", 190.22326110426468], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2201.149898\", 2201.1498984954856], 1], [132, \"2026-11-17 11:25:43\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"34.8\", 34.8], [\"994.4\", 994.4], [\"185.168326\", 185.16832601362745], [\"-1.136868e-12\", -1.1368683772161603e-12], [\"2144.461863\", 2144.4618625143844], 1], [133, \"2026-11-17 11:26:04\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"33.1\", 33.1], [\"1003.0\", 1003.0], [\"185.974343\", 185.9743434436082], [\"-5.684342e-13\", -5.684341886080801e-13], [\"2162.257674\", 2162.2576735732528], 1], [134, \"2026-11-17 11:26:22\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"32.0\", 32.0], [\"1015.0\", 1015.0], [\"188.374815\", 188.37481509334867], [\"-3.410605e-13\", -3.410605131648481e-13], [\"2186.872932\", 2186.872932247601], 1], [135, \"2026-11-17 11:26:23\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"32.0\", 32.0], [\"1016.0\", 1016.0], [\"188.666245\", 188.6662451094125], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2188.909781\", 2188.909781186765], 1], [136, \"2026-11-17 11:26:43\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"32.7\", 32.7], [\"1001.0\", 1001.0], [\"185.005067\", 185.00506688812357], [\"-5.684342e-13\", -5.684341886080801e-13], [\"2158.227989\", 2158.2279893079985], 1], [137, \"2026-11-17 11:27:03\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"34.4\", 34.4], [\"1009.0\", 1009.0], [\"188.985696\", 188.98569627383446], [\"-9.094947e-13\", -9.094947017729282e-13], [\"2174.326695\", 2174.326694675091], 1], [138, \"2026-11-17 11:27:23\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"32.4\", 32.4], [\"1022.0\", 1022.0], [\"190.811970\", 190.8119702965261], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"2201.071459\", 2201.071459246844], 1], [139, \"2026-11-17 11:27:43\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"32.6\", 32.6], [\"1024.0\", 1024.0], [\"191.594403\", 191.59440279889617], [\"-4.547474e-13\", -4.547473508864641e-13], [\"2205.114081\", 2205.114081021216], 1], [140, \"2026-11-17 11:28:03\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"31.4\", 31.4], [\"1020.0\", 1020.0], [\"189.245484\", 189.2454842835925], [\"-3.410605e-13\", -3.410605131648481e-13], [\"2197.132385\", 2197.1323853650883], 1], [141, \"2026-11-17 11:28:23\", \"L +30 Pa pres up\", \"Standard\", 3, 4, [\"31.8\", 31.8], [\"1015.0\", 1015.0], [\"188.178581\", 188.17858146903572], [\"-3.410605e-13\", -3.410605131648481e-13], [\"2186.899268\", 2186.899268123498], 1], [142, \"2026-11-17 11:29:32\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"38.0\", 38.0], [\"1151.0\", 1151.0], [\"235.880221\", 235.88022113413027], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"2460.035295\", 2460.035294954178], 1], [143, \"2026-11-17 11:29:52\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"38.4\", 38.4], [\"1152.0\", 1152.0], [\"236.593136\", 236.59313631048255], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"2461.979598\", 2461.9795981617413], 1], [144, \"2026-11-17 11:30:12\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"39.0\", 39.0], [\"1145.0\", 1145.0], [\"234.943885\", 234.94388488664626], [\"-9.094947e-13\", -9.094947017729282e-13], [\"2447.969496\", 2447.9694959456183], 1], [145, \"2026-11-17 11:30:32\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"41.8\", 41.8], [\"1148.0\", 1148.0], [\"238.649890\", 238.64988983731575], [\"-2.046363e-12\", -2.0463630789890885e-12], [\"2453.622427\", 2453.622427255881], 1], [146, \"2026-11-17 11:30:52\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"41.0\", 41.0], [\"1151.0\", 1151.0], [\"238.824554\", 238.82455405704715], [\"-1.136868e-12\", -1.1368683772161603e-12], [\"2459.689246\", 2459.689245697564], 1], [147, \"2026-11-17 11:31:12\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"40.8\", 40.8], [\"1154.0\", 1154.0], [\"239.589899\", 239.58989855451847], [\"-1.136868e-12\", -1.1368683772161603e-12], [\"2465.683339\", 2465.6833393741736], 1], [148, \"2026-11-17 11:31:13\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"40.8\", 40.8], [\"1154.0\", 1154.0], [\"239.589899\", 239.58989855451847], [\"-1.136868e-12\", -1.1368683772161603e-12], [\"2465.683339\", 2465.6833393741736], 1], [149, \"2026-11-17 11:31:33\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"41.2\", 41.2], [\"1152.0\", 1152.0], [\"239.341186\", 239.34118619833987], [\"-1.364242e-12\", -1.3642420526593924e-12], [\"2461.656912\", 2461.6569116627343], 1], [150, \"2026-11-17 11:31:52\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"39.9\", 39.9], [\"1163.0\", 1163.0], [\"241.602355\", 241.60235494814242], [\"-6.821210e-13\", -6.821210263296962e-13], [\"2483.679936\", 2483.6799362826423], 1], [151, \"2026-11-17 11:32:12\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"39.1\", 39.1], [\"1172.0\", 1172.0], [\"243.729159\", 243.72915885907665], [\"-6.821210e-13\", -6.821210263296962e-13], [\"2501.634768\", 2501.6347679161777], 1], [152, \"2026-11-17 11:32:32\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"40.1\", 40.1], [\"1156.0\", 1156.0], [\"239.544978\", 239.5449782093458], [\"-9.094947e-13\", -9.094947017729282e-13], [\"2469.742626\", 2469.742626385209], 1], [153, \"2026-11-17 11:32:52\", \"L +40 Pa pres up\", \"Standard\", 3, 4, [\"39.9\", 39.9], [\"1154.0\", 1154.0], [\"238.706593\", 238.70659305832137], [\"-9.094947e-13\", -9.094947017729282e-13], [\"2465.786872\", 2465.786872038535], 1], [154, \"2026-11-17 11:35:55\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"52.7\", 52.7], [\"810.3\", 810.3], [\"153.931259\", 153.93125858198286], [\"1.136868e-13\", 1.1368683772161603e-13], [\"2756.001866\", 2756.00186649333], 1], [155, \"2026-11-17 11:36:15\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"51.8\", 51.8], [\"811.0\", 811.0], [\"153.218401\", 153.21840070011976], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2757.578244\", 2757.578243876608], 1], [156, \"2026-11-17 11:36:35\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"53.3\", 53.3], [\"797.1\", 797.1], [\"151.340168\", 151.34016824406757], [\"-9.094947e-13\", -9.094947017729282e-13], [\"2714.225103\", 2714.225103266197], 1], [157, \"2026-11-17 11:36:54\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"51.9\", 51.9], [\"799.3\", 799.3], [\"150.493939\", 150.49393865347162], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2720.223065\", 2720.2230646430767], 1], [158, \"2026-11-17 11:37:14\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"51.8\", 51.8], [\"801.7\", 801.7], [\"150.972003\", 150.97200250904768], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2727.830019\", 2727.830018500868], 1], [159, \"2026-11-17 11:37:35\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"51.2\", 51.2], [\"790.6\", 790.6], [\"147.731246\", 147.7312460096479], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"2691.837284\", 2691.8372843939146], 1], [160, \"2026-11-17 11:37:55\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"51.6\", 51.6], [\"798.5\", 798.5], [\"150.007989\", 150.00798910665907], [\"0.000000e+00\", 0.0], [\"2717.438696\", 2717.4386960268557], 1], [161, \"2026-11-17 11:38:15\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"50.6\", 50.6], [\"797.7\", 797.7], [\"148.835670\", 148.83566977409708], [\"1.136868e-13\", 1.1368683772161603e-13], [\"2714.131463\", 2714.131462743759], 1], [162, \"2026-11-17 11:38:34\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"51.4\", 51.4], [\"804.0\", 804.0], [\"151.133206\", 151.1332057065945], [\"2.273737e-13\", 2.2737367544323206e-13], [\"2734.893410\", 2734.893409608954], 1], [163, \"2026-11-17 11:38:55\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"51.9\", 51.9], [\"803.3\", 803.3], [\"151.454989\", 151.45498947358456], [\"1.136868e-13\", 1.1368683772161603e-13], [\"2733.024067\", 2733.0240667728203], 1], [164, \"2026-11-17 11:39:14\", \"L +50 Pa pres up\", \"Standard\", 2, 4, [\"51.6\", 51.6], [\"801.7\", 801.7], [\"150.775849\", 150.7758485159479], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2727.681511\", 2727.6815105056653], 1]]",
           "columnDefs": [
@@ -3422,13 +3422,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_6efd06d45ee143cb8db3c1c663b0d3f1",
+        "layout": "IPY_MODEL_fb66469d26b14540aa9c830b8daab2af",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "d51a703aa05e4fd28c4c3bfa5b51ccff": {
+    "eac2ee3347d742538a9a2e290d4de740": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -3481,7 +3481,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "4e935afc73194800a0410ff683757a45": {
+    "d495b233a2b9417c886f98edc88e0905": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -3496,8 +3496,8 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
             "bottomStart": "info",
             "bottomEnd": "paging"
           },
-          "order": [],
           "text_in_header_can_be_selected": true,
+          "order": [],
           "table_html": "\u003ctable>\u003cthead>\n    \u003ctr style=\"text-align: right;\">\n      \u003cth>\u003c/th>\n      \u003cth>ts\u003c/th>\n      \u003cth>target_pr\u003c/th>\n      \u003cth>bldg_config\u003c/th>\n      \u003cth>fan_range_real\u003c/th>\n      \u003cth>fan_range_dm32\u003c/th>\n      \u003cth>dm32_pr_a\u003c/th>\n      \u003cth>dm32_flow\u003c/th>\n      \u003cth>dm32_pr_b_est\u003c/th>\n      \u003cth>dm32_flow_est_error\u003c/th>\n      \u003cth>dm32_flow_corrected\u003c/th>\n      \u003cth>dm32_flow_error_message\u003c/th>\n    \u003c/tr>\n  \u003c/thead>\u003c/table>",
           "data_json": "[[25, \"2026-11-19 15:02:20\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-19.9\", -19.9], [\"827.8\", 827.8], [\"106.143913\", 106.14391313130136], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2788.141461\", 2788.141460853339], 1], [26, \"2026-11-19 15:02:40\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-19.6\", -19.6], [\"816.2\", 816.2], [\"103.302415\", 103.30241493969012], [\"0.000000e+00\", 0.0], [\"2750.575286\", 2750.575285757373], 1], [27, \"2026-11-19 15:03:00\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-19.4\", -19.4], [\"815.5\", 815.5], [\"103.135525\", 103.135525231687], [\"0.000000e+00\", 0.0], [\"2748.172361\", 2748.172360994888], 1], [28, \"2026-11-19 15:03:20\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-20.5\", -20.5], [\"820.2\", 820.2], [\"104.263117\", 104.26311718850305], [\"0.000000e+00\", 0.0], [\"2764.119939\", 2764.119938580552], 1], [29, \"2026-11-19 15:03:40\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-20.1\", -20.1], [\"821.7\", 821.7], [\"104.638581\", 104.63858125153229], [\"0.000000e+00\", 0.0], [\"2768.656090\", 2768.6560904165867], 1], [30, \"2026-11-19 15:04:01\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-19.9\", -19.9], [\"818.6\", 818.6], [\"103.882958\", 103.88295812754546], [\"0.000000e+00\", 0.0], [\"2758.527227\", 2758.527226706943], 1], [31, \"2026-11-19 15:04:20\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-19.6\", -19.6], [\"820.9\", 820.9], [\"104.451957\", 104.45195703407695], [\"0.000000e+00\", 0.0], [\"2765.714042\", 2765.7140416045117], 1], [32, \"2026-11-19 15:04:40\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-18.8\", -18.8], [\"822.3\", 822.3], [\"104.810806\", 104.81080645133117], [\"0.000000e+00\", 0.0], [\"2769.636312\", 2769.63631177707], 1], [33, \"2026-11-19 15:05:00\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-19.4\", -19.4], [\"822.4\", 822.4], [\"104.823844\", 104.82384409154426], [\"1.136868e-13\", 1.1368683772161603e-13], [\"2770.397395\", 2770.3973946096753], 1], [34, \"2026-11-19 15:05:20\", \"C 20 Pa depr up\", \"Closet closed\", 2, 4, [\"-19.8\", -19.8], [\"820.1\", 820.1], [\"104.252057\", 104.25205694256128], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2763.284553\", 2763.284552785986], 1], [35, \"2026-11-19 15:08:40\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-30.7\", -30.7], [\"536.0\", 536.0], [\"45.161342\", 45.16134221244763], [\"-1.455192e-11\", -1.4551915228366852e-11], [\"3842.763910\", 3842.7639099831076], 1], [36, \"2026-11-19 15:09:01\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-31.6\", -31.6], [\"541.7\", 541.7], [\"46.104296\", 46.104296185565815], [\"-1.762146e-11\", -1.7621459846850485e-11], [\"3884.333062\", 3884.3330617090965], 1], [37, \"2026-11-19 15:09:20\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-31.4\", -31.4], [\"542.8\", 542.8], [\"46.294691\", 46.29469051213445], [\"-1.580247e-11\", -1.5802470443304628e-11], [\"3891.554919\", 3891.5549194491296], 1], [38, \"2026-11-19 15:09:21\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-31.4\", -31.4], [\"542.8\", 542.8], [\"46.294691\", 46.29469051213445], [\"-1.580247e-11\", -1.5802470443304628e-11], [\"3891.554919\", 3891.5549194491296], 1], [39, \"2026-11-19 15:09:40\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-32.0\", -32.0], [\"546.2\", 546.2], [\"46.861489\", 46.86148854324522], [\"-1.807621e-11\", -1.807620719773695e-11], [\"3916.456072\", 3916.456072228047], 1], [40, \"2026-11-19 15:10:00\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-31.6\", -31.6], [\"542.8\", 542.8], [\"46.290765\", 46.29076489837054], [\"-1.716671e-11\", -1.716671249596402e-11], [\"3891.979853\", 3891.979852640889], 1], [41, \"2026-11-19 15:10:20\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-31.8\", -31.8], [\"541.7\", 541.7], [\"46.100370\", 46.100370284581764], [\"-1.921308e-11\", -1.921307557495311e-11], [\"3884.758730\", 3884.758730338584], 1], [42, \"2026-11-19 15:10:40\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-31.4\", -31.4], [\"538.3\", 538.3], [\"45.534083\", 45.53408276966632], [\"-1.818989e-11\", -1.8189894035458565e-11], [\"3860.265214\", 3860.265214009932], 1], [43, \"2026-11-19 15:11:01\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-30.7\", -30.7], [\"547.1\", 547.1], [\"47.040710\", 47.0407097889075], [\"-9.663381e-12\", -9.663381206337363e-12], [\"3919.966335\", 3919.966335091015], 1], [44, \"2026-11-19 15:11:20\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-31.1\", -31.1], [\"541.6\", 541.6], [\"46.097177\", 46.09717668829825], [\"-1.443823e-11\", -1.4438228390645236e-11], [\"3882.573336\", 3882.5733360734876], 1], [45, \"2026-11-19 15:11:40\", \"D 30 Pa depr up\", \"Closet closed\", 1, 4, [\"-31.6\", -31.6], [\"545.0\", 545.0], [\"46.664754\", 46.66475365411601], [\"-1.602984e-11\", -1.602984411874786e-11], [\"3907.271404\", 3907.2714040688143], 1], [46, \"2026-11-19 15:12:20\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-40.3\", -40.3], [\"619.8\", 619.8], [\"60.035486\", 60.03548643404676], [\"-4.001777e-11\", -4.001776687800884e-11], [\"4441.553017\", 4441.5530167034685], 1], [47, \"2026-11-19 15:12:40\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-40.6\", -40.6], [\"628.6\", 628.6], [\"61.726818\", 61.72681773085795], [\"-3.353762e-11\", -3.353761712787673e-11], [\"4502.525991\", 4502.525990790375], 1], [48, \"2026-11-19 15:13:01\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-40.3\", -40.3], [\"631.5\", 631.5], [\"62.296707\", 62.296707109423544], [\"-2.683009e-11\", -2.6830093702301383e-11], [\"4521.863990\", 4521.863989606781], 1], [49, \"2026-11-19 15:13:21\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-41.2\", -41.2], [\"626.7\", 626.7], [\"61.346841\", 61.34684063764516], [\"-4.388312e-11\", -4.388311936054379e-11], [\"4490.605098\", 4490.605098163661], 1], [50, \"2026-11-19 15:13:41\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-40.5\", -40.5], [\"622.7\", 622.7], [\"60.588490\", 60.58848995726333], [\"-3.910827e-11\", -3.9108272176235914e-11], [\"4461.844769\", 4461.844769070275], 1], [51, \"2026-11-19 15:14:00\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-40.1\", -40.1], [\"625.6\", 625.6], [\"61.155556\", 61.155555894206415], [\"-3.080913e-11\", -3.0809133022557944e-11], [\"4481.007845\", 4481.007845184262], 1], [52, \"2026-11-19 15:14:20\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-39.5\", -39.5], [\"625.6\", 625.6], [\"61.167264\", 61.16726383320382], [\"-2.421530e-11\", -2.4215296434704214e-11], [\"4479.889457\", 4479.889456614277], 1], [53, \"2026-11-19 15:14:40\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-40.8\", -40.8], [\"622.8\", 622.8], [\"60.601880\", 60.601880463968065], [\"-4.320100e-11\", -4.320099833421409e-11], [\"4463.092660\", 4463.092660345661], 1], [54, \"2026-11-19 15:15:01\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-41.0\", -41.0], [\"617.9\", 617.9], [\"59.658226\", 59.658226432640895], [\"-5.286438e-11\", -5.2864379540551454e-11], [\"4429.818570\", 4429.818569578427], 1], [55, \"2026-11-19 15:15:20\", \"E 40 Pa depr up\", \"Closet unknown\", 1, 4, [\"-40.6\", -40.6], [\"620.8\", 620.8], [\"60.221401\", 60.2214012985609], [\"-4.297362e-11\", -4.297362465877086e-11], [\"4448.984869\", 4448.984868646283], 1], [56, \"2026-11-19 15:42:01\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-49.7\", -49.7], [\"696.1\", 696.1], [\"75.280218\", 75.28021804725537], [\"-7.844392e-11\", -7.844391802791506e-11], [\"4978.736129\", 4978.736129408027], 1], [57, \"2026-11-19 15:42:20\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-49.5\", -49.5], [\"692.5\", 692.5], [\"74.520362\", 74.52036194849724], [\"-8.242296e-11\", -8.242295734817162e-11], [\"4954.016558\", 4954.016558375397], 1], [58, \"2026-11-19 15:42:41\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-48.6\", -48.6], [\"697.7\", 697.7], [\"75.642124\", 75.64212432184864], [\"-5.229595e-11\", -5.2295945351943374e-11], [\"4987.712262\", 4987.712262411942], 1], [59, \"2026-11-19 15:43:00\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-44.8\", -44.8], [\"704.4\", 704.4], [\"77.149405\", 77.14940476052962], [\"-5.798029e-12\", -5.7980287238024175e-12], [\"5026.692787\", 5026.69278710162], 1], [60, \"2026-11-19 15:43:21\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-39.0\", -39.0], [\"714.3\", 714.3], [\"79.402094\", 79.40209435311537], [\"1.136868e-13\", 1.1368683772161603e-13], [\"5084.069826\", 5084.06982637086], 1], [61, \"2026-11-19 15:43:40\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-37.8\", -37.8], [\"716.8\", 716.8], [\"79.969950\", 79.96994989248044], [\"1.136868e-13\", 1.1368683772161603e-13], [\"5099.012065\", 5099.012065440078], 1], [62, \"2026-11-19 15:44:01\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-37.1\", -37.1], [\"722.8\", 722.8], [\"81.297359\", 81.2973588113828], [\"0.000000e+00\", 0.0], [\"5138.463528\", 5138.463528293205], 1], [63, \"2026-11-19 15:44:20\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-36.5\", -36.5], [\"716.7\", 716.7], [\"79.973318\", 79.97331844032138], [\"0.000000e+00\", 0.0], [\"5096.187455\", 5096.187455122168], 1], [64, \"2026-11-19 15:44:41\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-35.4\", -35.4], [\"722.6\", 722.6], [\"81.286327\", 81.2863269528763], [\"1.136868e-13\", 1.1368683772161603e-13], [\"5134.322141\", 5134.322140528772], 1], [65, \"2026-11-19 15:45:00\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, 4, [\"-36.5\", -36.5], [\"723.6\", 723.6], [\"81.484880\", 81.48488042202139], [\"0.000000e+00\", 0.0], [\"5142.891525\", 5142.891524935371], 1], [66, \"2026-11-19 15:49:00\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-31.2\", -31.2], [\"681.9\", 681.9], [\"72.647494\", 72.64749376602339], [\"0.000000e+00\", 0.0], [\"4850.566187\", 4850.56618710628], 1], [67, \"2026-11-19 15:49:21\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-30.7\", -30.7], [\"682.7\", 682.7], [\"72.824302\", 72.82430185645849], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"4855.163616\", 4855.163616309049], 1], [68, \"2026-11-19 15:49:40\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-30.3\", -30.3], [\"685.4\", 685.4], [\"73.397297\", 73.39729691879259], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"4872.905390\", 4872.9053896939795], 1], [69, \"2026-11-19 15:50:00\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-30.3\", -30.3], [\"680.0\", 680.0], [\"72.268830\", 72.26882955743187], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"4836.029956\", 4836.029956188683], 1], [70, \"2026-11-19 15:50:20\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-31.1\", -31.1], [\"686.3\", 686.3], [\"73.570608\", 73.57060778277479], [\"0.000000e+00\", 0.0], [\"4880.424418\", 4880.42441790159], 1], [71, \"2026-11-19 15:50:40\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-30.1\", -30.1], [\"683.6\", 683.6], [\"73.024146\", 73.02414582775138], [\"0.000000e+00\", 0.0], [\"4860.272059\", 4860.272059180624], 1], [72, \"2026-11-19 15:51:00\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-30.3\", -30.3], [\"680.9\", 680.9], [\"72.456357\", 72.45635694715473], [\"0.000000e+00\", 0.0], [\"4842.178286\", 4842.178285984606], 1], [73, \"2026-11-19 15:51:20\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-31.6\", -31.6], [\"681.9\", 681.9], [\"72.639722\", 72.63972249691409], [\"0.000000e+00\", 0.0], [\"4851.258295\", 4851.258294767956], 1], [74, \"2026-11-19 15:51:40\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-31.2\", -31.2], [\"681.9\", 681.9], [\"72.647494\", 72.64749376602339], [\"0.000000e+00\", 0.0], [\"4850.566187\", 4850.56618710628], 1], [75, \"2026-11-19 15:52:00\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-30.9\", -30.9], [\"684.5\", 684.5], [\"73.197014\", 73.19701438117072], [\"2.273737e-13\", 2.2737367544323206e-13], [\"4867.796790\", 4867.796790190935], 1], [76, \"2026-11-19 15:52:21\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-30.7\", -30.7], [\"682.7\", 682.7], [\"72.824302\", 72.82430185645849], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"4855.163616\", 4855.163616309049], 1], [77, \"2026-11-19 15:52:40\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-31.1\", -31.1], [\"681.8\", 681.8], [\"72.628562\", 72.62856200401771], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"4849.710349\", 4849.710348652974], 1], [78, \"2026-11-19 15:53:00\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-31.4\", -31.4], [\"681.9\", 681.9], [\"72.643608\", 72.64360813133868], [\"1.136868e-13\", 1.1368683772161603e-13], [\"4850.912252\", 4850.912251688339], 1], [79, \"2026-11-19 15:53:20\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-29.9\", -29.9], [\"683.5\", 683.5], [\"73.007110\", 73.00711033998965], [\"0.000000e+00\", 0.0], [\"4859.243761\", 4859.243761480324], 1], [80, \"2026-11-19 15:53:40\", \"G 30 Pa depr down\", \"Closet open\", 1, 4, [\"-30.7\", -30.7], [\"684.5\", 684.5], [\"73.200899\", 73.20089920454302], [\"0.000000e+00\", 0.0], [\"4867.451854\", 4867.4518537917265], 1], [81, \"2026-11-19 15:54:40\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-21.1\", -21.1], [\"539.4\", 539.4], [\"45.921682\", 45.92168185801037], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"3845.849661\", 3845.8496611721334], 1], [82, \"2026-11-19 15:55:00\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-20.7\", -20.7], [\"543.8\", 543.8], [\"46.674518\", 46.674518006062115], [\"3.594778e-10\", 3.594777808757499e-10], [\"3875.750357\", 3875.7503572009227], 1], [83, \"2026-11-19 15:55:20\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-20.7\", -20.7], [\"530.3\", 530.3], [\"44.406602\", 44.40660176733998], [\"5.479706e-11\", 5.4797055781818926e-11], [\"3781.332464\", 3781.3324643306137], 1], [84, \"2026-11-19 15:55:40\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-20.1\", -20.1], [\"529.1\", 529.1], [\"44.219360\", 44.21936011475239], [\"5.743459e-10\", 5.743459041696042e-10], [\"3771.622113\", 3771.622112737752], 1], [85, \"2026-11-19 15:56:00\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-20.7\", -20.7], [\"529.2\", 529.2], [\"44.224142\", 44.2241423572179], [\"3.319656e-11\", 3.319655661471188e-11], [\"3773.633928\", 3773.6339278028295], 1], [86, \"2026-11-19 15:56:20\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-19.2\", -19.2], [\"529.0\", 529.0], [\"44.220475\", 44.22047473193225], [\"6.511982e-10\", 6.511982064694166e-10], [\"3768.953010\", 3768.9530099938424], 1], [87, \"2026-11-19 15:56:40\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-19.9\", -19.9], [\"528.0\", 528.0], [\"44.041215\", 44.04121544768999], [\"6.376695e-10\", 6.376694727805443e-10], [\"3763.482039\", 3763.4820388374146], 1], [88, \"2026-11-19 15:57:00\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-19.6\", -19.6], [\"526.8\", 526.8], [\"43.848886\", 43.848886191960155], [\"6.120899e-10\", 6.120899342931807e-10], [\"3754.419461\", 3754.4194609585493], 1], [89, \"2026-11-19 15:57:20\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-19.9\", -19.9], [\"526.8\", 526.8], [\"43.842992\", 43.84299155726037], [\"6.148184e-10\", 6.148184183984995e-10], [\"3755.078247\", 3755.078247434105], 1], [90, \"2026-11-19 15:57:20\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-19.9\", -19.9], [\"526.8\", 526.8], [\"43.842992\", 43.84299155726037], [\"6.148184e-10\", 6.148184183984995e-10], [\"3755.078247\", 3755.078247434105], 1], [91, \"2026-11-19 15:57:40\", \"H 20 Pa depr down\", \"Closet open\", 1, 4, [\"-20.3\", -20.3], [\"524.6\", 524.6], [\"43.472811\", 43.47281089231183], [\"3.138894e-10\", 3.1388935894938186e-10], [\"3740.550553\", 3740.550552535461], 1], [93, \"2026-11-19 16:02:00\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"20.7\", 20.7], [\"534.8\", 534.8], [\"65.856693\", 65.85669300966322], [\"1.485887e-10\", 1.4858869690215215e-10], [\"3812.818469\", 3812.8184687060543], 1], [94, \"2026-11-19 16:02:20\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.2\", 19.2], [\"515.2\", 515.2], [\"61.162264\", 61.162264000473584], [\"4.142748e-10\", 4.142748366575688e-10], [\"3672.227856\", 3672.2278563125215], 1], [95, \"2026-11-19 16:02:40\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.6\", 19.6], [\"521.1\", 521.1], [\"62.513061\", 62.51306106617218], [\"5.101128e-10\", 5.101128408568911e-10], [\"3714.482795\", 3714.4827947071312], 1], [96, \"2026-11-19 16:03:01\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.8\", 19.8], [\"537.0\", 537.0], [\"65.343219\", 65.34321868287729], [\"8.230927e-10\", 8.230927051045001e-10], [\"3826.265223\", 3826.265223086532], 1], [97, \"2026-11-19 16:03:40\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.8\", 19.8], [\"537.0\", 537.0], [\"65.343219\", 65.34321868287729], [\"8.230927e-10\", 8.230927051045001e-10], [\"3826.265223\", 3826.265223086532], 1], [98, \"2026-11-19 16:04:00\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"20.7\", 20.7], [\"534.8\", 534.8], [\"65.856693\", 65.85669300966322], [\"1.485887e-10\", 1.4858869690215215e-10], [\"3812.818469\", 3812.8184687060543], 1], [99, \"2026-11-19 16:04:20\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.6\", 19.6], [\"532.5\", 532.5], [\"64.394183\", 64.39418280600552], [\"7.255494e-10\", 7.255493983393535e-10], [\"3794.335765\", 3794.3357654092974], 1], [100, \"2026-11-19 16:04:40\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"18.8\", 18.8], [\"525.6\", 525.6], [\"62.466803\", 62.466802801631985], [\"5.824177e-10\", 5.824176696478389e-10], [\"3744.252475\", 3744.252475432101], 1], [101, \"2026-11-19 16:05:00\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.2\", 19.2], [\"538.0\", 538.0], [\"64.923123\", 64.92312345790995], [\"8.408279e-10\", 8.408278517890722e-10], [\"3831.969463\", 3831.9694630832996], 1], [102, \"2026-11-19 16:05:21\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"18.8\", 18.8], [\"516.3\", 516.3], [\"60.948090\", 60.9480895137073], [\"4.259846e-10\", 4.2598458094289526e-10], [\"3679.046990\", 3679.046990196762], 1], [103, \"2026-11-19 16:05:40\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.6\", 19.6], [\"540.3\", 540.3], [\"65.703056\", 65.70305581284403], [\"8.950565e-10\", 8.95056473382283e-10], [\"3848.923364\", 3848.923363959658], 1], [104, \"2026-11-19 16:06:00\", \"I 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.4\", 19.4], [\"536.9\", 536.9], [\"64.934277\", 64.93427655340253], [\"8.179768e-10\", 8.179767974070273e-10], [\"3824.702121\", 3824.702121315487], 1], [105, \"2026-11-19 16:07:21\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.3\", 30.3], [\"669.0\", 669.0], [\"100.294670\", 100.29466950223006], [\"1.136868e-13\", 1.1368683772161603e-13], [\"4760.806661\", 4760.806661087124], 1], [106, \"2026-11-19 16:07:40\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"29.9\", 29.9], [\"664.4\", 664.4], [\"98.961247\", 98.96124659592206], [\"1.136868e-13\", 1.1368683772161603e-13], [\"4728.599371\", 4728.599371126869], 1], [107, \"2026-11-19 16:08:00\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"29.7\", 29.7], [\"664.4\", 664.4], [\"98.765138\", 98.76513763919105], [\"0.000000e+00\", 0.0], [\"4728.244949\", 4728.244949343172], 1], [108, \"2026-11-19 16:08:20\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.1\", 30.1], [\"680.0\", 680.0], [\"102.372716\", 102.37271578549064], [\"0.000000e+00\", 0.0], [\"4835.682903\", 4835.682903493421], 1], [109, \"2026-11-19 16:08:40\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.5\", 30.5], [\"665.4\", 665.4], [\"99.753690\", 99.75369036466437], [\"1.136868e-13\", 1.1368683772161603e-13], [\"4736.511571\", 4736.511570699509], 1], [110, \"2026-11-19 16:09:00\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.9\", 30.9], [\"674.6\", 674.6], [\"102.036634\", 102.03663405879573], [\"1.136868e-13\", 1.1368683772161603e-13], [\"4800.168356\", 4800.168355877491], 1], [111, \"2026-11-19 16:09:20\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.5\", 30.5], [\"668.1\", 668.1], [\"100.306175\", 100.30617479213514], [\"0.000000e+00\", 0.0], [\"4754.998395\", 4754.998395033215], 1], [112, \"2026-11-19 16:09:40\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.3\", 30.3], [\"677.3\", 677.3], [\"102.007570\", 102.00757038072666], [\"2.273737e-13\", 2.2737367544323206e-13], [\"4817.579197\", 4817.57919650549], 1], [113, \"2026-11-19 16:10:00\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"29.9\", 29.9], [\"671.8\", 671.8], [\"100.478190\", 100.47819003660388], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"4779.266049\", 4779.266049169714], 1], [114, \"2026-11-19 16:10:20\", \"J 30 Pa pres up\", \"Closet open\", 1, 4, [\"31.1\", 31.1], [\"659.9\", 659.9], [\"99.222766\", 99.22276590683052], [\"0.000000e+00\", 0.0], [\"4699.897176\", 4699.89717587573], 1], [115, \"2026-11-19 16:16:21\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"48.0\", 48.0], [\"645.6\", 645.6], [\"112.922403\", 112.92240254095798], [\"-1.591616e-10\", -1.5916157281026244e-10], [\"4632.414510\", 4632.4145098814415], 1], [116, \"2026-11-19 16:17:40\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"49.9\", 49.9], [\"641.0\", 641.0], [\"113.873699\", 113.87369877025012], [\"-2.279421e-10\", -2.2794210963184014e-10], [\"4604.458450\", 4604.458450471207], 1], [117, \"2026-11-19 16:18:00\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"49.9\", 49.9], [\"640.1\", 640.1], [\"113.696012\", 113.69601175431445], [\"-2.298748e-10\", -2.298747858731076e-10], [\"4598.314986\", 4598.314986220348], 1], [118, \"2026-11-19 16:18:20\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"50.4\", 50.4], [\"648.7\", 648.7], [\"115.893345\", 115.89334489964608], [\"-2.273737e-10\", -2.2737367544323206e-10], [\"4657.888429\", 4657.888428918689], 1], [119, \"2026-11-19 16:18:40\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"50.1\", 50.1], [\"644.9\", 644.9], [\"114.842374\", 114.84237404289402], [\"-2.262368e-10\", -2.262368070660159e-10], [\"4631.433278\", 4631.433277524906], 1], [120, \"2026-11-19 16:19:01\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"50.8\", 50.8], [\"645.9\", 645.9], [\"115.727510\", 115.72751025607025], [\"-2.471552e-10\", -2.4715518520679325e-10], [\"4639.517929\", 4639.517928736646], 1], [121, \"2026-11-19 16:19:20\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"49.3\", 49.3], [\"657.0\", 657.0], [\"116.481672\", 116.48167196106593], [\"-1.706439e-10\", -1.7064394342014566e-10], [\"4712.484905\", 4712.48490460956], 1], [122, \"2026-11-19 16:19:40\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"50.1\", 50.1], [\"649.6\", 649.6], [\"115.779019\", 115.77901891598958], [\"-2.154366e-10\", -2.1543655748246238e-10], [\"4663.484973\", 4663.4849733069095], 1], [123, \"2026-11-19 16:19:41\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"50.1\", 50.1], [\"649.6\", 649.6], [\"115.779019\", 115.77901891598958], [\"-2.154366e-10\", -2.1543655748246238e-10], [\"4663.484973\", 4663.4849733069095], 1], [124, \"2026-11-19 16:20:00\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"49.9\", 49.9], [\"656.1\", 656.1], [\"116.888325\", 116.8883250970263], [\"-1.924718e-10\", -1.9247181626269594e-10], [\"4707.421784\", 4707.421784212647], 1], [125, \"2026-11-19 16:20:20\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"48.7\", 48.7], [\"663.4\", 663.4], [\"117.191619\", 117.19161915261775], [\"-1.354010e-10\", -1.354010237264447e-10], [\"4755.005246\", 4755.00524643055], 1], [126, \"2026-11-19 16:20:40\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"49.3\", 49.3], [\"653.3\", 653.3], [\"115.736249\", 115.73624888236301], [\"-1.801936e-10\", -1.801936377887614e-10], [\"4687.272957\", 4687.27295745961], 1], [127, \"2026-11-19 16:21:01\", \"K 50 Pa pres up\", \"Closet closed\", 1, 4, [\"48.9\", 48.9], [\"667.1\", 667.1], [\"118.143419\", 118.14341939033645], [\"-1.317630e-10\", -1.3176304491935298e-10], [\"4780.536641\", 4780.536641027793], 1], [128, \"2026-11-19 16:26:40\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"40.6\", 40.6], [\"599.9\", 599.9], [\"96.871804\", 96.87180353292285], [\"-7.105427e-11\", -7.105427357601002e-11], [\"4305.267799\", 4305.267798732071], 1], [129, \"2026-11-19 16:27:00\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"40.5\", 40.5], [\"588.6\", 588.6], [\"94.689685\", 94.6896851733335], [\"-8.412826e-11\", -8.412825991399586e-11], [\"4227.225083\", 4227.2250834101915], 1], [130, \"2026-11-19 16:27:21\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"39.9\", 39.9], [\"584.4\", 584.4], [\"93.336055\", 93.33605480705751], [\"-7.878498e-11\", -7.878497854107991e-11], [\"4197.078002\", 4197.0780023248335], 1], [131, \"2026-11-19 16:27:40\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"40.6\", 40.6], [\"584.5\", 584.5], [\"94.040519\", 94.04051931685609], [\"-9.094947e-11\", -9.094947017729282e-11], [\"4199.154095\", 4199.154094616288], 1], [132, \"2026-11-19 16:28:00\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"39.3\", 39.3], [\"582.3\", 582.3], [\"92.366997\", 92.36699692001235], [\"-7.150902e-11\", -7.150902092689648e-11], [\"4181.397704\", 4181.397703912123], 1], [133, \"2026-11-19 16:28:20\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"40.1\", 40.1], [\"589.6\", 589.6], [\"94.480482\", 94.48048186493772], [\"-7.594281e-11\", -7.594280759803951e-11], [\"4233.332150\", 4233.332149641465], 1], [134, \"2026-11-19 16:28:40\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"41.2\", 41.2], [\"582.5\", 582.5], [\"94.266018\", 94.26601785122824], [\"-1.040235e-10\", -1.0402345651527867e-10], [\"4186.552278\", 4186.552278207737], 1], [135, \"2026-11-19 16:29:00\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"40.3\", 40.3], [\"580.3\", 580.3], [\"92.985920\", 92.98591960876536], [\"-9.038104e-11\", -9.038103598868474e-11], [\"4169.586973\", 4169.586972851222], 1], [136, \"2026-11-19 16:29:20\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"41.0\", 41.0], [\"595.9\", 595.9], [\"96.522119\", 96.52211902123813], [\"-8.367351e-11\", -8.36735125631094e-11], [\"4278.500968\", 4278.500968205767], 1], [137, \"2026-11-19 16:29:40\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"40.1\", 40.1], [\"612.8\", 612.8], [\"98.804847\", 98.80484725687921], [\"-4.581580e-11\", -4.581579560181126e-11], [\"4393.066823\", 4393.066823445042], 1], [138, \"2026-11-19 16:30:00\", \"L 40 Pa pres down\", \"Closet closed\", 1, 4, [\"40.3\", 40.3], [\"598.8\", 598.8], [\"96.373206\", 96.37320575861975], [\"-6.752998e-11\", -6.752998160663992e-11], [\"4297.112688\", 4297.112688193292], 1], [139, \"2026-11-19 16:31:41\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"29.5\", 29.5], [\"487.9\", 487.9], [\"66.956638\", 66.95663812526496], [\"-2.717115e-11\", -2.717115421546623e-11], [\"3504.763496\", 3504.7634959991183], 1], [140, \"2026-11-19 16:32:00\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"30.7\", 30.7], [\"520.1\", 520.1], [\"73.231664\", 73.23166381639497], [\"-2.262368e-11\", -2.262368070660159e-11], [\"3732.064997\", 3732.06499657181], 1], [141, \"2026-11-19 16:32:20\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"30.5\", 30.5], [\"507.2\", 507.2], [\"70.956365\", 70.95636485960651], [\"-2.711431e-11\", -2.7114310796605423e-11], [\"3641.718814\", 3641.718814095412], 1], [142, \"2026-11-19 16:32:40\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"32.0\", 32.0], [\"509.8\", 509.8], [\"72.842003\", 72.84200337779313], [\"-3.768719e-11\", -3.7687186704715714e-11], [\"3663.216817\", 3663.2168174904514], 1], [143, \"2026-11-19 16:33:00\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"30.7\", 30.7], [\"514.3\", 514.3], [\"72.290781\", 72.2907810624771], [\"-2.523848e-11\", -2.523847797419876e-11], [\"3691.655584\", 3691.655584056223], 1], [144, \"2026-11-19 16:33:21\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"31.1\", 31.1], [\"517.8\", 517.8], [\"73.249513\", 73.24951325636674], [\"-2.671641e-11\", -2.6716406864579767e-11], [\"3716.929252\", 3716.9292515995235], 1], [145, \"2026-11-19 16:33:40\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"29.2\", 29.2], [\"512.9\", 512.9], [\"70.594647\", 70.59464663561931], [\"-1.580247e-11\", -1.5802470443304628e-11], [\"3678.542996\", 3678.5429963282313], 1], [146, \"2026-11-19 16:34:00\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"32.6\", 32.6], [\"519.2\", 519.2], [\"74.947669\", 74.94766873825456], [\"-3.853984e-11\", -3.8539837987627834e-11], [\"3729.996817\", 3729.9968170579], 1], [147, \"2026-11-19 16:34:20\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"32.0\", 32.0], [\"521.4\", 521.4], [\"74.718349\", 74.7183488998376], [\"-3.228706e-11\", -3.228706191293895e-11], [\"3743.984433\", 3743.9844330770225], 1], [148, \"2026-11-19 16:34:40\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"33.3\", 33.3], [\"522.7\", 522.7], [\"76.205532\", 76.2055320332623], [\"-4.331469e-11\", -4.331468517193571e-11], [\"3755.888364\", 3755.8883643354807], 1], [149, \"2026-11-19 16:35:01\", \"M 30 Pa pres down\", \"Closet closed\", 1, 4, [\"33.1\", 33.1], [\"545.2\", 545.2], [\"79.769385\", 79.7693847256362], [\"-2.751221e-11\", -2.751221472863108e-11], [\"3911.834479\", 3911.8344789108482], 1], [150, \"2026-11-19 16:39:41\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"21.3\", 21.3], [\"832.4\", 832.4], [\"128.555521\", 128.55552132637777], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"2803.948830\", 2803.948830417093], 1], [151, \"2026-11-19 16:40:01\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"20.7\", 20.7], [\"816.3\", 816.3], [\"124.005690\", 124.00568995204102], [\"2.273737e-13\", 2.2737367544323206e-13], [\"2751.707731\", 2751.7077305263033], 1], [152, \"2026-11-19 16:40:20\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"20.7\", 20.7], [\"834.7\", 834.7], [\"128.538246\", 128.53824592691038], [\"2.273737e-13\", 2.2737367544323206e-13], [\"2810.907486\", 2810.907486046722], 1], [153, \"2026-11-19 16:40:41\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"21.1\", 21.1], [\"835.4\", 835.4], [\"129.104689\", 129.10468945952425], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2813.445407\", 2813.4454065412237], 1], [154, \"2026-11-19 16:41:00\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"21.6\", 21.6], [\"826.4\", 826.4], [\"127.365863\", 127.36586308872299], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2784.875060\", 2784.875059940548], 1], [155, \"2026-11-19 16:41:00\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"21.6\", 21.6], [\"827.1\", 827.1], [\"127.538520\", 127.53851979195468], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2787.126377\", 2787.1263767727796], 1], [156, \"2026-11-19 16:41:00\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"21.6\", 21.6], [\"826.4\", 826.4], [\"127.365863\", 127.36586308872299], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2784.875060\", 2784.875059940548], 1], [157, \"2026-11-19 16:41:00\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"21.6\", 21.6], [\"827.1\", 827.1], [\"127.538520\", 127.53851979195468], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2787.126377\", 2787.1263767727796], 1], [158, \"2026-11-19 16:41:20\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"20.9\", 20.9], [\"832.4\", 832.4], [\"128.163192\", 128.16319182860417], [\"0.000000e+00\", 0.0], [\"2803.659497\", 2803.6594969464545], 1], [159, \"2026-11-19 16:41:40\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"21.1\", 21.1], [\"821.7\", 821.7], [\"125.719386\", 125.7193860151352], [\"0.000000e+00\", 0.0], [\"2769.388152\", 2769.388151934797], 1], [160, \"2026-11-19 16:42:00\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"21.1\", 21.1], [\"833.2\", 833.2], [\"128.557892\", 128.5578917941663], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2806.375514\", 2806.3755135621354], 1], [161, \"2026-11-19 16:42:20\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"20.3\", 20.3], [\"837.7\", 837.7], [\"128.892969\", 128.89296869187498], [\"0.000000e+00\", 0.0], [\"2820.259231\", 2820.259230532752], 1], [162, \"2026-11-19 16:42:40\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, 4, [\"20.3\", 20.3], [\"827.8\", 827.8], [\"126.436239\", 126.43623935494065], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"2788.432343\", 2788.4323425935204], 1], [164, \"2026-11-19 16:47:20\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.9\", 19.9], [\"525.7\", 525.7], [\"63.561655\", 63.56165509366776], [\"5.942411e-10\", 5.94241100770887e-10], [\"3747.373984\", 3747.373984165039], 1], [165, \"2026-11-19 16:47:40\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.9\", 19.9], [\"538.1\", 538.1], [\"65.626208\", 65.62620778862123], [\"8.478764e-10\", 8.478764357278123e-10], [\"3834.177202\", 3834.1772021075144], 1], [166, \"2026-11-19 16:48:00\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.9\", 19.9], [\"526.8\", 526.8], [\"63.742992\", 63.74299155726037], [\"6.148184e-10\", 6.148184183984995e-10], [\"3755.078247\", 3755.078247434105], 1], [167, \"2026-11-19 16:48:20\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.2\", 19.2], [\"540.3\", 540.3], [\"65.310908\", 65.31090836615321], [\"8.924417e-10\", 8.924416761146858e-10], [\"3848.064864\", 3848.0648637537424], 1], [168, \"2026-11-19 16:48:40\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"19.8\", 19.8], [\"545.9\", 545.9], [\"66.849716\", 66.84971642110688], [\"1.025342e-09\", 1.025341589411255e-09], [\"3888.513702\", 3888.513702446869], 1], [169, \"2026-11-19 16:49:00\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"20.1\", 20.1], [\"529.1\", 529.1], [\"64.319360\", 64.31936011475239], [\"5.744596e-10\", 5.744595910073258e-10], [\"3771.622113\", 3771.622112737752], 1], [170, \"2026-11-19 16:49:20\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"21.1\", 21.1], [\"558.0\", 558.0], [\"70.209122\", 70.2091218693178], [\"3.608420e-10\", 3.608420229284093e-10], [\"3975.759598\", 3975.7595978284035], 1], [171, \"2026-11-19 16:49:40\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"20.3\", 20.3], [\"541.5\", 541.5], [\"66.592247\", 66.59224708783042], [\"6.681375e-10\", 6.681375452899374e-10], [\"3858.816696\", 3858.816696045732], 1], [172, \"2026-11-19 16:50:00\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"20.7\", 20.7], [\"559.1\", 559.1], [\"70.008595\", 70.0085951932604], [\"7.660219e-10\", 7.660219125682488e-10], [\"3982.602928\", 3982.6029282197196], 1], [173, \"2026-11-19 16:50:20\", \"O 20 Pa pres up\", \"Closet open\", 1, 4, [\"20.1\", 20.1], [\"551.4\", 551.4], [\"68.086274\", 68.08627371674092], [\"1.076387e-09\", 1.0763869795482606e-09], [\"3927.585471\", 3927.5854705243464], 1], [174, \"2026-11-19 16:51:00\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"29.5\", 29.5], [\"683.5\", 683.5], [\"102.514881\", 102.5148806147204], [\"1.136868e-13\", 1.1368683772161603e-13], [\"4858.552746\", 4858.5527463147355], 1], [175, \"2026-11-19 16:51:20\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.3\", 30.3], [\"658.9\", 658.9], [\"98.235729\", 98.23572898549385], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"4691.615486\", 4691.615485764729], 1], [176, \"2026-11-19 16:51:40\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.5\", 30.5], [\"680.9\", 680.9], [\"102.952471\", 102.95247099960096], [\"0.000000e+00\", 0.0], [\"4842.524904\", 4842.524904481506], 1], [177, \"2026-11-19 16:52:00\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"31.1\", 31.1], [\"665.4\", 665.4], [\"100.342018\", 100.34201815715011], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"4737.573051\", 4737.573051153691], 1], [178, \"2026-11-19 16:52:20\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.3\", 30.3], [\"689.0\", 689.0], [\"104.454007\", 104.45400656655656], [\"1.136868e-13\", 1.1368683772161603e-13], [\"4897.469460\", 4897.469460178117], 1], [179, \"2026-11-19 16:52:40\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.7\", 30.7], [\"684.5\", 684.5], [\"103.900899\", 103.90089920454302], [\"0.000000e+00\", 0.0], [\"4867.451854\", 4867.4518537917265], 1], [180, \"2026-11-19 16:53:00\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.5\", 30.5], [\"677.3\", 677.3], [\"102.203683\", 102.20368331379743], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"4817.927471\", 4817.9274713494615], 1], [181, \"2026-11-19 16:53:20\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"31.4\", 31.4], [\"677.4\", 677.4], [\"103.106944\", 103.10694365414213], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"4820.177698\", 4820.177697739529], 1], [182, \"2026-11-19 16:53:40\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"31.4\", 31.4], [\"674.6\", 674.6], [\"102.526914\", 102.52691430209583], [\"0.000000e+00\", 0.0], [\"4801.041969\", 4801.041968616562], 1], [183, \"2026-11-19 16:54:01\", \"P 30 Pa pres up\", \"Closet open\", 1, 4, [\"30.5\", 30.5], [\"687.2\", 687.2], [\"104.271328\", 104.27132848711119], [\"0.000000e+00\", 0.0], [\"4885.533154\", 4885.533154342427], 1]]",
           "columnDefs": [
@@ -3558,13 +3558,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_d51a703aa05e4fd28c4c3bfa5b51ccff",
+        "layout": "IPY_MODEL_eac2ee3347d742538a9a2e290d4de740",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "181a7a419fc54d67a11b9c1953165468": {
+    "cde36b112589486697513e5b5816e816": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -3617,7 +3617,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "578518ee95d64946984bfc8cc8d92ae7": {
+    "e642817da1dd4f50a7cf0d40f1352ed2": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -3632,8 +3632,8 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
             "bottomStart": "info",
             "bottomEnd": "paging"
           },
-          "order": [],
           "text_in_header_can_be_selected": true,
+          "order": [],
           "table_html": "\u003ctable>\u003cthead>\n    \u003ctr style=\"text-align: right;\">\n      \n      \u003cth>ts\u003c/th>\n      \u003cth>target_pr\u003c/th>\n      \u003cth>bldg_config\u003c/th>\n      \u003cth>fan_range_real\u003c/th>\n      \u003cth>fan_range_dm32\u003c/th>\n      \u003cth>dm32_pr_a\u003c/th>\n      \u003cth>dm32_flow\u003c/th>\n      \u003cth>dm32_pr_b_est\u003c/th>\n      \u003cth>dm32_flow_est_error\u003c/th>\n      \u003cth>dm32_flow_corrected\u003c/th>\n      \u003cth>dm32_flow_error_message\u003c/th>\n    \u003c/tr>\n  \u003c/thead>\u003c/table>",
           "data_json": "[[\"2026-11-20 10:02:42\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-20.1\", -20.1], [\"703.1\", 703.1], [\"77.349359\", 77.34935887054334], [\"0.000000e+00\", 0.0], [\"703.100000\", 703.1], 1], [\"2026-11-20 10:03:05\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-19.6\", -19.6], [\"687.1\", 687.1], [\"73.961989\", 73.96198900535798], [\"-1.591616e-12\", -1.5916157281026244e-12], [\"687.100000\", 687.1000000000016], 1], [\"2026-11-20 10:03:22\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-19.9\", -19.9], [\"692.5\", 692.5], [\"75.094943\", 75.09494322389558], [\"-5.684342e-13\", -5.684341886080801e-13], [\"692.500000\", 692.5000000000006], 1], [\"2026-11-20 10:03:42\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-19.8\", -19.8], [\"692.4\", 692.4], [\"75.075724\", 75.07572415232514], [\"-4.547474e-13\", -4.547473508864641e-13], [\"692.400000\", 692.4000000000004], 1], [\"2026-11-20 10:04:01\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-20.1\", -20.1], [\"701.3\", 701.3], [\"76.963740\", 76.96373964167908], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"701.300000\", 701.3000000000001], 1], [\"2026-11-20 10:04:22\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-20.9\", -20.9], [\"709.3\", 709.3], [\"78.668760\", 78.66876011128475], [\"-5.684342e-13\", -5.684341886080801e-13], [\"709.300000\", 709.3000000000005], 1], [\"2026-11-20 10:04:41\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-20.3\", -20.3], [\"707.5\", 707.5], [\"78.291773\", 78.29177306204396], [\"0.000000e+00\", 0.0], [\"707.500000\", 707.5], 1], [\"2026-11-20 10:05:02\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-20.3\", -20.3], [\"707.5\", 707.5], [\"78.291773\", 78.29177306204396], [\"0.000000e+00\", 0.0], [\"707.500000\", 707.5], 1], [\"2026-11-20 10:05:21\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-20.9\", -20.9], [\"719.6\", 719.6], [\"80.909211\", 80.90921083867867], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"719.600000\", 719.6000000000001], 1], [\"2026-11-20 10:05:42\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-21.3\", -21.3], [\"718.0\", 718.0], [\"80.551571\", 80.55157143000318], [\"-5.684342e-13\", -5.684341886080801e-13], [\"718.000000\", 718.0000000000006], 1], [\"2026-11-20 10:06:02\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-20.1\", -20.1], [\"701.3\", 701.3], [\"76.963740\", 76.96373964167908], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"701.300000\", 701.3000000000001], 1], [\"2026-11-20 10:06:22\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-20.1\", -20.1], [\"701.3\", 701.3], [\"76.963740\", 76.96373964167908], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"701.300000\", 701.3000000000001], 1], [\"2026-11-20 10:07:41\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-29.4\", -29.4], [\"898.4\", 898.4], [\"124.012073\", 124.01207307788056], [\"-3.410605e-13\", -3.410605131648481e-13], [\"898.400000\", 898.4000000000003], 1], [\"2026-11-20 10:08:02\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-30.3\", -30.3], [\"911.2\", 911.2], [\"127.397504\", 127.39750385447222], [\"-5.684342e-13\", -5.684341886080801e-13], [\"911.200000\", 911.2000000000006], 1], [\"2026-11-20 10:08:22\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-29.9\", -29.9], [\"910.5\", 910.5], [\"127.218025\", 127.21802488807324], [\"-4.547474e-13\", -4.547473508864641e-13], [\"910.500000\", 910.5000000000005], 1], [\"2026-11-20 10:08:42\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-29.9\", -29.9], [\"910.5\", 910.5], [\"127.218025\", 127.21802488807324], [\"-4.547474e-13\", -4.547473508864641e-13], [\"910.500000\", 910.5000000000005], 1], [\"2026-11-20 10:09:02\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-29.4\", -29.4], [\"899.8\", 899.8], [\"124.382314\", 124.38231372827146], [\"-4.547474e-13\", -4.547473508864641e-13], [\"899.800000\", 899.8000000000004], 1], [\"2026-11-20 10:09:22\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-30.1\", -30.1], [\"902.7\", 902.7], [\"125.137406\", 125.13740559000645], [\"-5.684342e-13\", -5.684341886080801e-13], [\"902.700000\", 902.7000000000006], 1], [\"2026-11-20 10:09:41\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-29.2\", -29.2], [\"882.6\", 882.6], [\"119.870251\", 119.87025086878786], [\"-5.684342e-13\", -5.684341886080801e-13], [\"882.600000\", 882.6000000000006], 1], [\"2026-11-20 10:10:01\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-29.5\", -29.5], [\"891.3\", 891.3], [\"122.139786\", 122.13978591372853], [\"-5.684342e-13\", -5.684341886080801e-13], [\"891.300000\", 891.3000000000005], 1], [\"2026-11-20 10:10:22\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-29.0\", -29.0], [\"886.9\", 886.9], [\"120.996326\", 120.99632565137968], [\"-6.821210e-13\", -6.821210263296962e-13], [\"886.900000\", 886.9000000000007], 1], [\"2026-11-20 10:10:42\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-29.2\", -29.2], [\"881.9\", 881.9], [\"119.687982\", 119.68798238034358], [\"-4.547474e-13\", -4.547473508864641e-13], [\"881.900000\", 881.9000000000004], 1], [\"2026-11-20 10:12:01\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-41.4\", -41.4], [\"1101.0\", 1101.0], [\"182.060918\", 182.06091823114397], [\"-2.955858e-12\", -2.9558577807620168e-12], [\"1101.000000\", 1101.000000000003], 1], [\"2026-11-20 10:12:22\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-41.0\", -41.0], [\"1093.0\", 1093.0], [\"179.595572\", 179.59557238791552], [\"-2.728484e-12\", -2.7284841053187847e-12], [\"1093.000000\", 1093.0000000000027], 1], [\"2026-11-20 10:12:42\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-41.6\", -41.6], [\"1103.0\", 1103.0], [\"182.677492\", 182.67749222448768], [\"-3.183231e-12\", -3.183231456205249e-12], [\"1103.000000\", 1103.0000000000032], 1], [\"2026-11-20 10:13:01\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-42.2\", -42.2], [\"1109.0\", 1109.0], [\"184.532247\", 184.53224685550214], [\"-3.410605e-12\", -3.410605131648481e-12], [\"1109.000000\", 1109.0000000000034], 1], [\"2026-11-20 10:13:22\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-41.8\", -41.8], [\"1104.0\", 1104.0], [\"182.984229\", 182.98422888527386], [\"-3.183231e-12\", -3.183231456205249e-12], [\"1104.000000\", 1104.0000000000032], 1], [\"2026-11-20 10:13:42\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-42.0\", -42.0], [\"1107.0\", 1107.0], [\"183.913158\", 183.91315775108265], [\"-3.183231e-12\", -3.183231456205249e-12], [\"1107.000000\", 1107.0000000000032], 1], [\"2026-11-20 10:14:01\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-41.8\", -41.8], [\"1104.0\", 1104.0], [\"182.984229\", 182.98422888527386], [\"-3.183231e-12\", -3.183231456205249e-12], [\"1104.000000\", 1104.0000000000032], 1], [\"2026-11-20 10:14:22\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-42.0\", -42.0], [\"1102.0\", 1102.0], [\"182.359772\", 182.35977187744882], [\"-3.410605e-12\", -3.410605131648481e-12], [\"1102.000000\", 1102.0000000000034], 1], [\"2026-11-20 10:14:42\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-41.0\", -41.0], [\"1099.0\", 1099.0], [\"181.448918\", 181.4489175961938], [\"-2.728484e-12\", -2.7284841053187847e-12], [\"1099.000000\", 1099.0000000000027], 1], [\"2026-11-20 10:15:01\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-41.6\", -41.6], [\"1105.0\", 1105.0], [\"183.298636\", 183.29863590563448], [\"-2.955858e-12\", -2.9558577807620168e-12], [\"1105.000000\", 1105.000000000003], 1], [\"2026-11-20 10:15:21\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-42.0\", -42.0], [\"1098.0\", 1098.0], [\"181.120836\", 181.12083577268936], [\"-3.637979e-12\", -3.637978807091713e-12], [\"1098.000000\", 1098.0000000000036], 1], [\"2026-11-20 10:15:52\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.7\", -49.7], [\"1242.0\", 1242.0], [\"227.625157\", 227.62515716061517], [\"-5.684342e-12\", -5.6843418860808015e-12], [\"1242.000000\", 1242.0000000000057], 1], [\"2026-11-20 10:16:01\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.5\", -49.5], [\"1240.0\", 1240.0], [\"226.953128\", 226.95312841173416], [\"-5.456968e-12\", -5.4569682106375694e-12], [\"1240.000000\", 1240.0000000000055], 1], [\"2026-11-20 10:16:21\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-50.2\", -50.2], [\"1243.0\", 1243.0], [\"227.954110\", 227.9541102348398], [\"-6.139089e-12\", -6.139089236967266e-12], [\"1243.000000\", 1243.0000000000061], 1], [\"2026-11-20 10:16:42\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.7\", -49.7], [\"1243.0\", 1243.0], [\"227.963291\", 227.9632913771154], [\"-5.684342e-12\", -5.6843418860808015e-12], [\"1243.000000\", 1243.0000000000057], 1], [\"2026-11-20 10:17:02\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.9\", -49.9], [\"1242.0\", 1242.0], [\"227.621484\", 227.62148427883042], [\"-6.139089e-12\", -6.139089236967266e-12], [\"1242.000000\", 1242.0000000000061], 1], [\"2026-11-20 10:17:22\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-50.1\", -50.1], [\"1247.0\", 1247.0], [\"229.310370\", 229.31036978493248], [\"-5.911716e-12\", -5.9117155615240335e-12], [\"1247.000000\", 1247.000000000006], 1], [\"2026-11-20 10:17:42\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.9\", -49.9], [\"1246.0\", 1246.0], [\"228.975153\", 228.97515297410558], [\"-5.456968e-12\", -5.4569682106375694e-12], [\"1246.000000\", 1246.0000000000055], 1], [\"2026-11-20 10:18:01\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.7\", -49.7], [\"1245.0\", 1245.0], [\"228.640125\", 228.64012502359836], [\"-5.456968e-12\", -5.4569682106375694e-12], [\"1245.000000\", 1245.0000000000055], 1], [\"2026-11-20 10:18:22\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.9\", -49.9], [\"1248.0\", 1248.0], [\"229.653116\", 229.6531159750328], [\"-5.456968e-12\", -5.4569682106375694e-12], [\"1248.000000\", 1248.0000000000055], 1], [\"2026-11-20 10:18:42\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.7\", -49.7], [\"1251.0\", 1251.0], [\"230.675137\", 230.67513702779868], [\"-5.229595e-12\", -5.229594535194337e-12], [\"1251.000000\", 1251.0000000000052], 1], [\"2026-11-20 10:19:01\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.5\", -49.5], [\"1245.0\", 1245.0], [\"228.643797\", 228.64379663261093], [\"-5.229595e-12\", -5.229594535194337e-12], [\"1245.000000\", 1245.0000000000052], 1], [\"2026-11-20 10:19:19\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.7\", -49.7], [\"1248.0\", 1248.0], [\"229.656786\", 229.65678630924447], [\"-5.229595e-12\", -5.229594535194337e-12], [\"1248.000000\", 1248.0000000000052], 1], [\"2026-11-20 10:19:21\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, 4, [\"-49.7\", -49.7], [\"1248.0\", 1248.0], [\"229.656786\", 229.65678630924447], [\"-5.229595e-12\", -5.229594535194337e-12], [\"1248.000000\", 1248.0000000000052], 1], [\"2026-11-20 10:21:09\", \"F 50 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-45.7\", -45.7], [\"1267.0\", 1267.0], [\"236.207954\", 236.2079541889524], [\"-9.094947e-13\", -9.094947017729282e-13], [\"1267.000000\", 1267.000000000001], 1], [\"2026-11-20 10:23:02\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-49.1\", -49.1], [\"621.7\", 621.7], [\"60.228324\", 60.22832433011685], [\"-2.356728e-10\", -2.3567281459691003e-10], [\"1357.189637\", 1357.1896368141904], 1], [\"2026-11-20 10:23:21\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-49.5\", -49.5], [\"622.7\", 622.7], [\"60.412833\", 60.41283301897057], [\"-2.452225e-10\", -2.452225089655258e-10], [\"1359.266914\", 1359.266913510357], 1], [\"2026-11-20 10:23:42\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-48.0\", -48.0], [\"613.7\", 613.7], [\"58.721370\", 58.72137003981859], [\"-2.160050e-10\", -2.1600499167107046e-10], [\"1340.103170\", 1340.1031697281744], 1], [\"2026-11-20 10:24:02\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-48.7\", -48.7], [\"616.7\", 616.7], [\"59.278758\", 59.278757673333764], [\"-2.304432e-10\", -2.304432200617157e-10], [\"1346.448328\", 1346.4483278379741], 1], [\"2026-11-20 10:24:20\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-49.9\", -49.9], [\"625.6\", 625.6], [\"60.964327\", 60.964326509166305], [\"-2.528395e-10\", -2.5283952709287405e-10], [\"1365.457021\", 1365.457020750245], 1], [\"2026-11-20 10:24:21\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-49.9\", -49.9], [\"625.6\", 625.6], [\"60.964327\", 60.964326509166305], [\"-2.528395e-10\", -2.5283952709287405e-10], [\"1365.457021\", 1365.457020750245], 1], [\"2026-11-20 10:24:42\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-51.2\", -51.2], [\"637.4\", 637.4], [\"63.238955\", 63.23895525463973], [\"-2.752358e-10\", -2.752358341240324e-10], [\"1390.696904\", 1390.6969041432437], 1], [\"2026-11-20 10:25:01\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-50.2\", -50.2], [\"630.5\", 630.5], [\"61.908837\", 61.90883732611569], [\"-2.552270e-10\", -2.55226950685028e-10], [\"1375.993773\", 1375.9937730352756], 1], [\"2026-11-20 10:25:22\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-53.1\", -53.1], [\"649.9\", 649.9], [\"65.680581\", 65.68058081531107], [\"-3.173000e-10\", -3.1729996408103034e-10], [\"1417.289719\", 1417.2897194557725], 1], [\"2026-11-20 10:25:42\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-51.6\", -51.6], [\"639.3\", 639.3], [\"63.605118\", 63.605118409003666], [\"-2.850129e-10\", -2.850129021680914e-10], [\"1394.717266\", 1394.7172660493825], 1], [\"2026-11-20 10:26:02\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-51.4\", -51.4], [\"642.1\", 642.1], [\"64.161944\", 64.16194372252427], [\"-2.742127e-10\", -2.7421265258453786e-10], [\"1400.808927\", 1400.8089265841895], 1], [\"2026-11-20 10:26:22\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-51.6\", -51.6], [\"640.3\", 640.3], [\"63.802343\", 63.80234283251203], [\"-2.834213e-10\", -2.8342128643998876e-10], [\"1396.877937\", 1396.8779365429366], 1], [\"2026-11-20 10:26:41\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-52.7\", -52.7], [\"641.3\", 641.3], [\"63.978406\", 63.97840576789587], [\"-3.170726e-10\", -3.170725904055871e-10], [\"1398.803955\", 1398.8039551304544], 1], [\"2026-11-20 10:27:02\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-51.2\", -51.2], [\"630.6\", 630.6], [\"61.908796\", 61.908796435480866], [\"-2.838760e-10\", -2.8387603379087523e-10], [\"1375.993319\", 1375.9933186149487], 1], [\"2026-11-20 10:27:21\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, 4, [\"-49.9\", -49.9], [\"628.5\", 628.5], [\"61.525977\", 61.52597672990735], [\"-2.492015e-10\", -2.4920154828578234e-10], [\"1371.732420\", 1371.7324200822918], 1], [\"2026-11-20 10:31:02\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.7\", -39.7], [\"1167.0\", 1167.0], [\"202.998282\", 202.99828165576656], [\"-4.547474e-13\", -4.547473508864641e-13], [\"1167.000000\", 1167.0000000000005], 1], [\"2026-11-20 10:31:22\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.7\", -39.7], [\"1161.0\", 1161.0], [\"201.061153\", 201.06115261306928], [\"-6.821210e-13\", -6.821210263296962e-13], [\"1161.000000\", 1161.0000000000007], 1], [\"2026-11-20 10:31:42\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.1\", -39.1], [\"1165.0\", 1165.0], [\"202.362887\", 202.36288711951659], [\"-4.547474e-13\", -4.547473508864641e-13], [\"1165.000000\", 1165.0000000000005], 1], [\"2026-11-20 10:32:01\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.5\", -39.5], [\"1161.0\", 1161.0], [\"201.064860\", 201.06485959305408], [\"-9.094947e-13\", -9.094947017729282e-13], [\"1161.000000\", 1161.000000000001], 1], [\"2026-11-20 10:32:22\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.0\", -39.0], [\"1148.0\", 1148.0], [\"196.901863\", 196.90186317189392], [\"-4.547474e-13\", -4.547473508864641e-13], [\"1148.000000\", 1148.0000000000005], 1], [\"2026-11-20 10:32:41\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.5\", -39.5], [\"1151.0\", 1151.0], [\"197.852388\", 197.8523875791473], [\"-9.094947e-13\", -9.094947017729282e-13], [\"1151.000000\", 1151.000000000001], 1], [\"2026-11-20 10:33:02\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.1\", -39.1], [\"1159.0\", 1159.0], [\"200.428170\", 200.42817037798417], [\"-6.821210e-13\", -6.821210263296962e-13], [\"1159.000000\", 1159.0000000000007], 1], [\"2026-11-20 10:33:22\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.1\", -39.1], [\"1157.0\", 1157.0], [\"199.784871\", 199.78487121297795], [\"-6.821210e-13\", -6.821210263296962e-13], [\"1157.000000\", 1157.0000000000007], 1], [\"2026-11-20 10:33:42\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.0\", -39.0], [\"1153.0\", 1153.0], [\"198.502545\", 198.50254489987944], [\"-9.094947e-13\", -9.094947017729282e-13], [\"1153.000000\", 1153.000000000001], 1], [\"2026-11-20 10:34:02\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-38.6\", -38.6], [\"1151.0\", 1151.0], [\"197.869088\", 197.86908770819113], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"1151.000000\", 1151.0000000000002], 1], [\"2026-11-20 10:34:21\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.5\", -39.5], [\"1162.0\", 1162.0], [\"201.387213\", 201.38721314183135], [\"-6.821210e-13\", -6.821210263296962e-13], [\"1162.000000\", 1162.0000000000007], 1], [\"2026-11-20 10:34:41\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.3\", -39.3], [\"1166.0\", 1166.0], [\"202.682336\", 202.68233623613247], [\"-4.547474e-13\", -4.547473508864641e-13], [\"1166.000000\", 1166.0000000000005], 1], [\"2026-11-20 10:35:01\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.0\", -39.0], [\"1164.0\", 1164.0], [\"202.041786\", 202.04178606969526], [\"-4.547474e-13\", -4.547473508864641e-13], [\"1164.000000\", 1164.0000000000005], 1], [\"2026-11-20 10:35:22\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.7\", -39.7], [\"1171.0\", 1171.0], [\"204.293699\", 204.29369898167295], [\"-6.821210e-13\", -6.821210263296962e-13], [\"1171.000000\", 1171.0000000000007], 1], [\"2026-11-20 10:35:41\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.5\", -39.5], [\"1171.0\", 1171.0], [\"204.297402\", 204.29740179213795], [\"-6.821210e-13\", -6.821210263296962e-13], [\"1171.000000\", 1171.0000000000007], 1], [\"2026-11-20 10:35:47\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.1\", -39.1], [\"1161.0\", 1161.0], [\"201.072274\", 201.07227355479742], [\"-6.821210e-13\", -6.821210263296962e-13], [\"1161.000000\", 1161.0000000000007], 1], [\"2026-11-20 10:36:02\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-39.0\", -39.0], [\"1162.0\", 1162.0], [\"201.396480\", 201.396479553261], [\"-4.547474e-13\", -4.547473508864641e-13], [\"1162.000000\", 1162.0000000000005], 1], [\"2026-11-20 10:36:21\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-38.4\", -38.4], [\"1157.0\", 1157.0], [\"199.797851\", 199.7978514779864], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"1157.000000\", 1157.0000000000002], 1], [\"2026-11-20 10:37:01\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-30.7\", -30.7], [\"996.7\", 996.7], [\"151.105692\", 151.10569204708113], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"996.700000\", 996.7000000000003], 1], [\"2026-11-20 10:37:21\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-31.1\", -31.1], [\"999.4\", 999.4], [\"151.874440\", 151.87444010329952], [\"-3.410605e-13\", -3.410605131648481e-13], [\"999.400000\", 999.4000000000003], 1], [\"2026-11-20 10:37:41\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-30.5\", -30.5], [\"991.5\", 991.5], [\"149.619023\", 149.61902289401706], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"991.500000\", 991.5000000000001], 1], [\"2026-11-20 10:38:02\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-30.3\", -30.3], [\"984.8\", 984.8], [\"147.711455\", 147.71145469560702], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"984.800000\", 984.8000000000001], 1], [\"2026-11-20 10:38:22\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-30.1\", -30.1], [\"984.2\", 984.2], [\"147.544566\", 147.54456560413817], [\"-3.410605e-13\", -3.410605131648481e-13], [\"984.200000\", 984.2000000000004], 1], [\"2026-11-20 10:38:41\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-29.7\", -29.7], [\"989.4\", 989.4], [\"149.033954\", 149.0339538797136], [\"0.000000e+00\", 0.0], [\"989.400000\", 989.4], 1], [\"2026-11-20 10:39:02\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-29.5\", -29.5], [\"985.5\", 985.5], [\"147.925782\", 147.9257822466141], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"985.500000\", 985.5000000000002], 1], [\"2026-11-20 10:39:22\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-29.5\", -29.5], [\"980.8\", 980.8], [\"146.590339\", 146.590338722291], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"980.800000\", 980.8000000000001], 1], [\"2026-11-20 10:39:42\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-29.9\", -29.9], [\"984.8\", 984.8], [\"147.719011\", 147.7190111797657], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"984.800000\", 984.8000000000002], 1], [\"2026-11-20 10:40:01\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-29.7\", -29.7], [\"980.2\", 980.2], [\"146.416439\", 146.41643890031725], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"980.200000\", 980.2000000000002], 1], [\"2026-11-20 10:40:21\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-29.2\", -29.2], [\"974.1\", 974.1], [\"144.701010\", 144.70101040458079], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"974.100000\", 974.1000000000003], 1], [\"2026-11-20 10:40:41\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-29.5\", -29.5], [\"974.2\", 974.2], [\"144.723545\", 144.72354490665813], [\"-3.410605e-13\", -3.410605131648481e-13], [\"974.200000\", 974.2000000000004], 1], [\"2026-11-20 10:41:02\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-30.5\", -30.5], [\"987.5\", 987.5], [\"148.476695\", 148.47669460791133], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"987.500000\", 987.5000000000002], 1], [\"2026-11-20 10:42:41\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.9\", -19.9], [\"735.7\", 735.7], [\"84.487232\", 84.48723163547871], [\"0.000000e+00\", 0.0], [\"735.700000\", 735.7], 1], [\"2026-11-20 10:43:01\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.4\", -19.4], [\"736.5\", 736.5], [\"84.675522\", 84.67552170878619], [\"0.000000e+00\", 0.0], [\"736.500000\", 736.5], 1], [\"2026-11-20 10:43:22\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.4\", -19.4], [\"725.5\", 725.5], [\"82.234368\", 82.23436782018146], [\"1.136868e-13\", 1.1368683772161603e-13], [\"725.500000\", 725.4999999999999], 1], [\"2026-11-20 10:43:41\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-20.9\", -20.9], [\"751.7\", 751.7], [\"88.072366\", 88.07236631500118], [\"0.000000e+00\", 0.0], [\"751.700000\", 751.7], 1], [\"2026-11-20 10:44:02\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.9\", -19.9], [\"749.1\", 749.1], [\"87.501377\", 87.50137681383107], [\"0.000000e+00\", 0.0], [\"749.100000\", 749.1], 1], [\"2026-11-20 10:44:24\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.6\", -19.6], [\"746.6\", 746.6], [\"86.941247\", 86.94124652072962], [\"0.000000e+00\", 0.0], [\"746.600000\", 746.6], 1], [\"2026-11-20 10:44:41\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.2\", -19.2], [\"739.0\", 739.0], [\"85.238663\", 85.23866346162407], [\"1.136868e-13\", 1.1368683772161603e-13], [\"739.000000\", 738.9999999999999], 1], [\"2026-11-20 10:45:02\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.0\", -19.0], [\"739.0\", 739.0], [\"85.242531\", 85.2425307837563], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"739.000000\", 739.0000000000002], 1], [\"2026-11-20 10:45:21\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-18.8\", -18.8], [\"732.3\", 732.3], [\"83.751269\", 83.7512690114831], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"732.300000\", 732.3000000000001], 1], [\"2026-11-20 10:45:41\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.2\", -19.2], [\"742.4\", 742.4], [\"86.001922\", 86.00192249006378], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"742.400000\", 742.4000000000001], 1], [\"2026-11-20 10:45:59\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.2\", -19.2], [\"738.2\", 738.2], [\"85.059516\", 85.0595163204656], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"738.200000\", 738.2000000000002], 1], [\"2026-11-20 10:46:00\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.4\", -19.4], [\"738.2\", 738.2], [\"85.055649\", 85.05564873481522], [\"1.136868e-13\", 1.1368683772161603e-13], [\"738.200000\", 738.1999999999999], 1], [\"2026-11-20 10:46:01\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-19.4\", -19.4], [\"737.4\", 737.4], [\"84.876670\", 84.87667032585018], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"737.400000\", 737.4000000000001], 1], [\"2026-11-20 10:46:22\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-20.5\", -20.5], [\"740.0\", 740.0], [\"85.437699\", 85.43769948698976], [\"0.000000e+00\", 0.0], [\"740.000000\", 740.0], 1], [\"2026-11-20 10:46:41\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, 4, [\"-20.5\", -20.5], [\"742.5\", 742.5], [\"85.999287\", 85.99928734866445], [\"1.136868e-13\", 1.1368683772161603e-13], [\"742.500000\", 742.4999999999999], 1], [\"2026-11-20 11:03:41\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.2\", 19.2], [\"810.0\", 810.0], [\"121.002229\", 121.0022292008764], [\"0.000000e+00\", 0.0], [\"810.000000\", 810.0], 1], [\"2026-11-20 11:04:02\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.4\", 19.4], [\"796.0\", 796.0], [\"117.829449\", 117.8294489631761], [\"0.000000e+00\", 0.0], [\"796.000000\", 796.0], 1], [\"2026-11-20 11:04:22\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.6\", 19.6], [\"785.7\", 785.7], [\"115.579008\", 115.5790077216777], [\"0.000000e+00\", 0.0], [\"785.700000\", 785.7], 1], [\"2026-11-20 11:04:41\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.2\", 19.2], [\"786.4\", 786.4], [\"115.352121\", 115.35212113595951], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"786.400000\", 786.4000000000001], 1], [\"2026-11-20 11:05:01\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.4\", 19.4], [\"792.8\", 792.8], [\"117.066430\", 117.06643049525326], [\"1.136868e-13\", 1.1368683772161603e-13], [\"792.800000\", 792.7999999999998], 1], [\"2026-11-20 11:05:21\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.9\", 19.9], [\"795.2\", 795.2], [\"118.128828\", 118.12882782973594], [\"0.000000e+00\", 0.0], [\"795.200000\", 795.2], 1], [\"2026-11-20 11:05:41\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.9\", 19.9], [\"789.7\", 789.7], [\"116.820133\", 116.82013287660442], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"789.700000\", 789.7000000000002], 1], [\"2026-11-20 11:06:01\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"20.5\", 20.5], [\"793.7\", 793.7], [\"118.359596\", 118.3595958471659], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"793.700000\", 793.7000000000002], 1], [\"2026-11-20 11:06:01\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"20.5\", 20.5], [\"795.3\", 795.3], [\"118.741149\", 118.74114915886608], [\"0.000000e+00\", 0.0], [\"795.300000\", 795.3], 1], [\"2026-11-20 11:06:21\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.6\", 19.6], [\"788.1\", 788.1], [\"116.146655\", 116.1466546590581], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"788.100000\", 788.1000000000001], 1], [\"2026-11-20 11:06:22\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.6\", 19.6], [\"788.1\", 788.1], [\"116.146655\", 116.1466546590581], [\"-1.136868e-13\", -1.1368683772161603e-13], [\"788.100000\", 788.1000000000001], 1], [\"2026-11-20 11:06:42\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"19.0\", 19.0], [\"776.0\", 776.0], [\"112.711451\", 112.71145085249425], [\"0.000000e+00\", 0.0], [\"776.000000\", 776.0], 1], [\"2026-11-20 11:07:02\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, 4, [\"18.4\", 18.4], [\"791.9\", 791.9], [\"115.871551\", 115.87155139212922], [\"1.136868e-13\", 1.1368683772161603e-13], [\"791.900000\", 791.8999999999999], 1], [\"2026-11-20 11:08:23\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"30.9\", 30.9], [\"1061.0\", 1061.0], [\"200.929434\", 200.92943358118498], [\"0.000000e+00\", 0.0], [\"1061.000000\", 1061.0], 1], [\"2026-11-20 11:08:41\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"31.2\", 31.2], [\"1052.0\", 1052.0], [\"198.519894\", 198.51989414418387], [\"0.000000e+00\", 0.0], [\"1052.000000\", 1052.0], 1], [\"2026-11-20 11:09:01\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"31.4\", 31.4], [\"1053.0\", 1053.0], [\"199.015711\", 199.01571122283002], [\"0.000000e+00\", 0.0], [\"1053.000000\", 1053.0], 1], [\"2026-11-20 11:09:21\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"31.1\", 31.1], [\"1045.0\", 1045.0], [\"196.330885\", 196.33088474935423], [\"0.000000e+00\", 0.0], [\"1045.000000\", 1045.0], 1], [\"2026-11-20 11:09:41\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"30.7\", 30.7], [\"1037.0\", 1037.0], [\"193.561919\", 193.56191902821266], [\"0.000000e+00\", 0.0], [\"1037.000000\", 1037.0], 1], [\"2026-11-20 11:10:01\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"31.2\", 31.2], [\"1049.0\", 1049.0], [\"197.622493\", 197.62249333317365], [\"0.000000e+00\", 0.0], [\"1049.000000\", 1049.0], 1], [\"2026-11-20 11:10:22\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"32.4\", 32.4], [\"1069.0\", 1069.0], [\"204.819508\", 204.81950811510606], [\"0.000000e+00\", 0.0], [\"1069.000000\", 1069.0], 1], [\"2026-11-20 11:10:42\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"32.4\", 32.4], [\"1067.0\", 1067.0], [\"204.213671\", 204.21367097414634], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"1067.000000\", 1067.0000000000002], 1], [\"2026-11-20 11:11:01\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"32.2\", 32.2], [\"1067.0\", 1067.0], [\"204.017417\", 204.01741655864896], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"1067.000000\", 1067.0000000000002], 1], [\"2026-11-20 11:11:22\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, 4, [\"32.6\", 32.6], [\"1084.0\", 1084.0], [\"209.586833\", 209.58683258784623], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"1084.000000\", 1084.0000000000002], 1], [\"2026-11-20 11:12:22\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"39.5\", 39.5], [\"1245.0\", 1245.0], [\"268.327378\", 268.32737790762644], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"1245.000000\", 1245.0000000000002], 1], [\"2026-11-20 11:12:41\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"41.2\", 41.2], [\"1239.0\", 1239.0], [\"267.968039\", 267.96803887200105], [\"-4.547474e-13\", -4.547473508864641e-13], [\"1239.000000\", 1239.0000000000005], 1], [\"2026-11-20 11:13:01\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"40.3\", 40.3], [\"1243.0\", 1243.0], [\"268.435898\", 268.4358976025287], [\"0.000000e+00\", 0.0], [\"1243.000000\", 1243.0], 1], [\"2026-11-20 11:13:21\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"39.0\", 39.0], [\"1242.0\", 1242.0], [\"266.821657\", 266.82165727590575], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"1242.000000\", 1242.0000000000002], 1], [\"2026-11-20 11:13:41\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"39.9\", 39.9], [\"1237.0\", 1237.0], [\"266.017394\", 266.01739397182183], [\"2.273737e-13\", 2.2737367544323206e-13], [\"1237.000000\", 1236.9999999999998], 1], [\"2026-11-20 11:14:02\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"40.3\", 40.3], [\"1243.0\", 1243.0], [\"268.435898\", 268.4358976025287], [\"0.000000e+00\", 0.0], [\"1243.000000\", 1243.0], 1], [\"2026-11-20 11:14:21\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"40.1\", 40.1], [\"1241.0\", 1241.0], [\"267.563531\", 267.563530995625], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"1241.000000\", 1241.0000000000002], 1], [\"2026-11-20 11:14:41\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"41.0\", 41.0], [\"1245.0\", 1245.0], [\"269.799841\", 269.79984061332993], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"1245.000000\", 1245.0000000000002], 1], [\"2026-11-20 11:15:01\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"41.0\", 41.0], [\"1247.0\", 1247.0], [\"270.477390\", 270.47738994633687], [\"-4.547474e-13\", -4.547473508864641e-13], [\"1247.000000\", 1247.0000000000005], 1], [\"2026-11-20 11:15:22\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, 4, [\"41.0\", 41.0], [\"1255.0\", 1255.0], [\"273.195090\", 273.1950898246088], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"1255.000000\", 1255.0000000000002], 1], [\"2026-11-20 11:18:26\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"50.8\", 50.8], [\"688.2\", 688.2], [\"124.387471\", 124.38747097485984], [\"-1.293756e-10\", -1.2937562132719904e-10], [\"1500.175551\", 1500.1755512218297], 1], [\"2026-11-20 11:18:41\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"50.1\", 50.1], [\"677.3\", 677.3], [\"121.422752\", 121.42275200199342], [\"-1.394937e-10\", -1.3949374988442287e-10], [\"1476.910543\", 1476.910542830741], 1], [\"2026-11-20 11:19:01\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"48.0\", 48.0], [\"658.7\", 658.7], [\"115.550730\", 115.5507304645894], [\"-1.272156e-10\", -1.2721557141048834e-10], [\"1437.325629\", 1437.325628564751], 1], [\"2026-11-20 11:19:22\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"49.7\", 49.7], [\"663.5\", 663.5], [\"118.192537\", 118.19253738262707], [\"-1.659828e-10\", -1.659827830735594e-10], [\"1447.310698\", 1447.3106981797039], 1], [\"2026-11-20 11:19:41\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"49.5\", 49.5], [\"659.8\", 659.8], [\"117.244389\", 117.24438878656488], [\"-1.695071e-10\", -1.695070750429295e-10], [\"1439.384458\", 1439.3844579467684], 1], [\"2026-11-20 11:20:02\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"49.7\", 49.7], [\"669.0\", 669.0], [\"119.317376\", 119.31737644061393], [\"-1.506351e-10\", -1.5063505998114124e-10], [\"1459.146746\", 1459.1467459352798], 1], [\"2026-11-20 11:20:21\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"49.7\", 49.7], [\"664.5\", 664.5], [\"118.396437\", 118.39643683247617], [\"-1.631406e-10\", -1.63140612130519e-10], [\"1449.463389\", 1449.4633892845686], 1], [\"2026-11-20 11:20:42\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"48.7\", 48.7], [\"652.3\", 652.3], [\"114.947115\", 114.9471150347486], [\"-1.639364e-10\", -1.6393641999457031e-10], [\"1423.389080\", 1423.3890800010279], 1], [\"2026-11-20 11:21:02\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"47.2\", 47.2], [\"649.3\", 649.3], [\"112.875537\", 112.87553684020153], [\"-1.277840e-10\", -1.2778400559909642e-10], [\"1417.235298\", 1417.2352976523036], 1], [\"2026-11-20 11:21:21\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"47.4\", 47.4], [\"657.7\", 657.7], [\"114.760106\", 114.7601061673866], [\"-1.134595e-10\", -1.134594640461728e-10], [\"1435.296170\", 1435.2961704480065], 1], [\"2026-11-20 11:21:42\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"46.1\", 46.1], [\"639.7\", 639.7], [\"109.891183\", 109.89118294332], [\"-1.201670e-10\", -1.2016698747174814e-10], [\"1396.755765\", 1396.7557648166662], 1], [\"2026-11-20 11:22:01\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"47.6\", 47.6], [\"652.2\", 652.2], [\"113.848470\", 113.848469513955], [\"-1.318767e-10\", -1.318767317570746e-10], [\"1423.403631\", 1423.4036311332238], 1], [\"2026-11-20 11:22:22\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, 4, [\"46.7\", 46.7], [\"644.5\", 644.5], [\"111.429192\", 111.42919154346428], [\"-1.251692e-10\", -1.2516920833149925e-10], [\"1406.987490\", 1406.9874900204786], 1], [\"2026-11-20 11:28:21\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"50.6\", 50.6], [\"627.7\", 627.7], [\"111.957147\", 111.9571471547508], [\"-2.697789e-10\", -2.6977886591339484e-10], [\"1369.849085\", 1369.8490847449812], 1], [\"2026-11-20 11:28:42\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"49.1\", 49.1], [\"614.8\", 614.8], [\"108.008982\", 108.0089820540494], [\"-2.419256e-10\", -2.419255906715989e-10], [\"1342.242246\", 1342.242245814195], 1], [\"2026-11-20 11:29:01\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"48.9\", 48.9], [\"640.0\", 640.0], [\"112.695775\", 112.69577455310841], [\"-1.990657e-10\", -1.9906565285054967e-10], [\"1396.806032\", 1396.8060322810995], 1], [\"2026-11-20 11:29:21\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"51.0\", 51.0], [\"632.5\", 632.5], [\"113.283063\", 113.28306323076887], [\"-2.758043e-10\", -2.758042683126405e-10], [\"1380.146304\", 1380.146303716644], 1], [\"2026-11-20 11:29:41\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"49.7\", 49.7], [\"627.6\", 627.6], [\"111.055322\", 111.05532226779894], [\"-2.447678e-10\", -2.447677616146393e-10], [\"1369.828714\", 1369.8287135378407], 1], [\"2026-11-20 11:30:01\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"49.9\", 49.9], [\"623.7\", 623.7], [\"110.497623\", 110.49762265162866], [\"-2.548859e-10\", -2.5488589017186314e-10], [\"1361.344176\", 1361.3441762319055], 1], [\"2026-11-20 11:30:21\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"50.2\", 50.2], [\"621.8\", 621.8], [\"110.426073\", 110.42607270653303], [\"-2.646630e-10\", -2.646629582159221e-10], [\"1357.164267\", 1357.1642674486188], 1], [\"2026-11-20 11:30:41\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"49.5\", 49.5], [\"609.8\", 609.8], [\"107.453474\", 107.45347370643147], [\"-2.535216e-10\", -2.5352164811920375e-10], [\"1331.312105\", 1331.3121049903418], 1], [\"2026-11-20 11:31:01\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"48.6\", 48.6], [\"621.6\", 621.6], [\"108.818868\", 108.81886766671103], [\"-2.223715e-10\", -2.2237145458348095e-10], [\"1357.083084\", 1357.0830840456003], 1], [\"2026-11-20 11:31:21\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"51.2\", 51.2], [\"620.9\", 620.9], [\"111.233681\", 111.23368126879214], [\"-2.900151e-10\", -2.900151230278425e-10], [\"1354.994811\", 1354.9948113289881], 1], [\"2026-11-20 11:31:41\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, 4, [\"50.1\", 50.1], [\"623.7\", 623.7], [\"110.693719\", 110.69371946141067], [\"-2.601155e-10\", -2.601154847070575e-10], [\"1361.300332\", 1361.3003323432645], 1], [\"2026-11-20 11:32:01\", \"O 40 Pa pres down\", \"Sunroom closed\", 3, 4, [\"49.7\", 49.7], [\"623.7\", 623.7], [\"110.301526\", 110.30152584206934], [\"-2.494289e-10\", -2.4942892196122557e-10], [\"1361.388019\", 1361.3880187110426], 1], [\"2026-11-20 11:34:41\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"40.1\", 40.1], [\"1122.0\", 1122.0], [\"228.739941\", 228.73994098579465], [\"-1.364242e-12\", -1.3642420526593924e-12], [\"1122.000000\", 1122.0000000000014], 1], [\"2026-11-20 11:35:01\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"40.8\", 40.8], [\"1126.0\", 1126.0], [\"230.685816\", 230.6858157757045], [\"-1.591616e-12\", -1.5916157281026244e-12], [\"1126.000000\", 1126.0000000000016], 1], [\"2026-11-20 11:35:21\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"39.0\", 39.0], [\"1131.0\", 1131.0], [\"230.497556\", 230.49755644111454], [\"-1.136868e-12\", -1.1368683772161603e-12], [\"1131.000000\", 1131.0000000000011], 1], [\"2026-11-20 11:35:42\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"38.6\", 38.6], [\"1138.0\", 1138.0], [\"232.323151\", 232.3231514198448], [\"-6.821210e-13\", -6.821210263296962e-13], [\"1138.000000\", 1138.0000000000007], 1], [\"2026-11-20 11:36:01\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"37.8\", 37.8], [\"1135.0\", 1135.0], [\"230.586156\", 230.58615607998507], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"1135.000000\", 1135.0000000000002], 1], [\"2026-11-20 11:36:21\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"39.3\", 39.3], [\"1134.0\", 1134.0], [\"231.741392\", 231.74139160950205], [\"-9.094947e-13\", -9.094947017729282e-13], [\"1134.000000\", 1134.000000000001], 1], [\"2026-11-20 11:36:41\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"41.6\", 41.6], [\"1144.0\", 1144.0], [\"237.176682\", 237.17668230423874], [\"-1.818989e-12\", -1.8189894035458565e-12], [\"1144.000000\", 1144.0000000000018], 1], [\"2026-11-20 11:37:01\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"41.0\", 41.0], [\"1136.0\", 1136.0], [\"234.043761\", 234.04376114341324], [\"-1.591616e-12\", -1.5916157281026244e-12], [\"1136.000000\", 1136.0000000000016], 1], [\"2026-11-20 11:37:21\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"40.3\", 40.3], [\"1140.0\", 1140.0], [\"234.627167\", 234.62716672135048], [\"-1.136868e-12\", -1.1368683772161603e-12], [\"1140.000000\", 1140.0000000000011], 1], [\"2026-11-20 11:37:41\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, 4, [\"40.6\", 40.6], [\"1147.0\", 1147.0], [\"237.152632\", 237.15263183107422], [\"-1.364242e-12\", -1.3642420526593924e-12], [\"1147.000000\", 1147.0000000000014], 1], [\"2026-11-20 11:38:26\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"29.9\", 29.9], [\"961.4\", 961.4], [\"171.024008\", 171.02400779993056], [\"-3.410605e-13\", -3.410605131648481e-13], [\"961.400000\", 961.4000000000003], 1], [\"2026-11-20 11:38:41\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"30.3\", 30.3], [\"944.5\", 944.5], [\"166.731935\", 166.7319353988944], [\"-4.547474e-13\", -4.547473508864641e-13], [\"944.500000\", 944.5000000000005], 1], [\"2026-11-20 11:38:41\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"30.3\", 30.3], [\"944.5\", 944.5], [\"166.731935\", 166.7319353988944], [\"-4.547474e-13\", -4.547473508864641e-13], [\"944.500000\", 944.5000000000005], 1], [\"2026-11-20 11:39:01\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"28.8\", 28.8], [\"958.0\", 958.0], [\"168.997078\", 168.99707798235238], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"958.000000\", 958.0000000000002], 1], [\"2026-11-20 11:39:22\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"29.0\", 29.0], [\"943.7\", 943.7], [\"165.236494\", 165.23649408571217], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"943.700000\", 943.7000000000003], 1], [\"2026-11-20 11:39:42\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"28.6\", 28.6], [\"925.8\", 925.8], [\"159.958602\", 159.95860191268008], [\"-3.410605e-13\", -3.410605131648481e-13], [\"925.800000\", 925.8000000000003], 1], [\"2026-11-20 11:40:01\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"29.0\", 29.0], [\"922.3\", 922.3], [\"159.404564\", 159.40456429920636], [\"-2.273737e-13\", -2.2737367544323206e-13], [\"922.300000\", 922.3000000000002], 1], [\"2026-11-20 11:40:22\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"28.8\", 28.8], [\"934.1\", 934.1], [\"162.410771\", 162.410770560506], [\"-3.410605e-13\", -3.410605131648481e-13], [\"934.100000\", 934.1000000000004], 1], [\"2026-11-20 11:40:41\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"29.0\", 29.0], [\"943.0\", 943.0], [\"165.044028\", 165.044028395774], [\"-3.410605e-13\", -3.410605131648481e-13], [\"943.000000\", 943.0000000000003], 1], [\"2026-11-20 11:41:01\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"30.1\", 30.1], [\"924.5\", 924.5], [\"161.078221\", 161.07822057853159], [\"-5.684342e-13\", -5.684341886080801e-13], [\"924.500000\", 924.5000000000006], 1], [\"2026-11-20 11:41:21\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, 4, [\"29.4\", 29.4], [\"924.4\", 924.4], [\"160.364475\", 160.3644749176203], [\"-5.684342e-13\", -5.684341886080801e-13], [\"924.400000\", 924.4000000000005], 1]]",
           "columnDefs": [
@@ -3694,13 +3694,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_181a7a419fc54d67a11b9c1953165468",
+        "layout": "IPY_MODEL_cde36b112589486697513e5b5816e816",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "d87b5165cadd4e458302e69c1b0648ee": {
+    "7687f028b8b54066aa7c1944416ab400": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -3753,7 +3753,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "145c43f2e85447bc873ea17b2a3957d1": {
+    "a9280eebc6eb4f258473a9f56540c297": {
       "model_name": "StackModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -3768,17 +3768,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "StackView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_9d6e2de4d9874000a9f94ac92f70044a",
-          "IPY_MODEL_4e935afc73194800a0410ff683757a45",
-          "IPY_MODEL_4e935afc73194800a0410ff683757a45",
-          "IPY_MODEL_4e935afc73194800a0410ff683757a45",
-          "IPY_MODEL_4e935afc73194800a0410ff683757a45",
-          "IPY_MODEL_4e935afc73194800a0410ff683757a45",
-          "IPY_MODEL_4e935afc73194800a0410ff683757a45",
-          "IPY_MODEL_578518ee95d64946984bfc8cc8d92ae7",
-          "IPY_MODEL_578518ee95d64946984bfc8cc8d92ae7"
+          "IPY_MODEL_bc69b79f9d5b47ab8359984b3d1a50ed",
+          "IPY_MODEL_d495b233a2b9417c886f98edc88e0905",
+          "IPY_MODEL_d495b233a2b9417c886f98edc88e0905",
+          "IPY_MODEL_d495b233a2b9417c886f98edc88e0905",
+          "IPY_MODEL_d495b233a2b9417c886f98edc88e0905",
+          "IPY_MODEL_d495b233a2b9417c886f98edc88e0905",
+          "IPY_MODEL_d495b233a2b9417c886f98edc88e0905",
+          "IPY_MODEL_e642817da1dd4f50a7cf0d40f1352ed2",
+          "IPY_MODEL_e642817da1dd4f50a7cf0d40f1352ed2"
         ],
-        "layout": "IPY_MODEL_d87b5165cadd4e458302e69c1b0648ee",
+        "layout": "IPY_MODEL_7687f028b8b54066aa7c1944416ab400",
         "selected_index": 0,
         "tabbable": null,
         "titles": [
@@ -3795,7 +3795,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "tooltip": null
       }
     },
-    "60a9c0cef80247579229316f1fe665c0": {
+    "ed46ce6ceb3d4b89a24b35ffe56f011f": {
       "model_name": "DirectionalLinkModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -3808,16 +3808,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_module_version": "2.0.0",
         "_view_name": null,
         "source": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
           "index"
         ],
         "target": [
-          "IPY_MODEL_145c43f2e85447bc873ea17b2a3957d1",
+          "IPY_MODEL_a9280eebc6eb4f258473a9f56540c297",
           "selected_index"
         ]
       }
     },
-    "766985bbbd344b799639b3109fecc97a": {
+    "e09aa6a8fd244f87a601ae7a95386c58": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -3870,7 +3870,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "3e93bb779f2e4782851ae4fc07ef6e7f": {
+    "24f3b774237047d0b438cec5649b9cbe": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -3885,15 +3885,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
-          "IPY_MODEL_145c43f2e85447bc873ea17b2a3957d1"
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
+          "IPY_MODEL_a9280eebc6eb4f258473a9f56540c297"
         ],
-        "layout": "IPY_MODEL_766985bbbd344b799639b3109fecc97a",
+        "layout": "IPY_MODEL_e09aa6a8fd244f87a601ae7a95386c58",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "145f20083bc64619b3217d56f5a46727": {
+    "3395cdf8e9084ceb964bbe0eb8f98afc": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -3946,7 +3946,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "2d1a63d318f7470c9d88162e681168f5": {
+    "df97ca44460e49fa8dd058cba974782d": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -3961,8 +3961,8 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
             "bottomStart": "info",
             "bottomEnd": "paging"
           },
-          "order": [],
           "text_in_header_can_be_selected": true,
+          "order": [],
           "table_html": "\u003ctable>\u003cthead>\n    \u003ctr style=\"text-align: right;\">\n      \u003cth>\u003c/th>\n      \u003cth>ts\u003c/th>\n      \u003cth>target_pr\u003c/th>\n      \u003cth>bldg_config\u003c/th>\n      \u003cth>fan_range_real\u003c/th>\n      \u003cth>dm32_pr_a\u003c/th>\n      \u003cth>testo_pr_a\u003c/th>\n      \u003cth>testo_pr_b\u003c/th>\n      \u003cth>dm32_flow_corrected\u003c/th>\n      \u003cth>testo_flow_est\u003c/th>\n      \u003cth>dm32_testo_flow_error\u003c/th>\n      \u003cth>testo_flow_error_message\u003c/th>\n    \u003c/tr>\n  \u003c/thead>\u003c/table>",
           "data_json": "[[60, \"2026-11-17 10:11:30\", \"F -50 Pa depr up\", \"Standard\", 2, [\"NaN\", \"___NaN___\"], [\"-57.9\", -57.9], [\"123.0\", 123.0], [\"NaN\", \"___NaN___\"], [\"3034.177088\", 3034.1770875600114], [\"NaN\", \"___NaN___\"], 1], [61, \"2026-11-17 10:12:00\", \"F -50 Pa depr up\", \"Standard\", 2, [\"-49.5\", -49.5], [\"NaN\", \"___NaN___\"], [\"123.0\", 123.0], [\"NaN\", \"___NaN___\"], [\"3026.617275\", 3026.617275446689], [\"NaN\", \"___NaN___\"], 1], [101, \"2026-11-17 11:09:38\", \"J -20 Pa depr down\", \"Standard\", 3, [\"-19.9\", -19.9], [\"NaN\", \"___NaN___\"], [\"106.4\", 106.4], [\"1855.267968\", 1855.2679683635492], [\"1803.893770\", 1803.893769643878], [\"-51.374199\", -51.37419871967131], 1], [102, \"2026-11-17 11:10:00\", \"J -20 Pa depr down\", \"Standard\", 3, [\"-21.3\", -21.3], [\"NaN\", \"___NaN___\"], [\"109.2\", 109.2], [\"1862.979131\", 1862.9791307651828], [\"1827.475081\", 1827.4750812199875], [\"-35.504050\", -35.50404954519536], 1], [103, \"2026-11-17 11:10:20\", \"J -20 Pa depr down\", \"Standard\", 3, [\"-20.1\", -20.1], [\"NaN\", \"___NaN___\"], [\"105.8\", 105.8], [\"1861.289540\", 1861.2895404623603], [\"1798.800412\", 1798.8004123637506], [\"-62.489128\", -62.489128098609626], 1], [104, \"2026-11-17 11:10:40\", \"J -20 Pa depr down\", \"Standard\", 3, [\"-19.9\", -19.9], [\"NaN\", \"___NaN___\"], [\"107.2\", 107.2], [\"1853.597712\", 1853.5977123979383], [\"1810.662626\", 1810.6626255821375], [\"-42.935087\", -42.93508681580079], 1], [105, \"2026-11-17 11:11:00\", \"J -20 Pa depr down\", \"Standard\", 3, [\"-20.9\", -20.9], [\"NaN\", \"___NaN___\"], [\"109.2\", 109.2], [\"1853.648619\", 1853.6486194699517], [\"1827.475081\", 1827.4750812199875], [\"-26.173538\", -26.173538249964167], 1], [106, \"2026-11-17 11:11:20\", \"J -20 Pa depr down\", \"Standard\", 3, [\"-20.9\", -20.9], [\"NaN\", \"___NaN___\"], [\"106.3\", 106.3], [\"1850.516111\", 1850.5161107529887], [\"1803.045876\", 1803.0458759332773], [\"-47.470235\", -47.47023481971132], 1], [107, \"2026-11-17 11:11:40\", \"J -20 Pa depr down\", \"Standard\", 3, [\"-19.9\", -19.9], [\"NaN\", \"___NaN___\"], [\"107.5\", 107.5], [\"1861.320978\", 1861.3209783751088], [\"1813.194432\", 1813.194431934976], [\"-48.126546\", -48.12654644013287], 1], [108, \"2026-11-17 11:12:00\", \"J -20 Pa depr down\", \"Standard\", 3, [\"-20.5\", -20.5], [\"NaN\", \"___NaN___\"], [\"105.5\", 105.5], [\"1852.041253\", 1852.0412528818345], [\"1796.248318\", 1796.2483178001867], [\"-55.792935\", -55.792935081647784], 1], [109, \"2026-11-17 11:12:20\", \"J -20 Pa depr down\", \"Standard\", 3, [\"-20.7\", -20.7], [\"NaN\", \"___NaN___\"], [\"103.6\", 103.6], [\"1836.547606\", 1836.5476060241556], [\"1780.000082\", 1780.000081977526], [\"-56.547524\", -56.54752404662963], 1], [110, \"2026-11-17 11:12:40\", \"J -20 Pa depr down\", \"Standard\", 3, [\"-19.6\", -19.6], [\"NaN\", \"___NaN___\"], [\"106.7\", 106.7], [\"1844.246452\", 1844.2464516179675], [\"1806.435063\", 1806.4350629015148], [\"-37.811389\", -37.81138871645271], 1], [111, \"2026-11-17 11:12:58\", \"J -20 Pa depr down\", \"Standard\", 3, [\"-21.1\", -21.1], [\"NaN\", \"___NaN___\"], [\"106.9\", 106.9], [\"1850.484474\", 1850.4844740571932], [\"1808.127274\", 1808.1272741043424], [\"-42.357200\", -42.357199952850806], 1], [112, \"2026-11-17 11:13:00\", \"J -20 Pa depr down\", \"Standard\", 3, [\"-20.9\", -20.9], [\"NaN\", \"___NaN___\"], [\"105.9\", 105.9], [\"1850.516111\", 1850.5161107529887], [\"1799.650306\", 1799.650306298421], [\"-50.865804\", -50.86580445456775], 1], [113, \"2026-11-17 11:13:20\", \"J -20 Pa depr down\", \"Standard\", 3, [\"-17.5\", -17.5], [\"NaN\", \"___NaN___\"], [\"108.8\", 108.8], [\"1856.690095\", 1856.6900946531628], [\"1824.124987\", 1824.1249865949426], [\"-32.565108\", -32.565108058220176], 1], [114, \"2026-11-17 11:13:40\", \"J -20 Pa depr down\", \"Standard\", 3, [\"-19.2\", -19.2], [\"NaN\", \"___NaN___\"], [\"105.3\", 105.3], [\"1842.638495\", 1842.6384949548556], [\"1794.544905\", 1794.5449050720351], [\"-48.093590\", -48.093589882820424], 1], [115, \"2026-11-17 11:14:00\", \"J -20 Pa depr down\", \"Standard\", 3, [\"-20.1\", -20.1], [\"NaN\", \"___NaN___\"], [\"106.2\", 106.2], [\"1839.569683\", 1839.5696829448348], [\"1802.197583\", 1802.1975833076683], [\"-37.372100\", -37.37209963716646], 1], [116, \"2026-11-17 11:17:28\", \"K +20 Pa pres up\", \"Standard\", 3, [\"18.6\", 18.6], [\"NaN\", \"___NaN___\"], [\"99.5\", 99.5], [\"1665.523177\", 1665.5231765100698], [\"1572.948144\", 1572.9481443963753], [\"-92.575032\", -92.57503211369453], 1], [117, \"2026-11-17 11:17:50\", \"K +20 Pa pres up\", \"Standard\", 3, [\"18.8\", 18.8], [\"NaN\", \"___NaN___\"], [\"103.4\", 103.4], [\"1642.842898\", 1642.8428981445652], [\"1608.515781\", 1608.5157811597621], [\"-34.327117\", -34.32711698480307], 1], [118, \"2026-11-17 11:18:10\", \"K +20 Pa pres up\", \"Standard\", 3, [\"18.3\", 18.3], [\"NaN\", \"___NaN___\"], [\"103.6\", 103.6], [\"1655.211002\", 1655.211001506848], [\"1615.156688\", 1615.1566884732886], [\"-40.054313\", -40.05431303355954], 1], [119, \"2026-11-17 11:18:29\", \"K +20 Pa pres up\", \"Standard\", 3, [\"21.1\", 21.1], [\"NaN\", \"___NaN___\"], [\"104.7\", 104.7], [\"1634.165095\", 1634.1650946665252], [\"1598.980927\", 1598.9809266654809], [\"-35.184168\", -35.18416800104433], 1], [120, \"2026-11-17 11:18:49\", \"K +20 Pa pres up\", \"Standard\", 3, [\"22.0\", 22.0], [\"NaN\", \"___NaN___\"], [\"107.8\", 107.8], [\"1656.879501\", 1656.8795012933433], [\"1619.883525\", 1619.8835252943343], [\"-36.995976\", -36.99597599900903], 1], [121, \"2026-11-17 11:19:10\", \"K +20 Pa pres up\", \"Standard\", 3, [\"19.6\", 19.6], [\"NaN\", \"___NaN___\"], [\"103.4\", 103.4], [\"1665.557496\", 1665.557496461971], [\"1600.892441\", 1600.8924407092438], [\"-64.665056\", -64.66505575272708], 1], [122, \"2026-11-17 11:19:29\", \"K +20 Pa pres up\", \"Standard\", 3, [\"19.2\", 19.2], [\"NaN\", \"___NaN___\"], [\"104.4\", 104.4], [\"1660.340337\", 1660.3403365365089], [\"1614.209660\", 1614.209660137121], [\"-46.130676\", -46.13067639938777], 1], [123, \"2026-11-17 11:19:50\", \"K +20 Pa pres up\", \"Standard\", 3, [\"19.9\", 19.9], [\"NaN\", \"___NaN___\"], [\"108.3\", 108.3], [\"1675.864367\", 1675.864367134398], [\"1644.244043\", 1644.2440430057818], [\"-31.620324\", -31.620324128616176], 1], [124, \"2026-11-17 11:20:10\", \"K +20 Pa pres up\", \"Standard\", 3, [\"19.8\", 19.8], [\"NaN\", \"___NaN___\"], [\"114.6\", 114.6], [\"1728.206704\", 1728.2067044108032], [\"1702.724219\", 1702.7242187506465], [\"-25.482486\", -25.482485660156726], 1], [125, \"2026-11-17 11:20:29\", \"K +20 Pa pres up\", \"Standard\", 3, [\"19.8\", 19.8], [\"NaN\", \"___NaN___\"], [\"105.0\", 105.0], [\"1667.213959\", 1667.2139592058124], [\"1614.209660\", 1614.209660137121], [\"-53.004299\", -53.00429906869135], 1], [126, \"2026-11-17 11:20:49\", \"K +20 Pa pres up\", \"Standard\", 3, [\"20.9\", 20.9], [\"NaN\", \"___NaN___\"], [\"105.4\", 105.4], [\"1665.538695\", 1665.5386953132186], [\"1607.564841\", 1607.5648406207445], [\"-57.973855\", -57.973854692474106], 1], [127, \"2026-11-17 11:21:10\", \"K +20 Pa pres up\", \"Standard\", 3, [\"21.8\", 21.8], [\"NaN\", \"___NaN___\"], [\"104.4\", 104.4], [\"1616.434260\", 1616.4342601502321], [\"1589.388873\", 1589.3888729445666], [\"-27.045387\", -27.04538720566552], 1], [128, \"2026-11-17 11:23:24\", \"L +30 Pa pres up\", \"Standard\", 3, [\"30.1\", 30.1], [\"NaN\", \"___NaN___\"], [\"175.1\", 175.1], [\"2141.619485\", 2141.6194852965755], [\"2105.834060\", 2105.834059939197], [\"-35.785425\", -35.7854253573787], 1], [129, \"2026-11-17 11:24:44\", \"L +30 Pa pres up\", \"Standard\", 3, [\"32.6\", 32.6], [\"NaN\", \"___NaN___\"], [\"186.3\", 186.3], [\"2172.525922\", 2172.5259220580924], [\"2168.088862\", 2168.088861942702], [\"-4.437060\", -4.437060115390523], 1], [130, \"2026-11-17 11:25:03\", \"L +30 Pa pres up\", \"Standard\", 3, [\"31.1\", 31.1], [\"NaN\", \"___NaN___\"], [\"185.5\", 185.5], [\"2221.569639\", 2221.569639468115], [\"2173.020346\", 2173.0203458228366], [\"-48.549294\", -48.54929364527834], 1], [131, \"2026-11-17 11:25:23\", \"L +30 Pa pres up\", \"Standard\", 3, [\"31.8\", 31.8], [\"NaN\", \"___NaN___\"], [\"185.1\", 185.1], [\"2201.149898\", 2201.1498984954856], [\"2165.265828\", 2165.265828373043], [\"-35.884070\", -35.88407012244261], 1], [132, \"2026-11-17 11:25:43\", \"L +30 Pa pres up\", \"Standard\", 3, [\"34.8\", 34.8], [\"NaN\", \"___NaN___\"], [\"179.6\", 179.6], [\"2144.461863\", 2144.4618625143844], [\"2104.381259\", 2104.3812594489623], [\"-40.080603\", -40.08060306542211], 1], [133, \"2026-11-17 11:26:04\", \"L +30 Pa pres up\", \"Standard\", 3, [\"33.1\", 33.1], [\"NaN\", \"___NaN___\"], [\"181.5\", 181.5], [\"2162.257674\", 2162.2576735732528], [\"2130.380092\", 2130.3800921337956], [\"-31.877581\", -31.877581439457117], 1], [134, \"2026-11-17 11:26:22\", \"L +30 Pa pres up\", \"Standard\", 3, [\"32.0\", 32.0], [\"NaN\", \"___NaN___\"], [\"185.4\", 185.4], [\"2186.872932\", 2186.872932247601], [\"2165.971932\", 2165.9719317110275], [\"-20.901001\", -20.90100053657352], 1], [155, \"2026-11-17 11:36:15\", \"L +50 Pa pres up\", \"Standard\", 2, [\"51.8\", 51.8], [\"NaN\", \"___NaN___\"], [\"149.6\", 149.6], [\"2757.578244\", 2757.578243876608], [\"2709.502373\", 2709.5023727120374], [\"-48.075871\", -48.0758711645708], 1], [156, \"2026-11-17 11:36:35\", \"L +50 Pa pres up\", \"Standard\", 2, [\"53.3\", 53.3], [\"NaN\", \"___NaN___\"], [\"145.7\", 145.7], [\"2714.225103\", 2714.225103266197], [\"2637.693938\", 2637.693938249283], [\"-76.531165\", -76.5311650169142], 1], [157, \"2026-11-17 11:36:54\", \"L +50 Pa pres up\", \"Standard\", 2, [\"51.9\", 51.9], [\"NaN\", \"___NaN___\"], [\"145.4\", 145.4], [\"2720.223065\", 2720.2230646430767], [\"2651.353602\", 2651.353602496715], [\"-68.869462\", -68.86946214636146], 1], [158, \"2026-11-17 11:37:14\", \"L +50 Pa pres up\", \"Standard\", 2, [\"51.8\", 51.8], [\"NaN\", \"___NaN___\"], [\"143.1\", 143.1], [\"2727.830019\", 2727.830018500868], [\"2620.953290\", 2620.953290231229], [\"-106.876728\", -106.87672826963899], 1], [159, \"2026-11-17 11:37:35\", \"L +50 Pa pres up\", \"Standard\", 2, [\"51.2\", 51.2], [\"NaN\", \"___NaN___\"], [\"144.5\", 144.5], [\"2691.837284\", 2691.8372843939146], [\"2647.893798\", 2647.8937978545973], [\"-43.943487\", -43.94348653931729], 1], [160, \"2026-11-17 11:37:55\", \"L +50 Pa pres up\", \"Standard\", 2, [\"51.6\", 51.6], [\"NaN\", \"___NaN___\"], [\"144.7\", 144.7], [\"2717.438696\", 2717.4386960268557], [\"2645.561906\", 2645.5619062276664], [\"-71.876790\", -71.87678979918928], 1], [161, \"2026-11-17 11:38:15\", \"L +50 Pa pres up\", \"Standard\", 2, [\"50.6\", 50.6], [\"NaN\", \"___NaN___\"], [\"143.1\", 143.1], [\"2714.131463\", 2714.131462743759], [\"2636.282814\", 2636.282813916175], [\"-77.848649\", -77.84864882758393], 1], [162, \"2026-11-17 11:38:34\", \"L +50 Pa pres up\", \"Standard\", 2, [\"51.4\", 51.4], [\"NaN\", \"___NaN___\"], [\"144.9\", 144.9], [\"2734.893410\", 2734.893409608954], [\"2650.840052\", 2650.8400522394036], [\"-84.053357\", -84.05335736955021], 1], [163, \"2026-11-17 11:38:55\", \"L +50 Pa pres up\", \"Standard\", 2, [\"51.9\", 51.9], [\"NaN\", \"___NaN___\"], [\"147.2\", 147.2], [\"2733.024067\", 2733.0240667728203], [\"2675.889486\", 2675.889485626386], [\"-57.134581\", -57.13458114643436], 1], [164, \"2026-11-17 11:39:14\", \"L +50 Pa pres up\", \"Standard\", 2, [\"51.6\", 51.6], [\"NaN\", \"___NaN___\"], [\"144.7\", 144.7], [\"2727.681511\", 2727.6815105056653], [\"2645.561906\", 2645.5619062276664], [\"-82.119604\", -82.11960427799886], 1]]",
           "columnDefs": [
@@ -4015,13 +4015,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_145f20083bc64619b3217d56f5a46727",
+        "layout": "IPY_MODEL_3395cdf8e9084ceb964bbe0eb8f98afc",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "b7a42c720aa948bdbfc5fdfa634906b8": {
+    "43d116fdf23f45cfa805c400abb337f3": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -4074,7 +4074,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "7ddab22f91fe4e37bdbc1b6c0efb3f09": {
+    "09a03ee06b974ffda2d109f75cf28132": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -4089,8 +4089,8 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
             "bottomStart": "info",
             "bottomEnd": "paging"
           },
-          "order": [],
           "text_in_header_can_be_selected": true,
+          "order": [],
           "table_html": "\u003ctable>\u003cthead>\n    \u003ctr style=\"text-align: right;\">\n      \u003cth>\u003c/th>\n      \u003cth>ts\u003c/th>\n      \u003cth>target_pr\u003c/th>\n      \u003cth>bldg_config\u003c/th>\n      \u003cth>fan_range_real\u003c/th>\n      \u003cth>dm32_pr_a\u003c/th>\n      \u003cth>testo_pr_a\u003c/th>\n      \u003cth>testo_pr_b\u003c/th>\n      \u003cth>dm32_flow_corrected\u003c/th>\n      \u003cth>testo_flow_est\u003c/th>\n      \u003cth>dm32_testo_flow_error\u003c/th>\n      \u003cth>testo_flow_error_message\u003c/th>\n    \u003c/tr>\n  \u003c/thead>\u003c/table>",
           "data_json": "[[25, \"2026-11-19 15:02:20\", \"C 20 Pa depr up\", \"Closet closed\", 2, [\"-19.9\", -19.9], [\"NaN\", \"___NaN___\"], [\"106.5\", 106.5], [\"2788.141461\", 2788.141460853339], [\"2792.777242\", 2792.777242171162], [\"4.635781\", 4.635781317822875], 1], [26, \"2026-11-19 15:02:40\", \"C 20 Pa depr up\", \"Closet closed\", 2, [\"-19.6\", -19.6], [\"NaN\", \"___NaN___\"], [\"103.4\", 103.4], [\"2750.575286\", 2750.575285757373], [\"2751.863617\", 2751.863616643167], [\"1.288331\", 1.2883308857940392], 1], [27, \"2026-11-19 15:03:00\", \"C 20 Pa depr up\", \"Closet closed\", 2, [\"-19.4\", -19.4], [\"NaN\", \"___NaN___\"], [\"106.5\", 106.5], [\"2748.172361\", 2748.172360994888], [\"2792.289400\", 2792.2893998931686], [\"44.117039\", 44.1170388982805], 1], [28, \"2026-11-19 15:03:20\", \"C 20 Pa depr up\", \"Closet closed\", 2, [\"-20.5\", -20.5], [\"NaN\", \"___NaN___\"], [\"104.1\", 104.1], [\"2764.119939\", 2764.119938580552], [\"2761.975553\", 2761.9755529953372], [\"-2.144386\", -2.144385585214877], 1], [29, \"2026-11-19 15:03:40\", \"C 20 Pa depr up\", \"Closet closed\", 2, [\"-20.1\", -20.1], [\"NaN\", \"___NaN___\"], [\"104.7\", 104.7], [\"2768.656090\", 2768.6560904165867], [\"2769.461787\", 2769.461787075024], [\"0.805697\", 0.8056966584372276], 1], [30, \"2026-11-19 15:04:01\", \"C 20 Pa depr up\", \"Closet closed\", 2, [\"-19.9\", -19.9], [\"NaN\", \"___NaN___\"], [\"105.6\", 105.6], [\"2758.527227\", 2758.527226706943], [\"2781.045691\", 2781.0456911899914], [\"22.518464\", 22.51846448304832], 1], [31, \"2026-11-19 15:04:20\", \"C 20 Pa depr up\", \"Closet closed\", 2, [\"-19.6\", -19.6], [\"NaN\", \"___NaN___\"], [\"104.6\", 104.6], [\"2765.714042\", 2765.7140416045117], [\"2767.657728\", 2767.657728385356], [\"1.943687\", 1.943686780844473], 1], [32, \"2026-11-19 15:04:40\", \"C 20 Pa depr up\", \"Closet closed\", 2, [\"-18.8\", -18.8], [\"NaN\", \"___NaN___\"], [\"104.5\", 104.5], [\"2769.636312\", 2769.63631177707], [\"2765.556996\", 2765.556996315285], [\"-4.079315\", -4.079315461785427], 1], [33, \"2026-11-19 15:05:00\", \"C 20 Pa depr up\", \"Closet closed\", 2, [\"-19.4\", -19.4], [\"NaN\", \"___NaN___\"], [\"105.8\", 105.8], [\"2770.397395\", 2770.3973946096753], [\"2783.167502\", 2783.1675024590854], [\"12.770108\", 12.770107849410124], 1], [34, \"2026-11-19 15:05:20\", \"C 20 Pa depr up\", \"Closet closed\", 2, [\"-19.8\", -19.8], [\"NaN\", \"___NaN___\"], [\"103.1\", 103.1], [\"2763.284553\", 2763.284552785986], [\"2748.099335\", 2748.0993352822584], [\"-15.185218\", -15.185217503727472], 1], [35, \"2026-11-19 15:08:40\", \"D 30 Pa depr up\", \"Closet closed\", 1, [\"-30.7\", -30.7], [\"NaN\", \"___NaN___\"], [\"44.7\", 44.7], [\"3842.763910\", 3842.7639099831076], [\"3823.574317\", 3823.5743170551277], [\"-19.189593\", -19.189592927979902], 1], [36, \"2026-11-19 15:09:01\", \"D 30 Pa depr up\", \"Closet closed\", 1, [\"-31.6\", -31.6], [\"NaN\", \"___NaN___\"], [\"46.1\", 46.1], [\"3884.333062\", 3884.3330617090965], [\"3884.156704\", 3884.1567043369996], [\"-0.176357\", -0.1763573720968452], 1], [37, \"2026-11-19 15:09:20\", \"D 30 Pa depr up\", \"Closet closed\", 1, [\"-31.4\", -31.4], [\"NaN\", \"___NaN___\"], [\"47.0\", 47.0], [\"3891.554919\", 3891.5549194491296], [\"3920.346478\", 3920.34647846809], [\"28.791559\", 28.79155901896047], 1], [38, \"2026-11-19 15:09:21\", \"D 30 Pa depr up\", \"Closet closed\", 1, [\"-31.4\", -31.4], [\"NaN\", \"___NaN___\"], [\"48.0\", 48.0], [\"3891.554919\", 3891.5549194491296], [\"3960.808184\", 3960.808184252878], [\"69.253265\", 69.2532648037486], 1], [39, \"2026-11-19 15:09:40\", \"D 30 Pa depr up\", \"Closet closed\", 1, [\"-32.0\", -32.0], [\"NaN\", \"___NaN___\"], [\"49.7\", 49.7], [\"3916.456072\", 3916.456072228047], [\"4030.356332\", 4030.3563319746604], [\"113.900260\", 113.9002597466133], 1], [40, \"2026-11-19 15:10:00\", \"D 30 Pa depr up\", \"Closet closed\", 1, [\"-31.6\", -31.6], [\"NaN\", \"___NaN___\"], [\"47.6\", 47.6], [\"3891.979853\", 3891.979852640889], [\"3945.251639\", 3945.2516385641134], [\"53.271786\", 53.27178592322434], 1], [41, \"2026-11-19 15:10:20\", \"D 30 Pa depr up\", \"Closet closed\", 1, [\"-31.8\", -31.8], [\"NaN\", \"___NaN___\"], [\"46.2\", 46.2], [\"3884.758730\", 3884.758730338584], [\"3888.845840\", 3888.8458396342703], [\"4.087109\", 4.087109295686332], 1], [42, \"2026-11-19 15:10:40\", \"D 30 Pa depr up\", \"Closet closed\", 1, [\"-31.4\", -31.4], [\"NaN\", \"___NaN___\"], [\"45.7\", 45.7], [\"3860.265214\", 3860.265214009932], [\"3867.112266\", 3867.1122659982007], [\"6.847052\", 6.847051988268504], 1], [43, \"2026-11-19 15:11:01\", \"D 30 Pa depr up\", \"Closet closed\", 1, [\"-30.7\", -30.7], [\"NaN\", \"___NaN___\"], [\"47.7\", 47.7], [\"3919.966335\", 3919.966335091015], [\"3946.691054\", 3946.6910536308824], [\"26.724719\", 26.724718539867354], 1], [44, \"2026-11-19 15:11:20\", \"D 30 Pa depr up\", \"Closet closed\", 1, [\"-31.1\", -31.1], [\"NaN\", \"___NaN___\"], [\"46.6\", 46.6], [\"3882.573336\", 3882.5733360734876], [\"3903.168019\", 3903.168019208911], [\"20.594683\", 20.594683135423566], 1], [45, \"2026-11-19 15:11:40\", \"D 30 Pa depr up\", \"Closet closed\", 1, [\"-31.6\", -31.6], [\"NaN\", \"___NaN___\"], [\"48.2\", 48.2], [\"3907.271404\", 3907.2714040688143], [\"3969.425671\", 3969.4256710474883], [\"62.154267\", 62.15426697867406], 1], [46, \"2026-11-19 15:12:20\", \"E 40 Pa depr up\", \"Closet unknown\", 1, [\"-40.3\", -40.3], [\"NaN\", \"___NaN___\"], [\"62.1\", 62.1], [\"4441.553017\", 4441.5530167034685], [\"4514.936005\", 4514.936004973982], [\"73.382988\", 73.38298827051312], 1], [47, \"2026-11-19 15:12:40\", \"E 40 Pa depr up\", \"Closet unknown\", 1, [\"-40.6\", -40.6], [\"NaN\", \"___NaN___\"], [\"61.5\", 61.5], [\"4502.525991\", 4502.525990790375], [\"4494.501054\", 4494.501053570826], [\"-8.024937\", -8.02493721954852], 1], [48, \"2026-11-19 15:13:01\", \"E 40 Pa depr up\", \"Closet unknown\", 1, [\"-40.3\", -40.3], [\"NaN\", \"___NaN___\"], [\"63.2\", 63.2], [\"4521.863990\", 4521.863989606781], [\"4553.538224\", 4553.538223800587], [\"31.674234\", 31.674234193806114], 1], [49, \"2026-11-19 15:13:21\", \"E 40 Pa depr up\", \"Closet unknown\", 1, [\"-41.2\", -41.2], [\"NaN\", \"___NaN___\"], [\"62.2\", 62.2], [\"4490.605098\", 4490.605098163661], [\"4520.741521\", 4520.741521238079], [\"30.136423\", 30.136423074418417], 1], [50, \"2026-11-19 15:13:41\", \"E 40 Pa depr up\", \"Closet unknown\", 1, [\"-40.5\", -40.5], [\"NaN\", \"___NaN___\"], [\"61.5\", 61.5], [\"4461.844769\", 4461.844769070275], [\"4494.246096\", 4494.2460963572485], [\"32.401327\", 32.401327286973356], 1], [51, \"2026-11-19 15:14:00\", \"E 40 Pa depr up\", \"Closet unknown\", 1, [\"-40.1\", -40.1], [\"NaN\", \"___NaN___\"], [\"60.8\", 60.8], [\"4481.007845\", 4481.007845184262], [\"4468.359337\", 4468.359336987175], [\"-12.648508\", -12.648508197086812], 1], [52, \"2026-11-19 15:14:20\", \"E 40 Pa depr up\", \"Closet unknown\", 1, [\"-39.5\", -39.5], [\"NaN\", \"___NaN___\"], [\"61.1\", 61.1], [\"4479.889457\", 4479.889456614277], [\"4477.498870\", 4477.498870135525], [\"-2.390586\", -2.390586478752084], 1], [53, \"2026-11-19 15:14:40\", \"E 40 Pa depr up\", \"Closet unknown\", 1, [\"-40.8\", -40.8], [\"NaN\", \"___NaN___\"], [\"60.2\", 60.2], [\"4463.092660\", 4463.092660345661], [\"4448.733970\", 4448.7339701590645], [\"-14.358690\", -14.358690186596505], 1], [54, \"2026-11-19 15:15:01\", \"E 40 Pa depr up\", \"Closet unknown\", 1, [\"-41.0\", -41.0], [\"NaN\", \"___NaN___\"], [\"60.8\", 60.8], [\"4429.818570\", 4429.818569578427], [\"4470.666360\", 4470.666359633443], [\"40.847790\", 40.84779005501605], 1], [55, \"2026-11-19 15:15:20\", \"E 40 Pa depr up\", \"Closet unknown\", 1, [\"-40.6\", -40.6], [\"NaN\", \"___NaN___\"], [\"60.8\", 60.8], [\"4448.984869\", 4448.984868646283], [\"4469.641151\", 4469.641151177491], [\"20.656283\", 20.65628253120849], 1], [56, \"2026-11-19 15:42:01\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, [\"-49.7\", -49.7], [\"NaN\", \"___NaN___\"], [\"75.3\", 75.3], [\"4978.736129\", 4978.736129408027], [\"4979.365936\", 4979.365936219089], [\"0.629807\", 0.629806811061826], 1], [57, \"2026-11-19 15:42:20\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, [\"-49.5\", -49.5], [\"NaN\", \"___NaN___\"], [\"75.1\", 75.1], [\"4954.016558\", 4954.016558375397], [\"4972.532580\", 4972.532580435408], [\"18.516022\", 18.516022060010982], 1], [58, \"2026-11-19 15:42:41\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, [\"-48.6\", -48.6], [\"NaN\", \"___NaN___\"], [\"75.0\", 75.0], [\"4987.712262\", 4987.712262411942], [\"4967.262627\", 4967.262626869386], [\"-20.449636\", -20.44963554255628], 1], [59, \"2026-11-19 15:43:00\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, [\"-44.8\", -44.8], [\"NaN\", \"___NaN___\"], [\"77.1\", 77.1], [\"5026.692787\", 5026.69278710162], [\"5025.135630\", 5025.135629861318], [\"-1.557157\", -1.5571572403014216], 1], [60, \"2026-11-19 15:43:21\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, [\"-39.0\", -39.0], [\"NaN\", \"___NaN___\"], [\"80.8\", 80.8], [\"5084.069826\", 5084.06982637086], [\"5127.390154\", 5127.3901536895155], [\"43.320327\", 43.32032731865547], 1], [61, \"2026-11-19 15:43:40\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, [\"-37.8\", -37.8], [\"NaN\", \"___NaN___\"], [\"79.8\", 79.8], [\"5099.012065\", 5099.012065440078], [\"5093.735327\", 5093.73532684369], [\"-5.276739\", -5.276738596387986], 1], [62, \"2026-11-19 15:44:01\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, [\"-37.1\", -37.1], [\"NaN\", \"___NaN___\"], [\"82.2\", 82.2], [\"5138.463528\", 5138.463528293205], [\"5166.164690\", 5166.164689971942], [\"27.701162\", 27.701161678736753], 1], [63, \"2026-11-19 15:44:20\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, [\"-36.5\", -36.5], [\"NaN\", \"___NaN___\"], [\"81.0\", 81.0], [\"5096.187455\", 5096.187455122168], [\"5127.959111\", 5127.959110846885], [\"31.771656\", 31.771655724716766], 1], [64, \"2026-11-19 15:44:41\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, [\"-35.4\", -35.4], [\"NaN\", \"___NaN___\"], [\"82.9\", 82.9], [\"5134.322141\", 5134.322140528772], [\"5183.772331\", 5183.772330901717], [\"49.450190\", 49.450190372945144], 1], [65, \"2026-11-19 15:45:00\", \"F 50 Pa depr up\", \"Closet unknown with tape\", 1, [\"-36.5\", -36.5], [\"NaN\", \"___NaN___\"], [\"80.5\", 80.5], [\"5142.891525\", 5142.891524935371], [\"5112.512387\", 5112.512387129652], [\"-30.379138\", -30.379137805719438], 1], [66, \"2026-11-19 15:49:00\", \"G 30 Pa depr down\", \"Closet open\", 1, [\"-31.2\", -31.2], [\"NaN\", \"___NaN___\"], [\"72.7\", 72.7], [\"4850.566187\", 4850.56618710628], [\"4852.283138\", 4852.2831381106425], [\"1.716951\", 1.7169510043622722], 1], [67, \"2026-11-19 15:49:21\", \"G 30 Pa depr down\", \"Closet open\", 1, [\"-30.7\", -30.7], [\"NaN\", \"___NaN___\"], [\"72.0\", 72.0], [\"4855.163616\", 4855.163616309049], [\"4828.152410\", 4828.1524102304775], [\"-27.011206\", -27.011206078571377], 1], [68, \"2026-11-19 15:49:40\", \"G 30 Pa depr down\", \"Closet open\", 1, [\"-30.3\", -30.3], [\"NaN\", \"___NaN___\"], [\"73.2\", 73.2], [\"4872.905390\", 4872.9053896939795], [\"4866.479383\", 4866.479383459682], [\"-6.426006\", -6.426006234297347], 1], [69, \"2026-11-19 15:50:00\", \"G 30 Pa depr down\", \"Closet open\", 1, [\"-30.3\", -30.3], [\"NaN\", \"___NaN___\"], [\"73.2\", 73.2], [\"4836.029956\", 4836.029956188683], [\"4866.479383\", 4866.479383459682], [\"30.449427\", 30.449427270998967], 1], [70, \"2026-11-19 15:50:20\", \"G 30 Pa depr down\", \"Closet open\", 1, [\"-31.1\", -31.1], [\"NaN\", \"___NaN___\"], [\"72.8\", 72.8], [\"4880.424418\", 4880.42441790159], [\"4855.315025\", 4855.315024542899], [\"-25.109393\", -25.109393358690795], 1], [71, \"2026-11-19 15:50:40\", \"G 30 Pa depr down\", \"Closet open\", 1, [\"-30.1\", -30.1], [\"NaN\", \"___NaN___\"], [\"73.3\", 73.3], [\"4860.272059\", 4860.272059180624], [\"4869.266182\", 4869.266182461268], [\"8.994123\", 8.99412328064409], 1], [72, \"2026-11-19 15:51:00\", \"G 30 Pa depr down\", \"Closet open\", 1, [\"-30.3\", -30.3], [\"NaN\", \"___NaN___\"], [\"72.0\", 72.0], [\"4842.178286\", 4842.178285984606], [\"4827.201709\", 4827.201709164315], [\"-14.976577\", -14.976576820291484], 1], [73, \"2026-11-19 15:51:20\", \"G 30 Pa depr down\", \"Closet open\", 1, [\"-31.6\", -31.6], [\"NaN\", \"___NaN___\"], [\"72.5\", 72.5], [\"4851.258295\", 4851.258294767956], [\"4846.686893\", 4846.686892867929], [\"-4.571402\", -4.571401900027013], 1], [74, \"2026-11-19 15:51:40\", \"G 30 Pa depr down\", \"Closet open\", 1, [\"-31.2\", -31.2], [\"NaN\", \"___NaN___\"], [\"71.9\", 71.9], [\"4850.566187\", 4850.56618710628], [\"4826.053698\", 4826.053697524124], [\"-24.512490\", -24.512489582156377], 1], [75, \"2026-11-19 15:52:00\", \"G 30 Pa depr down\", \"Closet open\", 1, [\"-30.9\", -30.9], [\"NaN\", \"___NaN___\"], [\"74.6\", 74.6], [\"4867.796790\", 4867.796790190935], [\"4913.288498\", 4913.28849785006], [\"45.491708\", 45.491707659124586], 1], [76, \"2026-11-19 15:52:21\", \"G 30 Pa depr down\", \"Closet open\", 1, [\"-30.7\", -30.7], [\"NaN\", \"___NaN___\"], [\"75.0\", 75.0], [\"4855.163616\", 4855.163616309049], [\"4925.711481\", 4925.711481218288], [\"70.547865\", 70.54786490923925], 1], [77, \"2026-11-19 15:52:40\", \"G 30 Pa depr down\", \"Closet open\", 1, [\"-31.1\", -31.1], [\"NaN\", \"___NaN___\"], [\"72.1\", 72.1], [\"4849.710349\", 4849.710348652974], [\"4832.387603\", 4832.387602923506], [\"-17.322746\", -17.322745729467897], 1], [78, \"2026-11-19 15:53:00\", \"G 30 Pa depr down\", \"Closet open\", 1, [\"-31.4\", -31.4], [\"NaN\", \"___NaN___\"], [\"73.2\", 73.2], [\"4850.912252\", 4850.912251688339], [\"4869.072693\", 4869.072693012005], [\"18.160441\", 18.16044132366642], 1], [79, \"2026-11-19 15:53:20\", \"G 30 Pa depr down\", \"Closet open\", 1, [\"-29.9\", -29.9], [\"NaN\", \"___NaN___\"], [\"74.2\", 74.2], [\"4859.243761\", 4859.243761480324], [\"4898.021122\", 4898.021121863305], [\"38.777360\", 38.77736038298099], 1], [80, \"2026-11-19 15:53:40\", \"G 30 Pa depr down\", \"Closet open\", 1, [\"-30.7\", -30.7], [\"NaN\", \"___NaN___\"], [\"72.5\", 72.5], [\"4867.451854\", 4867.4518537917265], [\"4844.555547\", 4844.555547445265], [\"-22.896306\", -22.896306346461643], 1], [81, \"2026-11-19 15:54:40\", \"H 20 Pa depr down\", \"Closet open\", 1, [\"-21.1\", -21.1], [\"NaN\", \"___NaN___\"], [\"47.5\", 47.5], [\"3845.849661\", 3845.8496611721334], [\"3910.717172\", 3910.717171918416], [\"64.867511\", 64.86751074628273], 1], [82, \"2026-11-19 15:55:00\", \"H 20 Pa depr down\", \"Closet open\", 1, [\"-20.7\", -20.7], [\"NaN\", \"___NaN___\"], [\"47.7\", 47.7], [\"3875.750357\", 3875.7503572009227], [\"3917.696740\", 3917.696739713809], [\"41.946383\", 41.94638251288643], 1], [83, \"2026-11-19 15:55:20\", \"H 20 Pa depr down\", \"Closet open\", 1, [\"-20.7\", -20.7], [\"NaN\", \"___NaN___\"], [\"46.2\", 46.2], [\"3781.332464\", 3781.3324643306137], [\"3856.186172\", 3856.186171739415], [\"74.853707\", 74.85370740880126], 1], [84, \"2026-11-19 15:55:40\", \"H 20 Pa depr down\", \"Closet open\", 1, [\"-20.1\", -20.1], [\"NaN\", \"___NaN___\"], [\"47.1\", 47.1], [\"3771.622113\", 3771.622112737752], [\"3891.452750\", 3891.4527497201466], [\"119.830637\", 119.83063698239448], 1], [85, \"2026-11-19 15:56:00\", \"H 20 Pa depr down\", \"Closet open\", 1, [\"-20.7\", -20.7], [\"NaN\", \"___NaN___\"], [\"45.9\", 45.9], [\"3773.633928\", 3773.6339278028295], [\"3843.765951\", 3843.7659505316424], [\"70.132023\", 70.1320227288129], 1], [86, \"2026-11-19 15:56:20\", \"H 20 Pa depr down\", \"Closet open\", 1, [\"-19.2\", -19.2], [\"NaN\", \"___NaN___\"], [\"43.9\", 43.9], [\"3768.953010\", 3768.9530099938424], [\"3755.377007\", 3755.377006941083], [\"-13.576003\", -13.57600305275946], 1], [87, \"2026-11-19 15:56:40\", \"H 20 Pa depr down\", \"Closet open\", 1, [\"-19.9\", -19.9], [\"NaN\", \"___NaN___\"], [\"44.0\", 44.0], [\"3763.482039\", 3763.4820388374146], [\"3761.736230\", 3761.7362297293002], [\"-1.745809\", -1.745809108114372], 1], [88, \"2026-11-19 15:57:00\", \"H 20 Pa depr down\", \"Closet open\", 1, [\"-19.6\", -19.6], [\"NaN\", \"___NaN___\"], [\"44.6\", 44.6], [\"3754.419461\", 3754.4194609585493], [\"3786.170362\", 3786.170362023609], [\"31.750901\", 31.75090106505968], 1], [89, \"2026-11-19 15:57:20\", \"H 20 Pa depr down\", \"Closet open\", 1, [\"-19.9\", -19.9], [\"NaN\", \"___NaN___\"], [\"44.1\", 44.1], [\"3755.078247\", 3755.078247434105], [\"3765.970649\", 3765.9706485885763], [\"10.892401\", 10.892401154471372], 1], [90, \"2026-11-19 15:57:20\", \"H 20 Pa depr down\", \"Closet open\", 1, [\"-19.9\", -19.9], [\"NaN\", \"___NaN___\"], [\"44.0\", 44.0], [\"3755.078247\", 3755.078247434105], [\"3761.736230\", 3761.7362297293002], [\"6.657982\", 6.657982295195325], 1], [91, \"2026-11-19 15:57:40\", \"H 20 Pa depr down\", \"Closet open\", 1, [\"-20.3\", -20.3], [\"NaN\", \"___NaN___\"], [\"43.0\", 43.0], [\"3740.550553\", 3740.550552535461], [\"3720.351220\", 3720.3512197153314], [\"-20.199333\", -20.19933282012971], 1], [93, \"2026-11-19 16:02:00\", \"I 20 Pa pres up\", \"Closet open\", 1, [\"20.7\", 20.7], [\"NaN\", \"___NaN___\"], [\"67.3\", 67.3], [\"3812.818469\", 3812.8184687060543], [\"3872.684550\", 3872.6845499367028], [\"59.866081\", 59.86608123064843], 1], [94, \"2026-11-19 16:02:20\", \"I 20 Pa pres up\", \"Closet open\", 1, [\"19.2\", 19.2], [\"NaN\", \"___NaN___\"], [\"56.7\", 56.7], [\"3672.227856\", 3672.2278563125215], [\"3473.267903\", 3473.2679031831644], [\"-198.959953\", -198.95995312935702], 1], [95, \"2026-11-19 16:02:40\", \"I 20 Pa pres up\", \"Closet open\", 1, [\"19.6\", 19.6], [\"NaN\", \"___NaN___\"], [\"65.0\", 65.0], [\"3714.482795\", 3714.4827947071312], [\"3819.698611\", 3819.69861083272], [\"105.215816\", 105.21581612558884], 1], [96, \"2026-11-19 16:03:01\", \"I 20 Pa pres up\", \"Closet open\", 1, [\"19.8\", 19.8], [\"NaN\", \"___NaN___\"], [\"65.2\", 65.2], [\"3826.265223\", 3826.265223086532], [\"3820.294700\", 3820.2946998413963], [\"-5.970523\", -5.97052324513561], 1], [97, \"2026-11-19 16:03:40\", \"I 20 Pa pres up\", \"Closet open\", 1, [\"19.8\", 19.8], [\"NaN\", \"___NaN___\"], [\"67.3\", 67.3], [\"3826.265223\", 3826.265223086532], [\"3906.926904\", 3906.9269042648084], [\"80.661681\", 80.66168117827647], 1], [98, \"2026-11-19 16:04:00\", \"I 20 Pa pres up\", \"Closet open\", 1, [\"20.7\", 20.7], [\"NaN\", \"___NaN___\"], [\"66.3\", 66.3], [\"3812.818469\", 3812.8184687060543], [\"3831.305520\", 3831.3055199699397], [\"18.487051\", 18.487051263885405], 1], [99, \"2026-11-19 16:04:20\", \"I 20 Pa pres up\", \"Closet open\", 1, [\"19.6\", 19.6], [\"NaN\", \"___NaN___\"], [\"63.5\", 63.5], [\"3794.335765\", 3794.3357654092974], [\"3756.588601\", 3756.588601475281], [\"-37.747164\", -37.7471639340165], 1], [100, \"2026-11-19 16:04:40\", \"I 20 Pa pres up\", \"Closet open\", 1, [\"18.8\", 18.8], [\"NaN\", \"___NaN___\"], [\"63.5\", 63.5], [\"3744.252475\", 3744.252475432101], [\"3787.974686\", 3787.974686212625], [\"43.722211\", 43.72221078052371], 1], [101, \"2026-11-19 16:05:00\", \"I 20 Pa pres up\", \"Closet open\", 1, [\"19.2\", 19.2], [\"NaN\", \"___NaN___\"], [\"63.9\", 63.9], [\"3831.969463\", 3831.9694630832996], [\"3789.176298\", 3789.1762976087443], [\"-42.793165\", -42.79316547455528], 1], [102, \"2026-11-19 16:05:21\", \"I 20 Pa pres up\", \"Closet open\", 1, [\"18.8\", 18.8], [\"NaN\", \"___NaN___\"], [\"61.3\", 61.3], [\"3679.046990\", 3679.046990196762], [\"3694.257870\", 3694.2578698550906], [\"15.210880\", 15.210879658328395], 1], [103, \"2026-11-19 16:05:40\", \"I 20 Pa pres up\", \"Closet open\", 1, [\"19.6\", 19.6], [\"NaN\", \"___NaN___\"], [\"61.8\", 61.8], [\"3848.923364\", 3848.923363959658], [\"3683.763992\", 3683.763992325225], [\"-165.159372\", -165.15937163443323], 1], [104, \"2026-11-19 16:06:00\", \"I 20 Pa pres up\", \"Closet open\", 1, [\"19.4\", 19.4], [\"NaN\", \"___NaN___\"], [\"64.2\", 64.2], [\"3824.702121\", 3824.702121315487], [\"3793.980158\", 3793.9801580273593], [\"-30.721963\", -30.72196328812788], 1], [105, \"2026-11-19 16:07:21\", \"J 30 Pa pres up\", \"Closet open\", 1, [\"30.3\", 30.3], [\"NaN\", \"___NaN___\"], [\"102.0\", 102.0], [\"4760.806661\", 4760.806661087124], [\"4817.329823\", 4817.329822781142], [\"56.523162\", 56.5231616940182], 1], [106, \"2026-11-19 16:07:40\", \"J 30 Pa pres up\", \"Closet open\", 1, [\"29.9\", 29.9], [\"NaN\", \"___NaN___\"], [\"101.1\", 101.1], [\"4728.599371\", 4728.599371126869], [\"4799.873441\", 4799.8734410358265], [\"71.274070\", 71.27406990895724], 1], [107, \"2026-11-19 16:08:00\", \"J 30 Pa pres up\", \"Closet open\", 1, [\"29.7\", 29.7], [\"NaN\", \"___NaN___\"], [\"100.8\", 100.8], [\"4728.244949\", 4728.244949343172], [\"4796.087203\", 4796.087202943888], [\"67.842254\", 67.8422536007156], 1], [108, \"2026-11-19 16:08:20\", \"J 30 Pa pres up\", \"Closet open\", 1, [\"30.1\", 30.1], [\"NaN\", \"___NaN___\"], [\"105.0\", 105.0], [\"4835.682903\", 4835.682903493421], [\"4921.093010\", 4921.093009556805], [\"85.410106\", 85.41010606338386], 1], [109, \"2026-11-19 16:08:40\", \"J 30 Pa pres up\", \"Closet open\", 1, [\"30.5\", 30.5], [\"NaN\", \"___NaN___\"], [\"100.5\", 100.5], [\"4736.511571\", 4736.511570699509], [\"4761.466285\", 4761.466285478695], [\"24.954715\", 24.95471477918545], 1], [110, \"2026-11-19 16:09:00\", \"J 30 Pa pres up\", \"Closet open\", 1, [\"30.9\", 30.9], [\"NaN\", \"___NaN___\"], [\"102.5\", 102.5], [\"4800.168356\", 4800.168355877491], [\"4815.464295\", 4815.464294680902], [\"15.295939\", 15.295938803410536], 1], [111, \"2026-11-19 16:09:20\", \"J 30 Pa pres up\", \"Closet open\", 1, [\"30.5\", 30.5], [\"NaN\", \"___NaN___\"], [\"99.2\", 99.2], [\"4754.998395\", 4754.998395033215], [\"4717.908606\", 4717.908606137265], [\"-37.089789\", -37.08978889594982], 1], [112, \"2026-11-19 16:09:40\", \"J 30 Pa pres up\", \"Closet open\", 1, [\"30.3\", 30.3], [\"NaN\", \"___NaN___\"], [\"105.3\", 105.3], [\"4817.579197\", 4817.57919650549], [\"4924.779289\", 4924.779289048694], [\"107.200093\", 107.20009254320485], 1], [113, \"2026-11-19 16:10:00\", \"J 30 Pa pres up\", \"Closet open\", 1, [\"29.9\", 29.9], [\"NaN\", \"___NaN___\"], [\"103.9\", 103.9], [\"4779.266049\", 4779.266049169714], [\"4891.542247\", 4891.542247022593], [\"112.276198\", 112.2761978528788], 1], [114, \"2026-11-19 16:10:20\", \"J 30 Pa pres up\", \"Closet open\", 1, [\"31.1\", 31.1], [\"NaN\", \"___NaN___\"], [\"100.2\", 100.2], [\"4699.897176\", 4699.89717587573], [\"4732.809794\", 4732.809794449185], [\"32.912619\", 32.91261857345489], 1], [115, \"2026-11-19 16:16:21\", \"K 50 Pa pres up\", \"Closet closed\", 1, [\"48.0\", 48.0], [\"NaN\", \"___NaN___\"], [\"113.0\", 113.0], [\"4632.414510\", 4632.4145098814415], [\"4635.077842\", 4635.077841810645], [\"2.663332\", 2.6633319292031956], 1], [116, \"2026-11-19 16:17:40\", \"K 50 Pa pres up\", \"Closet closed\", 1, [\"49.9\", 49.9], [\"NaN\", \"___NaN___\"], [\"115.3\", 115.3], [\"4604.458450\", 4604.458450471207], [\"4653.467950\", 4653.467950056562], [\"49.009500\", 49.009499585355115], 1], [117, \"2026-11-19 16:18:00\", \"K 50 Pa pres up\", \"Closet closed\", 1, [\"49.9\", 49.9], [\"NaN\", \"___NaN___\"], [\"114.1\", 114.1], [\"4598.314986\", 4598.314986220348], [\"4612.270468\", 4612.2704683984375], [\"13.955482\", 13.955482178089369], 1], [118, \"2026-11-19 16:18:20\", \"K 50 Pa pres up\", \"Closet closed\", 1, [\"50.4\", 50.4], [\"NaN\", \"___NaN___\"], [\"115.6\", 115.6], [\"4657.888429\", 4657.888428918689], [\"4647.862281\", 4647.862280779141], [\"-10.026148\", -10.02614813954824], 1], [119, \"2026-11-19 16:18:40\", \"K 50 Pa pres up\", \"Closet closed\", 1, [\"50.1\", 50.1], [\"NaN\", \"___NaN___\"], [\"116.6\", 116.6], [\"4631.433278\", 4631.433277524906], [\"4691.391736\", 4691.391735783693], [\"59.958458\", 59.95845825878678], 1], [120, \"2026-11-19 16:19:01\", \"K 50 Pa pres up\", \"Closet closed\", 1, [\"50.8\", 50.8], [\"NaN\", \"___NaN___\"], [\"114.4\", 114.4], [\"4639.517929\", 4639.517928736646], [\"4593.775553\", 4593.775552662002], [\"-45.742376\", -45.7423760746442], 1], [121, \"2026-11-19 16:19:20\", \"K 50 Pa pres up\", \"Closet closed\", 1, [\"49.3\", 49.3], [\"NaN\", \"___NaN___\"], [\"119.9\", 119.9], [\"4712.484905\", 4712.48490460956], [\"4826.343349\", 4826.343349487674], [\"113.858445\", 113.85844487811391], 1], [122, \"2026-11-19 16:19:40\", \"K 50 Pa pres up\", \"Closet closed\", 1, [\"50.1\", 50.1], [\"NaN\", \"___NaN___\"], [\"115.8\", 115.8], [\"4663.484973\", 4663.4849733069095], [\"4664.200322\", 4664.20032193951], [\"0.715349\", 0.7153486326005805], 1], [123, \"2026-11-19 16:19:41\", \"K 50 Pa pres up\", \"Closet closed\", 1, [\"50.1\", 50.1], [\"NaN\", \"___NaN___\"], [\"117.1\", 117.1], [\"4663.484973\", 4663.4849733069095], [\"4708.303463\", 4708.3034633923935], [\"44.818490\", 44.81849008548397], 1], [124, \"2026-11-19 16:20:00\", \"K 50 Pa pres up\", \"Closet closed\", 1, [\"49.9\", 49.9], [\"NaN\", \"___NaN___\"], [\"116.9\", 116.9], [\"4707.421784\", 4707.421784212647], [\"4707.815989\", 4707.815988883753], [\"0.394205\", 0.39420467110539903], 1], [125, \"2026-11-19 16:20:20\", \"K 50 Pa pres up\", \"Closet closed\", 1, [\"48.7\", 48.7], [\"NaN\", \"___NaN___\"], [\"117.9\", 117.9], [\"4755.005246\", 4755.00524643055], [\"4778.613328\", 4778.613327515104], [\"23.608081\", 23.608081084554215], 1], [126, \"2026-11-19 16:20:40\", \"K 50 Pa pres up\", \"Closet closed\", 1, [\"49.3\", 49.3], [\"NaN\", \"___NaN___\"], [\"114.5\", 114.5], [\"4687.272957\", 4687.27295745961], [\"4645.146481\", 4645.146480798022], [\"-42.126477\", -42.12647666158773], 1], [127, \"2026-11-19 16:21:01\", \"K 50 Pa pres up\", \"Closet closed\", 1, [\"48.9\", 48.9], [\"NaN\", \"___NaN___\"], [\"116.0\", 116.0], [\"4780.536641\", 4780.536641027793], [\"4708.754737\", 4708.754736998143], [\"-71.781904\", -71.78190402964992], 1], [128, \"2026-11-19 16:26:40\", \"L 40 Pa pres down\", \"Closet closed\", 1, [\"40.6\", 40.6], [\"NaN\", \"___NaN___\"], [\"94.2\", 94.2], [\"4305.267799\", 4305.267798732071], [\"4205.203624\", 4205.203623580005], [\"-100.064175\", -100.06417515206613], 1], [129, \"2026-11-19 16:27:00\", \"L 40 Pa pres down\", \"Closet closed\", 1, [\"40.5\", 40.5], [\"NaN\", \"___NaN___\"], [\"95.7\", 95.7], [\"4227.225083\", 4227.2250834101915], [\"4265.145402\", 4265.145401929003], [\"37.920319\", 37.920318518811655], 1], [130, \"2026-11-19 16:27:21\", \"L 40 Pa pres down\", \"Closet closed\", 1, [\"39.9\", 39.9], [\"NaN\", \"___NaN___\"], [\"95.7\", 95.7], [\"4197.078002\", 4197.0780023248335], [\"4285.902233\", 4285.902233450877], [\"88.824231\", 88.82423112604374], 1], [131, \"2026-11-19 16:27:40\", \"L 40 Pa pres down\", \"Closet closed\", 1, [\"40.6\", 40.6], [\"NaN\", \"___NaN___\"], [\"94.9\", 94.9], [\"4199.154095\", 4199.154094616288], [\"4231.652647\", 4231.652647377232], [\"32.498553\", 32.49855276094422], 1], [132, \"2026-11-19 16:28:00\", \"L 40 Pa pres down\", \"Closet closed\", 1, [\"39.3\", 39.3], [\"NaN\", \"___NaN___\"], [\"93.1\", 93.1], [\"4181.397704\", 4181.397703912123], [\"4209.247414\", 4209.2474135780985], [\"27.849710\", 27.84970966597575], 1], [133, \"2026-11-19 16:28:20\", \"L 40 Pa pres down\", \"Closet closed\", 1, [\"40.1\", 40.1], [\"NaN\", \"___NaN___\"], [\"97.6\", 97.6], [\"4233.332150\", 4233.332149641465], [\"4349.163684\", 4349.163684218473], [\"115.831535\", 115.83153457700791], 1], [134, \"2026-11-19 16:28:40\", \"L 40 Pa pres down\", \"Closet closed\", 1, [\"41.2\", 41.2], [\"NaN\", \"___NaN___\"], [\"95.3\", 95.3], [\"4186.552278\", 4186.552278207737], [\"4225.737174\", 4225.737174428541], [\"39.184896\", 39.18489622080415], 1], [135, \"2026-11-19 16:29:00\", \"L 40 Pa pres down\", \"Closet closed\", 1, [\"40.3\", 40.3], [\"NaN\", \"___NaN___\"], [\"95.4\", 95.4], [\"4169.586973\", 4169.586972851222], [\"4260.870438\", 4260.870437560274], [\"91.283465\", 91.28346470905217], 1], [136, \"2026-11-19 16:29:20\", \"L 40 Pa pres down\", \"Closet closed\", 1, [\"41.0\", 41.0], [\"NaN\", \"___NaN___\"], [\"97.5\", 97.5], [\"4278.500968\", 4278.500968205767], [\"4314.765774\", 4314.765773625788], [\"36.264805\", 36.26480542002082], 1], [137, \"2026-11-19 16:29:40\", \"L 40 Pa pres down\", \"Closet closed\", 1, [\"40.1\", 40.1], [\"NaN\", \"___NaN___\"], [\"100.4\", 100.4], [\"4393.066823\", 4393.066823445042], [\"4450.509857\", 4450.509857268028], [\"57.443034\", 57.44303382298585], 1], [138, \"2026-11-19 16:30:00\", \"L 40 Pa pres down\", \"Closet closed\", 1, [\"40.3\", 40.3], [\"NaN\", \"___NaN___\"], [\"96.5\", 96.5], [\"4297.112688\", 4297.112688193292], [\"4301.811608\", 4301.811607671009], [\"4.698919\", 4.698919477717027], 1], [139, \"2026-11-19 16:31:41\", \"M 30 Pa pres down\", \"Closet closed\", 1, [\"29.5\", 29.5], [\"NaN\", \"___NaN___\"], [\"69.1\", 69.1], [\"3504.763496\", 3504.7634959991183], [\"3600.891180\", 3600.8911795652666], [\"96.127684\", 96.12768356614833], 1], [140, \"2026-11-19 16:32:00\", \"M 30 Pa pres down\", \"Closet closed\", 1, [\"30.7\", 30.7], [\"NaN\", \"___NaN___\"], [\"73.4\", 73.4], [\"3732.064997\", 3732.06499657181], [\"3739.249013\", 3739.2490132380512], [\"7.184017\", 7.184016666241405], 1], [141, \"2026-11-19 16:32:20\", \"M 30 Pa pres down\", \"Closet closed\", 1, [\"30.5\", 30.5], [\"NaN\", \"___NaN___\"], [\"70.3\", 70.3], [\"3641.718814\", 3641.718814095412], [\"3612.877750\", 3612.877750234726], [\"-28.841064\", -28.841063860686063], 1], [142, \"2026-11-19 16:32:40\", \"M 30 Pa pres down\", \"Closet closed\", 1, [\"32.0\", 32.0], [\"NaN\", \"___NaN___\"], [\"71.7\", 71.7], [\"3663.216817\", 3663.2168174904514], [\"3613.183022\", 3613.1830224149985], [\"-50.033795\", -50.03379507545287], 1], [143, \"2026-11-19 16:33:00\", \"M 30 Pa pres down\", \"Closet closed\", 1, [\"30.7\", 30.7], [\"NaN\", \"___NaN___\"], [\"71.5\", 71.5], [\"3691.655584\", 3691.655584056223], [\"3657.350180\", 3657.350180082868], [\"-34.305404\", -34.305403973354714], 1], [144, \"2026-11-19 16:33:21\", \"M 30 Pa pres down\", \"Closet closed\", 1, [\"31.1\", 31.1], [\"NaN\", \"___NaN___\"], [\"72.2\", 72.2], [\"3716.929252\", 3716.9292515995235], [\"3671.640901\", 3671.640900757159], [\"-45.288351\", -45.28835084236425], 1], [145, \"2026-11-19 16:33:40\", \"M 30 Pa pres down\", \"Closet closed\", 1, [\"29.2\", 29.2], [\"NaN\", \"___NaN___\"], [\"68.8\", 68.8], [\"3678.542996\", 3678.5429963282313], [\"3599.944765\", 3599.9447652005574], [\"-78.598231\", -78.5982311276739], 1], [146, \"2026-11-19 16:34:00\", \"M 30 Pa pres down\", \"Closet closed\", 1, [\"32.6\", 32.6], [\"NaN\", \"___NaN___\"], [\"76.5\", 76.5], [\"3729.996817\", 3729.9968170579], [\"3795.772070\", 3795.7720696009915], [\"65.775253\", 65.77525254309148], 1], [147, \"2026-11-19 16:34:20\", \"M 30 Pa pres down\", \"Closet closed\", 1, [\"32.0\", 32.0], [\"NaN\", \"___NaN___\"], [\"75.9\", 75.9], [\"3743.984433\", 3743.9844330770225], [\"3793.971780\", 3793.9717804935917], [\"49.987347\", 49.987347416569264], 1], [148, \"2026-11-19 16:34:40\", \"M 30 Pa pres down\", \"Closet closed\", 1, [\"33.3\", 33.3], [\"NaN\", \"___NaN___\"], [\"78.2\", 78.2], [\"3755.888364\", 3755.8883643354807], [\"3839.626688\", 3839.626687640271], [\"83.738323\", 83.73832330479036], 1], [149, \"2026-11-19 16:35:01\", \"M 30 Pa pres down\", \"Closet closed\", 1, [\"33.1\", 33.1], [\"NaN\", \"___NaN___\"], [\"80.0\", 80.0], [\"3911.834479\", 3911.8344789108482], [\"3921.223507\", 3921.223507076155], [\"9.389028\", 9.389028165306627], 1], [150, \"2026-11-19 16:39:41\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, [\"21.3\", 21.3], [\"NaN\", \"___NaN___\"], [\"125.5\", 125.5], [\"2803.948830\", 2803.948830417093], [\"2764.078975\", 2764.0789745281436], [\"-39.869856\", -39.86985588894959], 1], [151, \"2026-11-19 16:40:01\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, [\"20.7\", 20.7], [\"NaN\", \"___NaN___\"], [\"124.6\", 124.6], [\"2751.707731\", 2751.7077305263033], [\"2759.541497\", 2759.541497060152], [\"7.833767\", 7.833766533848575], 1], [152, \"2026-11-19 16:40:20\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, [\"20.7\", 20.7], [\"NaN\", \"___NaN___\"], [\"129.4\", 129.4], [\"2810.907486\", 2810.907486046722], [\"2822.024025\", 2822.0240254610208], [\"11.116539\", 11.116539414298586], 1], [153, \"2026-11-19 16:40:41\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, [\"21.1\", 21.1], [\"NaN\", \"___NaN___\"], [\"129.1\", 129.1], [\"2813.445407\", 2813.4454065412237], [\"2813.384848\", 2813.384848182186], [\"-0.060558\", -0.06055835903771367], 1], [154, \"2026-11-19 16:41:00\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, [\"21.6\", 21.6], [\"NaN\", \"___NaN___\"], [\"129.7\", 129.7], [\"2784.875060\", 2784.875059940548], [\"2815.159950\", 2815.159950005966], [\"30.284890\", 30.28489006541804], 1], [155, \"2026-11-19 16:41:00\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, [\"21.6\", 21.6], [\"NaN\", \"___NaN___\"], [\"129.7\", 129.7], [\"2787.126377\", 2787.1263767727796], [\"2815.159950\", 2815.159950005966], [\"28.033573\", 28.033573233186416], 1], [156, \"2026-11-19 16:41:00\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, [\"21.6\", 21.6], [\"NaN\", \"___NaN___\"], [\"129.7\", 129.7], [\"2784.875060\", 2784.875059940548], [\"2815.159950\", 2815.159950005966], [\"30.284890\", 30.28489006541804], 1], [157, \"2026-11-19 16:41:00\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, [\"21.6\", 21.6], [\"NaN\", \"___NaN___\"], [\"129.7\", 129.7], [\"2787.126377\", 2787.1263767727796], [\"2815.159950\", 2815.159950005966], [\"28.033573\", 28.033573233186416], 1], [158, \"2026-11-19 16:41:20\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, [\"20.9\", 20.9], [\"NaN\", \"___NaN___\"], [\"128.4\", 128.4], [\"2803.659497\", 2803.6594969464545], [\"2806.726427\", 2806.726427251785], [\"3.066930\", 3.0669303053305157], 1], [159, \"2026-11-19 16:41:40\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, [\"21.1\", 21.1], [\"NaN\", \"___NaN___\"], [\"125.7\", 125.7], [\"2769.388152\", 2769.388151934797], [\"2769.133863\", 2769.133862782274], [\"-0.254289\", -0.25428915252314255], 1], [160, \"2026-11-19 16:42:00\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, [\"21.1\", 21.1], [\"NaN\", \"___NaN___\"], [\"132.1\", 132.1], [\"2806.375514\", 2806.3755135621354], [\"2851.866393\", 2851.8663925404016], [\"45.490879\", 45.49087897826621], 1], [161, \"2026-11-19 16:42:20\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, [\"20.3\", 20.3], [\"NaN\", \"___NaN___\"], [\"128.9\", 128.9], [\"2820.259231\", 2820.259230532752], [\"2820.349812\", 2820.349811701832], [\"0.090581\", 0.09058116907999647], 1], [162, \"2026-11-19 16:42:40\", \"N 20 Pa pres down\", \"Closet closed (fan maybe open)\", 2, [\"20.3\", 20.3], [\"NaN\", \"___NaN___\"], [\"125.5\", 125.5], [\"2788.432343\", 2788.4323425935204], [\"2776.208513\", 2776.208512549433], [\"-12.223830\", -12.223830044087208], 1], [164, \"2026-11-19 16:47:20\", \"O 20 Pa pres up\", \"Closet open\", 1, [\"19.9\", 19.9], [\"NaN\", \"___NaN___\"], [\"63.5\", 63.5], [\"3747.373984\", 3747.373984165039], [\"3744.750914\", 3744.750913669783], [\"-2.623070\", -2.623070495255888], 1], [165, \"2026-11-19 16:47:40\", \"O 20 Pa pres up\", \"Closet open\", 1, [\"19.9\", 19.9], [\"NaN\", \"___NaN___\"], [\"66.3\", 66.3], [\"3834.177202\", 3834.1772021075144], [\"3862.085341\", 3862.0853408935354], [\"27.908139\", 27.908138786021027], 1], [166, \"2026-11-19 16:48:00\", \"O 20 Pa pres up\", \"Closet open\", 1, [\"19.9\", 19.9], [\"NaN\", \"___NaN___\"], [\"65.4\", 65.4], [\"3755.078247\", 3755.078247434105], [\"3824.762197\", 3824.762197053062], [\"69.683950\", 69.68394961895729], 1], [167, \"2026-11-19 16:48:20\", \"O 20 Pa pres up\", \"Closet open\", 1, [\"19.2\", 19.2], [\"NaN\", \"___NaN___\"], [\"69.8\", 69.8], [\"3848.064864\", 3848.0648637537424], [\"4029.706417\", 4029.706417372196], [\"181.641554\", 181.6415536184536], 1], [168, \"2026-11-19 16:48:40\", \"O 20 Pa pres up\", \"Closet open\", 1, [\"19.8\", 19.8], [\"NaN\", \"___NaN___\"], [\"64.7\", 64.7], [\"3888.513702\", 3888.513702446869], [\"3799.377255\", 3799.377254593846], [\"-89.136448\", -89.13644785302313], 1], [169, \"2026-11-19 16:49:00\", \"O 20 Pa pres up\", \"Closet open\", 1, [\"20.1\", 20.1], [\"NaN\", \"___NaN___\"], [\"63.6\", 63.6], [\"3771.622113\", 3771.622112737752], [\"3741.100757\", 3741.1007565085156], [\"-30.521356\", -30.521356229236517], 1], [170, \"2026-11-19 16:49:20\", \"O 20 Pa pres up\", \"Closet open\", 1, [\"21.1\", 21.1], [\"NaN\", \"___NaN___\"], [\"74.3\", 74.3], [\"3975.759598\", 3975.7595978284035], [\"4136.488364\", 4136.4883636188615], [\"160.728766\", 160.72876579045806], 1], [171, \"2026-11-19 16:49:40\", \"O 20 Pa pres up\", \"Closet open\", 1, [\"20.3\", 20.3], [\"NaN\", \"___NaN___\"], [\"64.9\", 64.9], [\"3858.816696\", 3858.816696045732], [\"3788.273962\", 3788.2739618798973], [\"-70.542734\", -70.54273416583464], 1], [172, \"2026-11-19 16:50:00\", \"O 20 Pa pres up\", \"Closet open\", 1, [\"20.7\", 20.7], [\"NaN\", \"___NaN___\"], [\"73.4\", 73.4], [\"3982.602928\", 3982.6029282197196], [\"4116.073600\", 4116.073599818047], [\"133.470672\", 133.4706715983275], 1], [173, \"2026-11-19 16:50:20\", \"O 20 Pa pres up\", \"Closet open\", 1, [\"20.1\", 20.1], [\"NaN\", \"___NaN___\"], [\"67.6\", 67.6], [\"3927.585471\", 3927.5854705243464], [\"3907.801881\", 3907.801880922833], [\"-19.783590\", -19.78358960151354], 1], [174, \"2026-11-19 16:51:00\", \"P 30 Pa pres up\", \"Closet open\", 1, [\"29.5\", 29.5], [\"NaN\", \"___NaN___\"], [\"101.4\", 101.4], [\"4858.552746\", 4858.5527463147355], [\"4822.010241\", 4822.0102412504875], [\"-36.542505\", -36.54250506424796], 1], [175, \"2026-11-19 16:51:20\", \"P 30 Pa pres up\", \"Closet open\", 1, [\"30.3\", 30.3], [\"NaN\", \"___NaN___\"], [\"98.7\", 98.7], [\"4691.615486\", 4691.615485764729], [\"4707.309946\", 4707.309945921813], [\"15.694460\", 15.694460157083995], 1], [176, \"2026-11-19 16:51:40\", \"P 30 Pa pres up\", \"Closet open\", 1, [\"30.5\", 30.5], [\"NaN\", \"___NaN___\"], [\"103.4\", 103.4], [\"4842.524904\", 4842.524904481506], [\"4857.163744\", 4857.163743615288], [\"14.638839\", 14.638839133781403], 1], [177, \"2026-11-19 16:52:00\", \"P 30 Pa pres up\", \"Closet open\", 1, [\"31.1\", 31.1], [\"NaN\", \"___NaN___\"], [\"99.9\", 99.9], [\"4737.573051\", 4737.573051153691], [\"4722.731400\", 4722.7314000816405], [\"-14.841651\", -14.841651072050809], 1], [178, \"2026-11-19 16:52:20\", \"P 30 Pa pres up\", \"Closet open\", 1, [\"30.3\", 30.3], [\"NaN\", \"___NaN___\"], [\"106.9\", 106.9], [\"4897.469460\", 4897.469460178117], [\"4975.997811\", 4975.99781065466], [\"78.528350\", 78.52835047654298], 1], [179, \"2026-11-19 16:52:40\", \"P 30 Pa pres up\", \"Closet open\", 1, [\"30.7\", 30.7], [\"NaN\", \"___NaN___\"], [\"101.7\", 101.7], [\"4867.451854\", 4867.4518537917265], [\"4795.169759\", 4795.169758648706], [\"-72.282095\", -72.28209514302034], 1], [180, \"2026-11-19 16:53:00\", \"P 30 Pa pres up\", \"Closet open\", 1, [\"30.5\", 30.5], [\"NaN\", \"___NaN___\"], [\"102.5\", 102.5], [\"4817.927471\", 4817.9274713494615], [\"4827.677081\", 4827.67708117874], [\"9.749610\", 9.749609829278597], 1], [181, \"2026-11-19 16:53:20\", \"P 30 Pa pres up\", \"Closet open\", 1, [\"31.4\", 31.4], [\"NaN\", \"___NaN___\"], [\"105.2\", 105.2], [\"4820.177698\", 4820.177697739529], [\"4888.577106\", 4888.577106301393], [\"68.399409\", 68.39940856186331], 1], [182, \"2026-11-19 16:53:40\", \"P 30 Pa pres up\", \"Closet open\", 1, [\"31.4\", 31.4], [\"NaN\", \"___NaN___\"], [\"103.3\", 103.3], [\"4801.041969\", 4801.041968616562], [\"4826.529194\", 4826.529193834245], [\"25.487225\", 25.487225217682862], 1], [183, \"2026-11-19 16:54:01\", \"P 30 Pa pres up\", \"Closet open\", 1, [\"30.5\", 30.5], [\"NaN\", \"___NaN___\"], [\"106.4\", 106.4], [\"4885.533154\", 4885.533154342427], [\"4954.121897\", 4954.121896690276], [\"68.588742\", 68.58874234784889], 1]]",
           "columnDefs": [
@@ -4143,13 +4143,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_b7a42c720aa948bdbfc5fdfa634906b8",
+        "layout": "IPY_MODEL_43d116fdf23f45cfa805c400abb337f3",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "f4c02e70eb5f420690016e2f81d74b55": {
+    "948732e77c8a42e9a3bb01f00b7a669a": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -4202,7 +4202,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "f9faf51cb5224abb9f2f6a76b6974701": {
+    "c4e8a779ac4e474b9c3ddb65a9ea24ad": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -4217,8 +4217,8 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
             "bottomStart": "info",
             "bottomEnd": "paging"
           },
-          "order": [],
           "text_in_header_can_be_selected": true,
+          "order": [],
           "table_html": "\u003ctable>\u003cthead>\n    \u003ctr style=\"text-align: right;\">\n      \n      \u003cth>ts\u003c/th>\n      \u003cth>target_pr\u003c/th>\n      \u003cth>bldg_config\u003c/th>\n      \u003cth>fan_range_real\u003c/th>\n      \u003cth>dm32_pr_a\u003c/th>\n      \u003cth>testo_pr_a\u003c/th>\n      \u003cth>testo_pr_b\u003c/th>\n      \u003cth>dm32_flow_corrected\u003c/th>\n      \u003cth>testo_flow_est\u003c/th>\n      \u003cth>dm32_testo_flow_error\u003c/th>\n      \u003cth>testo_flow_error_message\u003c/th>\n    \u003c/tr>\n  \u003c/thead>\u003c/table>",
           "data_json": "[[\"2026-11-20 10:02:42\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, [\"-20.1\", -20.1], [\"NaN\", \"___NaN___\"], [\"76.8\", 76.8], [\"703.100000\", 703.1], [\"700.534460\", 700.5344595234891], [\"-2.565540\", -2.5655404765109324], 1], [\"2026-11-20 10:03:05\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, [\"-19.6\", -19.6], [\"NaN\", \"___NaN___\"], [\"74.8\", 74.8], [\"687.100000\", 687.1000000000016], [\"691.077418\", 691.0774183220038], [\"3.977418\", 3.9774183220022223], 1], [\"2026-11-20 10:03:22\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, [\"-19.9\", -19.9], [\"NaN\", \"___NaN___\"], [\"75.2\", 75.2], [\"692.500000\", 692.5000000000006], [\"692.996293\", 692.9962926466227], [\"0.496293\", 0.49629264662212336], 1], [\"2026-11-20 10:03:42\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, [\"-19.8\", -19.8], [\"NaN\", \"___NaN___\"], [\"75.8\", 75.8], [\"692.400000\", 692.4000000000004], [\"695.815584\", 695.8155835756143], [\"3.415584\", 3.415583575613823], 1], [\"2026-11-20 10:04:01\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, [\"-20.1\", -20.1], [\"NaN\", \"___NaN___\"], [\"78.5\", 78.5], [\"701.300000\", 701.3000000000001], [\"708.447008\", 708.44700820137], [\"7.147008\", 7.147008201369886], 1], [\"2026-11-20 10:04:22\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, [\"-20.9\", -20.9], [\"NaN\", \"___NaN___\"], [\"78.8\", 78.8], [\"709.300000\", 709.3000000000005], [\"709.906967\", 709.9069666454807], [\"0.606967\", 0.6069666454801563], 1], [\"2026-11-20 10:04:41\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, [\"-20.3\", -20.3], [\"NaN\", \"___NaN___\"], [\"78.1\", 78.1], [\"707.500000\", 707.5], [\"706.610259\", 706.6102588802125], [\"-0.889741\", -0.889741119787459], 1], [\"2026-11-20 10:05:02\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, [\"-20.3\", -20.3], [\"NaN\", \"___NaN___\"], [\"79.4\", 79.4], [\"707.500000\", 707.5], [\"712.622518\", 712.6225184835693], [\"5.122518\", 5.122518483569252], 1], [\"2026-11-20 10:05:21\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, [\"-20.9\", -20.9], [\"NaN\", \"___NaN___\"], [\"80.5\", 80.5], [\"719.600000\", 719.6000000000001], [\"717.728429\", 717.7284292952259], [\"-1.871571\", -1.8715707047742853], 1], [\"2026-11-20 10:05:42\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, [\"-21.3\", -21.3], [\"NaN\", \"___NaN___\"], [\"81.7\", 81.7], [\"718.000000\", 718.0000000000006], [\"723.239953\", 723.2399532150666], [\"5.239953\", 5.239953215066066], 1], [\"2026-11-20 10:06:02\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, [\"-20.1\", -20.1], [\"NaN\", \"___NaN___\"], [\"77.8\", 77.8], [\"701.300000\", 701.3000000000001], [\"705.198376\", 705.1983756368006], [\"3.898376\", 3.8983756368005515], 1], [\"2026-11-20 10:06:22\", \"B 20 Pa depr up\", \"Sunroom closed\", 4, [\"-20.1\", -20.1], [\"NaN\", \"___NaN___\"], [\"77.0\", 77.0], [\"701.300000\", 701.3000000000001], [\"701.469430\", 701.4694302400127], [\"0.169430\", 0.1694302400126162], 1], [\"2026-11-20 10:07:41\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, [\"-29.4\", -29.4], [\"NaN\", \"___NaN___\"], [\"124.4\", 124.4], [\"898.400000\", 898.4000000000003], [\"899.866833\", 899.8668329625746], [\"1.466833\", 1.4668329625742444], 1], [\"2026-11-20 10:08:02\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, [\"-30.3\", -30.3], [\"NaN\", \"___NaN___\"], [\"128.5\", 128.5], [\"911.200000\", 911.2000000000006], [\"915.316110\", 915.3161099163589], [\"4.116110\", 4.116109916358255], 1], [\"2026-11-20 10:08:22\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, [\"-29.9\", -29.9], [\"NaN\", \"___NaN___\"], [\"128.2\", 128.2], [\"910.500000\", 910.5000000000005], [\"914.169177\", 914.1691773462005], [\"3.669177\", 3.6691773462000583], 1], [\"2026-11-20 10:08:42\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, [\"-29.9\", -29.9], [\"NaN\", \"___NaN___\"], [\"128.8\", 128.8], [\"910.500000\", 910.5000000000005], [\"916.405215\", 916.4052154916093], [\"5.905215\", 5.905215491608828], 1], [\"2026-11-20 10:09:02\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, [\"-29.4\", -29.4], [\"NaN\", \"___NaN___\"], [\"124.6\", 124.6], [\"899.800000\", 899.8000000000004], [\"900.622312\", 900.6223117447737], [\"0.822312\", 0.8223117447732875], 1], [\"2026-11-20 10:09:22\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, [\"-30.1\", -30.1], [\"NaN\", \"___NaN___\"], [\"126.8\", 126.8], [\"902.700000\", 902.7000000000006], [\"908.948653\", 908.9486529864681], [\"6.248653\", 6.248652986467505], 1], [\"2026-11-20 10:09:41\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, [\"-29.2\", -29.2], [\"NaN\", \"___NaN___\"], [\"119.2\", 119.2], [\"882.600000\", 882.6000000000006], [\"880.023652\", 880.0236523943221], [\"-2.576348\", -2.5763476056785066], 1], [\"2026-11-20 10:10:01\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, [\"-29.5\", -29.5], [\"NaN\", \"___NaN___\"], [\"124.3\", 124.3], [\"891.300000\", 891.3000000000005], [\"899.496101\", 899.4961014469164], [\"8.196101\", 8.196101446915918], 1], [\"2026-11-20 10:10:22\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, [\"-29.0\", -29.0], [\"NaN\", \"___NaN___\"], [\"120.9\", 120.9], [\"886.900000\", 886.9000000000007], [\"886.531595\", 886.5315953784009], [\"-0.368405\", -0.3684046215997796], 1], [\"2026-11-20 10:10:42\", \"C 30 Pa depr up\", \"Sunroom closed\", 4, [\"-29.2\", -29.2], [\"NaN\", \"___NaN___\"], [\"119.8\", 119.8], [\"881.900000\", 881.9000000000004], [\"882.330257\", 882.3302565197115], [\"0.430257\", 0.43025651971106527], 1], [\"2026-11-20 10:12:01\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, [\"-41.4\", -41.4], [\"NaN\", \"___NaN___\"], [\"183.6\", 183.6], [\"1101.000000\", 1101.000000000003], [\"1105.957389\", 1105.9573893440784], [\"4.957389\", 4.957389344075409], 1], [\"2026-11-20 10:12:22\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, [\"-41.0\", -41.0], [\"NaN\", \"___NaN___\"], [\"180.6\", 180.6], [\"1093.000000\", 1093.0000000000027], [\"1096.254768\", 1096.2547682870015], [\"3.254768\", 3.2547682869987966], 1], [\"2026-11-20 10:12:42\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, [\"-41.6\", -41.6], [\"NaN\", \"___NaN___\"], [\"185.5\", 185.5], [\"1103.000000\", 1103.0000000000032], [\"1112.066549\", 1112.066549308974], [\"9.066549\", 9.066549308970707], 1], [\"2026-11-20 10:13:01\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, [\"-42.2\", -42.2], [\"NaN\", \"___NaN___\"], [\"184.6\", 184.6], [\"1109.000000\", 1109.0000000000034], [\"1109.217408\", 1109.2174079921006], [\"0.217408\", 0.21740799209715078], 1], [\"2026-11-20 10:13:22\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, [\"-41.8\", -41.8], [\"NaN\", \"___NaN___\"], [\"181.7\", 181.7], [\"1104.000000\", 1104.0000000000032], [\"1099.859175\", 1099.859175267646], [\"-4.140825\", -4.14082473235726], 1], [\"2026-11-20 10:13:42\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, [\"-42.0\", -42.0], [\"NaN\", \"___NaN___\"], [\"185.5\", 185.5], [\"1107.000000\", 1107.0000000000032], [\"1112.090422\", 1112.0904218507414], [\"5.090422\", 5.090421850738267], 1], [\"2026-11-20 10:14:01\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, [\"-41.8\", -41.8], [\"NaN\", \"___NaN___\"], [\"185.3\", 185.3], [\"1104.000000\", 1104.0000000000032], [\"1111.437854\", 1111.4378537355785], [\"7.437854\", 7.437853735575345], 1], [\"2026-11-20 10:14:22\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, [\"-42.0\", -42.0], [\"NaN\", \"___NaN___\"], [\"184.2\", 184.2], [\"1102.000000\", 1102.0000000000034], [\"1107.921445\", 1107.921444690874], [\"5.921445\", 5.921444690870658], 1], [\"2026-11-20 10:14:42\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, [\"-41.0\", -41.0], [\"NaN\", \"___NaN___\"], [\"184.4\", 184.4], [\"1099.000000\", 1099.0000000000027], [\"1108.503737\", 1108.5037365813591], [\"9.503737\", 9.503736581356407], 1], [\"2026-11-20 10:15:01\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, [\"-41.6\", -41.6], [\"NaN\", \"___NaN___\"], [\"184.3\", 184.3], [\"1105.000000\", 1105.000000000003], [\"1108.218604\", 1108.2186041992031], [\"3.218604\", 3.218604199200172], 1], [\"2026-11-20 10:15:21\", \"D 40 Pa depr up\", \"Sunroom closed\", 4, [\"-42.0\", -42.0], [\"NaN\", \"___NaN___\"], [\"185.4\", 185.4], [\"1098.000000\", 1098.0000000000036], [\"1111.770143\", 1111.7701430716288], [\"13.770143\", 13.77014307162517], 1], [\"2026-11-20 10:15:52\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, [\"-49.7\", -49.7], [\"NaN\", \"___NaN___\"], [\"228.1\", 228.1], [\"1242.000000\", 1242.0000000000057], [\"1243.404145\", 1243.4041446746007], [\"1.404145\", 1.4041446745950452], 1], [\"2026-11-20 10:16:01\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, [\"-49.5\", -49.5], [\"NaN\", \"___NaN___\"], [\"231.4\", 231.4], [\"1240.000000\", 1240.0000000000055], [\"1253.121599\", 1253.121598543799], [\"13.121599\", 13.121598543793652], 1], [\"2026-11-20 10:16:21\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, [\"-50.2\", -50.2], [\"NaN\", \"___NaN___\"], [\"230.6\", 230.6], [\"1243.000000\", 1243.0000000000061], [\"1250.805824\", 1250.8058239212226], [\"7.805824\", 7.805823921216415], 1], [\"2026-11-20 10:16:42\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, [\"-49.7\", -49.7], [\"NaN\", \"___NaN___\"], [\"228.9\", 228.9], [\"1243.000000\", 1243.0000000000057], [\"1245.767323\", 1245.7673233824933], [\"2.767323\", 2.767323382487575], 1], [\"2026-11-20 10:17:02\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, [\"-49.9\", -49.9], [\"NaN\", \"___NaN___\"], [\"230.0\", 230.0], [\"1242.000000\", 1242.0000000000061], [\"1249.022457\", 1249.0224566817044], [\"7.022457\", 7.022456681698259], 1], [\"2026-11-20 10:17:22\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, [\"-50.1\", -50.1], [\"NaN\", \"___NaN___\"], [\"228.5\", 228.5], [\"1247.000000\", 1247.000000000006], [\"1244.607815\", 1244.6078146664001], [\"-2.392185\", -2.3921853336057666], 1], [\"2026-11-20 10:17:42\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, [\"-49.9\", -49.9], [\"NaN\", \"___NaN___\"], [\"234.4\", 234.4], [\"1246.000000\", 1246.0000000000055], [\"1261.942024\", 1261.9420238668113], [\"15.942024\", 15.942023866805812], 1], [\"2026-11-20 10:18:01\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, [\"-49.7\", -49.7], [\"NaN\", \"___NaN___\"], [\"232.5\", 232.5], [\"1245.000000\", 1245.0000000000055], [\"1256.363570\", 1256.3635702413533], [\"11.363570\", 11.363570241347816], 1], [\"2026-11-20 10:18:22\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, [\"-49.9\", -49.9], [\"NaN\", \"___NaN___\"], [\"229.4\", 229.4], [\"1248.000000\", 1248.0000000000055], [\"1247.253564\", 1247.253563723909], [\"-0.746436\", -0.7464362760963468], 1], [\"2026-11-20 10:18:42\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, [\"-49.7\", -49.7], [\"NaN\", \"___NaN___\"], [\"231.9\", 231.9], [\"1251.000000\", 1251.0000000000052], [\"1254.601815\", 1254.6018145193539], [\"3.601815\", 3.601814519348636], 1], [\"2026-11-20 10:19:01\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, [\"-49.5\", -49.5], [\"NaN\", \"___NaN___\"], [\"229.7\", 229.7], [\"1245.000000\", 1245.0000000000052], [\"1248.116585\", 1248.1165853680407], [\"3.116585\", 3.1165853680354303], 1], [\"2026-11-20 10:19:19\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, [\"-49.7\", -49.7], [\"NaN\", \"___NaN___\"], [\"234.1\", 234.1], [\"1248.000000\", 1248.0000000000052], [\"1261.053309\", 1261.0533085041327], [\"13.053309\", 13.053308504127472], 1], [\"2026-11-20 10:19:21\", \"E 50 Pa depr up\", \"Sunroom closed\", 4, [\"-49.7\", -49.7], [\"NaN\", \"___NaN___\"], [\"232.8\", 232.8], [\"1248.000000\", 1248.0000000000052], [\"1257.243811\", 1257.2438112577615], [\"9.243811\", 9.243811257756306], 1], [\"2026-11-20 10:21:09\", \"F 50 Pa depr down\", \"Sunroom opened\", 4, [\"-45.7\", -45.7], [\"NaN\", \"___NaN___\"], [\"238.3\", 238.3], [\"1267.000000\", 1267.000000000001], [\"1273.094587\", 1273.094587391346], [\"6.094587\", 6.094587391345158], 1], [\"2026-11-20 10:23:02\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, [\"-49.1\", -49.1], [\"NaN\", \"___NaN___\"], [\"59.8\", 59.8], [\"1357.189637\", 1357.1896368141904], [\"1352.355080\", 1352.3550795260835], [\"-4.834557\", -4.834557288106907], 1], [\"2026-11-20 10:23:21\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, [\"-49.5\", -49.5], [\"NaN\", \"___NaN___\"], [\"61.8\", 61.8], [\"1359.266914\", 1359.266913510357], [\"1374.783725\", 1374.7837247800105], [\"15.516811\", 15.516811269653545], 1], [\"2026-11-20 10:23:42\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, [\"-48.0\", -48.0], [\"NaN\", \"___NaN___\"], [\"59.3\", 59.3], [\"1340.103170\", 1340.1031697281744], [\"1346.689554\", 1346.6895536536992], [\"6.586384\", 6.586383925524842], 1], [\"2026-11-20 10:24:02\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, [\"-48.7\", -48.7], [\"NaN\", \"___NaN___\"], [\"58.2\", 58.2], [\"1346.448328\", 1346.4483278379741], [\"1334.140711\", 1334.140711499353], [\"-12.307616\", -12.307616338621074], 1], [\"2026-11-20 10:24:20\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, [\"-49.9\", -49.9], [\"NaN\", \"___NaN___\"], [\"62.6\", 62.6], [\"1365.457021\", 1365.457020750245], [\"1383.653389\", 1383.6533891983208], [\"18.196368\", 18.196368448075873], 1], [\"2026-11-20 10:24:21\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, [\"-49.9\", -49.9], [\"NaN\", \"___NaN___\"], [\"62.8\", 62.8], [\"1365.457021\", 1365.457020750245], [\"1385.861936\", 1385.8619355188307], [\"20.404915\", 20.40491476858574], 1], [\"2026-11-20 10:24:42\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, [\"-51.2\", -51.2], [\"NaN\", \"___NaN___\"], [\"63.5\", 63.5], [\"1390.696904\", 1390.6969041432437], [\"1393.564284\", 1393.564284272527], [\"2.867380\", 2.8673801292832195], 1], [\"2026-11-20 10:25:01\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, [\"-50.2\", -50.2], [\"NaN\", \"___NaN___\"], [\"63.9\", 63.9], [\"1375.993773\", 1375.9937730352756], [\"1397.946573\", 1397.9465727129918], [\"21.952800\", 21.952799677716257], 1], [\"2026-11-20 10:25:22\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, [\"-53.1\", -53.1], [\"NaN\", \"___NaN___\"], [\"65.8\", 65.8], [\"1417.289719\", 1417.2897194557725], [\"1418.577579\", 1418.577578957175], [\"1.287860\", 1.287859501402636], 1], [\"2026-11-20 10:25:42\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, [\"-51.6\", -51.6], [\"NaN\", \"___NaN___\"], [\"63.2\", 63.2], [\"1394.717266\", 1394.7172660493825], [\"1390.268503\", 1390.2685028727365], [\"-4.448763\", -4.448763176646025], 1], [\"2026-11-20 10:26:02\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, [\"-51.4\", -51.4], [\"NaN\", \"___NaN___\"], [\"62.7\", 62.7], [\"1400.808927\", 1400.8089265841895], [\"1384.758103\", 1384.758102659089], [\"-16.050824\", -16.05082392510053], 1], [\"2026-11-20 10:26:22\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, [\"-51.6\", -51.6], [\"NaN\", \"___NaN___\"], [\"63.5\", 63.5], [\"1396.877937\", 1396.8779365429366], [\"1393.564284\", 1393.564284272527], [\"-3.313652\", -3.313652270409648], 1], [\"2026-11-20 10:26:41\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, [\"-52.7\", -52.7], [\"NaN\", \"___NaN___\"], [\"65.6\", 65.6], [\"1398.803955\", 1398.8039551304544], [\"1416.420045\", 1416.4200452690577], [\"17.616090\", 17.61609013860334], 1], [\"2026-11-20 10:27:02\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, [\"-51.2\", -51.2], [\"NaN\", \"___NaN___\"], [\"62.7\", 62.7], [\"1375.993319\", 1375.9933186149487], [\"1384.758103\", 1384.758102659089], [\"8.764784\", 8.764784044140242], 1], [\"2026-11-20 10:27:21\", \"F 50 Pa depr down\", \"Sunroom opened\", 3, [\"-49.9\", -49.9], [\"NaN\", \"___NaN___\"], [\"61.2\", 61.2], [\"1371.732420\", 1371.7324200822918], [\"1368.093740\", 1368.093739946207], [\"-3.638680\", -3.6386801360847585], 1], [\"2026-11-20 10:31:02\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-39.7\", -39.7], [\"NaN\", \"___NaN___\"], [\"202.6\", 202.6], [\"1167.000000\", 1167.0000000000005], [\"1165.768196\", 1165.7681961508817], [\"-1.231804\", -1.2318038491187053], 1], [\"2026-11-20 10:31:22\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-39.7\", -39.7], [\"NaN\", \"___NaN___\"], [\"204.9\", 204.9], [\"1161.000000\", 1161.0000000000007], [\"1172.868766\", 1172.8687664436943], [\"11.868766\", 11.86876644369363], 1], [\"2026-11-20 10:31:42\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-39.1\", -39.1], [\"NaN\", \"___NaN___\"], [\"203.8\", 203.8], [\"1165.000000\", 1165.0000000000005], [\"1169.442417\", 1169.4424171942135], [\"4.442417\", 4.4424171942130215], 1], [\"2026-11-20 10:32:01\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-39.5\", -39.5], [\"NaN\", \"___NaN___\"], [\"202.4\", 202.4], [\"1161.000000\", 1161.000000000001], [\"1165.137814\", 1165.137814407483], [\"4.137814\", 4.137814407481983], 1], [\"2026-11-20 10:32:22\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-39.0\", -39.0], [\"NaN\", \"___NaN___\"], [\"199.2\", 199.2], [\"1148.000000\", 1148.0000000000005], [\"1155.173698\", 1155.1736981056672], [\"7.173698\", 7.173698105666745], 1], [\"2026-11-20 10:32:41\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-39.5\", -39.5], [\"NaN\", \"___NaN___\"], [\"200.4\", 200.4], [\"1151.000000\", 1151.000000000001], [\"1158.935513\", 1158.9355132168237], [\"7.935513\", 7.935513216822756], 1], [\"2026-11-20 10:33:02\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-39.1\", -39.1], [\"NaN\", \"___NaN___\"], [\"202.3\", 202.3], [\"1159.000000\", 1159.0000000000007], [\"1164.805324\", 1164.8053238363946], [\"5.805324\", 5.805323836393882], 1], [\"2026-11-20 10:33:22\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-39.1\", -39.1], [\"NaN\", \"___NaN___\"], [\"203.9\", 203.9], [\"1157.000000\", 1157.0000000000007], [\"1169.751086\", 1169.7510856518597], [\"12.751086\", 12.751085651859057], 1], [\"2026-11-20 10:33:42\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-39.0\", -39.0], [\"NaN\", \"___NaN___\"], [\"201.1\", 201.1], [\"1153.000000\", 1153.000000000001], [\"1161.080286\", 1161.080285903412], [\"8.080286\", 8.080285903411095], 1], [\"2026-11-20 10:34:02\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-38.6\", -38.6], [\"NaN\", \"___NaN___\"], [\"199.9\", 199.9], [\"1151.000000\", 1151.0000000000002], [\"1157.329280\", 1157.3292802422482], [\"6.329280\", 6.329280242247933], 1], [\"2026-11-20 10:34:21\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-39.5\", -39.5], [\"NaN\", \"___NaN___\"], [\"203.9\", 203.9], [\"1162.000000\", 1162.0000000000007], [\"1169.773945\", 1169.7739453006013], [\"7.773945\", 7.773945300600644], 1], [\"2026-11-20 10:34:41\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-39.3\", -39.3], [\"NaN\", \"___NaN___\"], [\"205.4\", 205.4], [\"1166.000000\", 1166.0000000000005], [\"1174.385496\", 1174.385495982304], [\"8.385496\", 8.38549598230361], 1], [\"2026-11-20 10:35:01\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-39.0\", -39.0], [\"NaN\", \"___NaN___\"], [\"204.0\", 204.0], [\"1164.000000\", 1164.0000000000005], [\"1170.053982\", 1170.0539817918145], [\"6.053982\", 6.053981791814067], 1], [\"2026-11-20 10:35:22\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-39.7\", -39.7], [\"NaN\", \"___NaN___\"], [\"207.1\", 207.1], [\"1171.000000\", 1171.0000000000007], [\"1179.631825\", 1179.631825124396], [\"8.631825\", 8.631825124395391], 1], [\"2026-11-20 10:35:41\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-39.5\", -39.5], [\"NaN\", \"___NaN___\"], [\"202.0\", 202.0], [\"1171.000000\", 1171.0000000000007], [\"1163.899265\", 1163.8992650177936], [\"-7.100735\", -7.100734982207086], 1], [\"2026-11-20 10:35:47\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-39.1\", -39.1], [\"NaN\", \"___NaN___\"], [\"202.2\", 202.2], [\"1161.000000\", 1161.0000000000007], [\"1164.495711\", 1164.4957110236935], [\"3.495711\", 3.49571102369282], 1], [\"2026-11-20 10:36:02\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-39.0\", -39.0], [\"NaN\", \"___NaN___\"], [\"203.2\", 203.2], [\"1162.000000\", 1162.0000000000005], [\"1167.583449\", 1167.5834488034382], [\"5.583449\", 5.5834488034377046], 1], [\"2026-11-20 10:36:21\", \"G 40 Pa depr down\", \"Sunroom opened\", 4, [\"-38.4\", -38.4], [\"NaN\", \"___NaN___\"], [\"200.6\", 200.6], [\"1157.000000\", 1157.0000000000002], [\"1159.493485\", 1159.4934850949335], [\"2.493485\", 2.4934850949332485], 1], [\"2026-11-20 10:37:01\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, [\"-30.7\", -30.7], [\"NaN\", \"___NaN___\"], [\"149.7\", 149.7], [\"996.700000\", 996.7000000000003], [\"991.796266\", 991.796266346206], [\"-4.903734\", -4.903733653794234], 1], [\"2026-11-20 10:37:21\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, [\"-31.1\", -31.1], [\"NaN\", \"___NaN___\"], [\"152.1\", 152.1], [\"999.400000\", 999.4000000000003], [\"1000.183441\", 1000.1834408425232], [\"0.783441\", 0.7834408425228503], 1], [\"2026-11-20 10:37:41\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, [\"-30.5\", -30.5], [\"NaN\", \"___NaN___\"], [\"150.0\", 150.0], [\"991.500000\", 991.5000000000001], [\"992.831221\", 992.8312213563795], [\"1.331221\", 1.3312213563793875], 1], [\"2026-11-20 10:38:02\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, [\"-30.3\", -30.3], [\"NaN\", \"___NaN___\"], [\"148.1\", 148.1], [\"984.800000\", 984.8000000000001], [\"986.164900\", 986.1649000607439], [\"1.364900\", 1.364900060743821], 1], [\"2026-11-20 10:38:22\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, [\"-30.1\", -30.1], [\"NaN\", \"___NaN___\"], [\"148.8\", 148.8], [\"984.200000\", 984.2000000000004], [\"988.606915\", 988.6069150164959], [\"4.406915\", 4.406915016495532], 1], [\"2026-11-20 10:38:41\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, [\"-29.7\", -29.7], [\"NaN\", \"___NaN___\"], [\"149.1\", 149.1], [\"989.400000\", 989.4], [\"989.631267\", 989.631266753465], [\"0.231267\", 0.23126675346497905], 1], [\"2026-11-20 10:39:02\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, [\"-29.5\", -29.5], [\"NaN\", \"___NaN___\"], [\"149.0\", 149.0], [\"985.500000\", 985.5000000000002], [\"989.267864\", 989.2678644346232], [\"3.767864\", 3.767864434622993], 1], [\"2026-11-20 10:39:22\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, [\"-29.5\", -29.5], [\"NaN\", \"___NaN___\"], [\"146.4\", 146.4], [\"980.800000\", 980.8000000000001], [\"980.128670\", 980.1286700297785], [\"-0.671330\", -0.6713299702215636], 1], [\"2026-11-20 10:39:42\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, [\"-29.9\", -29.9], [\"NaN\", \"___NaN___\"], [\"146.9\", 146.9], [\"984.800000\", 984.8000000000002], [\"981.918039\", 981.9180390945262], [\"-2.881961\", -2.8819609054739885], 1], [\"2026-11-20 10:40:01\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, [\"-29.7\", -29.7], [\"NaN\", \"___NaN___\"], [\"147.8\", 147.8], [\"980.200000\", 980.2000000000002], [\"985.071349\", 985.0713485602258], [\"4.871349\", 4.87134856022567], 1], [\"2026-11-20 10:40:21\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, [\"-29.2\", -29.2], [\"NaN\", \"___NaN___\"], [\"146.8\", 146.8], [\"974.100000\", 974.1000000000003], [\"981.519083\", 981.5190832382593], [\"7.419083\", 7.419083238259077], 1], [\"2026-11-20 10:40:41\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, [\"-29.5\", -29.5], [\"NaN\", \"___NaN___\"], [\"146.2\", 146.2], [\"974.200000\", 974.2000000000004], [\"979.422873\", 979.4228732841528], [\"5.222873\", 5.222873284152456], 1], [\"2026-11-20 10:41:02\", \"H 30 Pa depr down\", \"Sunroom opened\", 4, [\"-30.5\", -30.5], [\"NaN\", \"___NaN___\"], [\"148.8\", 148.8], [\"987.500000\", 987.5000000000002], [\"988.633383\", 988.6333830338233], [\"1.133383\", 1.1333830338230655], 1], [\"2026-11-20 10:42:41\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, [\"-19.9\", -19.9], [\"NaN\", \"___NaN___\"], [\"84.4\", 84.4], [\"735.700000\", 735.7], [\"735.309032\", 735.3090322203363], [\"-0.390968\", -0.390967779663697], 1], [\"2026-11-20 10:43:01\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, [\"-19.4\", -19.4], [\"NaN\", \"___NaN___\"], [\"86.2\", 86.2], [\"736.500000\", 736.5], [\"743.297310\", 743.2973097512948], [\"6.797310\", 6.797309751294847], 1], [\"2026-11-20 10:43:22\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, [\"-19.4\", -19.4], [\"NaN\", \"___NaN___\"], [\"83.2\", 83.2], [\"725.500000\", 725.4999999999999], [\"729.868507\", 729.8685066542209], [\"4.368507\", 4.368506654221051], 1], [\"2026-11-20 10:43:41\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, [\"-20.9\", -20.9], [\"NaN\", \"___NaN___\"], [\"88.5\", 88.5], [\"751.700000\", 751.7], [\"753.578642\", 753.5786418718408], [\"1.878642\", 1.8786418718407276], 1], [\"2026-11-20 10:44:02\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, [\"-19.9\", -19.9], [\"NaN\", \"___NaN___\"], [\"88.5\", 88.5], [\"749.100000\", 749.1], [\"753.493887\", 753.4938872640495], [\"4.393887\", 4.393887264049454], 1], [\"2026-11-20 10:44:24\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, [\"-19.6\", -19.6], [\"NaN\", \"___NaN___\"], [\"87.2\", 87.2], [\"746.600000\", 746.6], [\"747.743953\", 747.7439530818285], [\"1.143953\", 1.1439530818284993], 1], [\"2026-11-20 10:44:41\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, [\"-19.2\", -19.2], [\"NaN\", \"___NaN___\"], [\"85.2\", 85.2], [\"739.000000\", 738.9999999999999], [\"738.827408\", 738.8274081593862], [\"-0.172592\", -0.17259184061367705], 1], [\"2026-11-20 10:45:02\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, [\"-19.0\", -19.0], [\"NaN\", \"___NaN___\"], [\"85.0\", 85.0], [\"739.000000\", 739.0000000000002], [\"737.916771\", 737.9167713556861], [\"-1.083229\", -1.0832286443140902], 1], [\"2026-11-20 10:45:21\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, [\"-18.8\", -18.8], [\"NaN\", \"___NaN___\"], [\"85.1\", 85.1], [\"732.300000\", 732.3000000000001], [\"738.346299\", 738.346298637144], [\"6.046299\", 6.046298637143877], 1], [\"2026-11-20 10:45:41\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, [\"-19.2\", -19.2], [\"NaN\", \"___NaN___\"], [\"87.9\", 87.9], [\"742.400000\", 742.4000000000001], [\"750.797065\", 750.797064637704], [\"8.397065\", 8.39706463770392], 1], [\"2026-11-20 10:45:59\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, [\"-19.2\", -19.2], [\"NaN\", \"___NaN___\"], [\"85.7\", 85.7], [\"738.200000\", 738.2000000000002], [\"741.056684\", 741.0566840757548], [\"2.856684\", 2.856684075754629], 1], [\"2026-11-20 10:46:00\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, [\"-19.4\", -19.4], [\"NaN\", \"___NaN___\"], [\"85.8\", 85.8], [\"738.200000\", 738.1999999999999], [\"741.519047\", 741.5190465065951], [\"3.319047\", 3.319046506595214], 1], [\"2026-11-20 10:46:01\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, [\"-19.4\", -19.4], [\"NaN\", \"___NaN___\"], [\"85.4\", 85.4], [\"737.400000\", 737.4000000000001], [\"739.737066\", 739.7370660840111], [\"2.337066\", 2.337066084010985], 1], [\"2026-11-20 10:46:22\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, [\"-20.5\", -20.5], [\"NaN\", \"___NaN___\"], [\"86.1\", 86.1], [\"740.000000\", 740.0], [\"742.947565\", 742.9475649277393], [\"2.947565\", 2.947564927739336], 1], [\"2026-11-20 10:46:41\", \"I 20 Pa depr down\", \"Sunroom opened\", 4, [\"-20.5\", -20.5], [\"NaN\", \"___NaN___\"], [\"88.2\", 88.2], [\"742.500000\", 742.4999999999999], [\"752.227178\", 752.2271783502895], [\"9.727178\", 9.727178350289591], 1], [\"2026-11-20 11:03:41\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, [\"19.2\", 19.2], [\"NaN\", \"___NaN___\"], [\"120.6\", 120.6], [\"810.000000\", 810.0], [\"808.339324\", 808.3393240214531], [\"-1.660676\", -1.6606759785469194], 1], [\"2026-11-20 11:04:02\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, [\"19.4\", 19.4], [\"NaN\", \"___NaN___\"], [\"118.3\", 118.3], [\"796.000000\", 796.0], [\"797.967974\", 797.9679737518863], [\"1.967974\", 1.9679737518863476], 1], [\"2026-11-20 11:04:22\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, [\"19.6\", 19.6], [\"NaN\", \"___NaN___\"], [\"115.6\", 115.6], [\"785.700000\", 785.7], [\"785.788867\", 785.7888665818778], [\"0.088867\", 0.0888665818777099], 1], [\"2026-11-20 11:04:41\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, [\"19.2\", 19.2], [\"NaN\", \"___NaN___\"], [\"116.0\", 116.0], [\"786.400000\", 786.4000000000001], [\"789.136645\", 789.136644764305], [\"2.736645\", 2.736644764304856], 1], [\"2026-11-20 11:05:01\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, [\"19.4\", 19.4], [\"NaN\", \"___NaN___\"], [\"120.2\", 120.2], [\"792.800000\", 792.7999999999998], [\"805.872650\", 805.872650313883], [\"13.072650\", 13.072650313883173], 1], [\"2026-11-20 11:05:21\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, [\"19.9\", 19.9], [\"NaN\", \"___NaN___\"], [\"118.8\", 118.8], [\"795.200000\", 795.2], [\"798.008157\", 798.0081572525362], [\"2.808157\", 2.808157252536148], 1], [\"2026-11-20 11:05:41\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, [\"19.9\", 19.9], [\"NaN\", \"___NaN___\"], [\"120.8\", 120.8], [\"789.700000\", 789.7000000000002], [\"806.326661\", 806.3266610471177], [\"16.626661\", 16.626661047117523], 1], [\"2026-11-20 11:06:01\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, [\"20.5\", 20.5], [\"NaN\", \"___NaN___\"], [\"121.9\", 121.9], [\"793.700000\", 793.7000000000002], [\"808.442560\", 808.4425596991945], [\"14.742560\", 14.742559699194317], 1], [\"2026-11-20 11:06:01\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, [\"20.5\", 20.5], [\"NaN\", \"___NaN___\"], [\"118.8\", 118.8], [\"795.300000\", 795.3], [\"795.546540\", 795.5465399504963], [\"0.246540\", 0.24653995049629884], 1], [\"2026-11-20 11:06:21\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, [\"19.6\", 19.6], [\"NaN\", \"___NaN___\"], [\"117.4\", 117.4], [\"788.100000\", 788.1000000000001], [\"793.377128\", 793.3771278327449], [\"5.277128\", 5.277127832744782], 1], [\"2026-11-20 11:06:22\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, [\"19.6\", 19.6], [\"NaN\", \"___NaN___\"], [\"116.0\", 116.0], [\"788.100000\", 788.1000000000001], [\"787.480546\", 787.4805463862494], [\"-0.619454\", -0.619453613750693], 1], [\"2026-11-20 11:06:42\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, [\"19.0\", 19.0], [\"NaN\", \"___NaN___\"], [\"114.8\", 114.8], [\"776.000000\", 776.0], [\"784.892895\", 784.892894676905], [\"8.892895\", 8.89289467690503], 1], [\"2026-11-20 11:07:02\", \"J 20 Pa pres up\", \"Sunroom opened\", 4, [\"18.4\", 18.4], [\"NaN\", \"___NaN___\"], [\"115.2\", 115.2], [\"791.900000\", 791.8999999999999], [\"789.071682\", 789.0716818792587], [\"-2.828318\", -2.828318120741187], 1], [\"2026-11-20 11:08:23\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, [\"30.9\", 30.9], [\"NaN\", \"___NaN___\"], [\"196.5\", 196.5], [\"1061.000000\", 1061.0], [\"1046.225762\", 1046.2257617068292], [\"-14.774238\", -14.77423829317081], 1], [\"2026-11-20 11:08:41\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, [\"31.2\", 31.2], [\"NaN\", \"___NaN___\"], [\"200.4\", 200.4], [\"1052.000000\", 1052.0], [\"1058.264114\", 1058.26411408986], [\"6.264114\", 6.264114089859959], 1], [\"2026-11-20 11:09:01\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, [\"31.4\", 31.4], [\"NaN\", \"___NaN___\"], [\"196.5\", 196.5], [\"1053.000000\", 1053.0], [\"1044.579532\", 1044.5795320016603], [\"-8.420468\", -8.420467998339745], 1], [\"2026-11-20 11:09:21\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, [\"31.1\", 31.1], [\"NaN\", \"___NaN___\"], [\"196.7\", 196.7], [\"1045.000000\", 1045.0], [\"1046.238350\", 1046.23835022874], [\"1.238350\", 1.238350228740046], 1], [\"2026-11-20 11:09:41\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, [\"30.7\", 30.7], [\"NaN\", \"___NaN___\"], [\"195.8\", 195.8], [\"1037.000000\", 1037.0], [\"1044.535410\", 1044.5354102409838], [\"7.535410\", 7.535410240983765], 1], [\"2026-11-20 11:10:01\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, [\"31.2\", 31.2], [\"NaN\", \"___NaN___\"], [\"203.1\", 203.1], [\"1049.000000\", 1049.0], [\"1067.210936\", 1067.2109364308462], [\"18.210936\", 18.210936430846232], 1], [\"2026-11-20 11:10:22\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, [\"32.4\", 32.4], [\"NaN\", \"___NaN___\"], [\"203.5\", 203.5], [\"1069.000000\", 1069.0], [\"1064.640367\", 1064.6403667144941], [\"-4.359633\", -4.359633285505879], 1], [\"2026-11-20 11:10:42\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, [\"32.4\", 32.4], [\"NaN\", \"___NaN___\"], [\"206.4\", 206.4], [\"1067.000000\", 1067.0000000000002], [\"1074.204273\", 1074.2042727494097], [\"7.204273\", 7.204272749409483], 1], [\"2026-11-20 11:11:01\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, [\"32.2\", 32.2], [\"NaN\", \"___NaN___\"], [\"212.3\", 212.3], [\"1067.000000\", 1067.0000000000002], [\"1094.102899\", 1094.1028988014834], [\"27.102899\", 27.102898801483207], 1], [\"2026-11-20 11:11:22\", \"K 30 Pa pres up\", \"Sunroom opened\", 4, [\"32.6\", 32.6], [\"NaN\", \"___NaN___\"], [\"209.2\", 209.2], [\"1084.000000\", 1084.0000000000002], [\"1082.736676\", 1082.7366762648203], [\"-1.263324\", -1.263323735179938], 1], [\"2026-11-20 11:12:22\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, [\"39.5\", 39.5], [\"NaN\", \"___NaN___\"], [\"270.8\", 270.8], [\"1245.000000\", 1245.0000000000002], [\"1252.288114\", 1252.2881139040398], [\"7.288114\", 7.288113904039619], 1], [\"2026-11-20 11:12:41\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, [\"41.2\", 41.2], [\"NaN\", \"___NaN___\"], [\"270.4\", 270.4], [\"1239.000000\", 1239.0000000000005], [\"1246.192300\", 1246.1923000136615], [\"7.192300\", 7.192300013660997], 1], [\"2026-11-20 11:13:01\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, [\"40.3\", 40.3], [\"NaN\", \"___NaN___\"], [\"271.9\", 271.9], [\"1243.000000\", 1243.0], [\"1253.213520\", 1253.2135199510465], [\"10.213520\", 10.213519951046464], 1], [\"2026-11-20 11:13:21\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, [\"39.0\", 39.0], [\"NaN\", \"___NaN___\"], [\"268.3\", 268.3], [\"1242.000000\", 1242.0000000000002], [\"1246.368255\", 1246.3682547412202], [\"4.368255\", 4.368254741219971], 1], [\"2026-11-20 11:13:41\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, [\"39.9\", 39.9], [\"NaN\", \"___NaN___\"], [\"268.9\", 268.9], [\"1237.000000\", 1236.9999999999998], [\"1245.531445\", 1245.5314446672985], [\"8.531445\", 8.531444667298729], 1], [\"2026-11-20 11:14:02\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, [\"40.3\", 40.3], [\"NaN\", \"___NaN___\"], [\"268.0\", 268.0], [\"1243.000000\", 1243.0], [\"1241.710694\", 1241.7106939652558], [\"-1.289306\", -1.289306034744186], 1], [\"2026-11-20 11:14:21\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, [\"40.1\", 40.1], [\"NaN\", \"___NaN___\"], [\"270.0\", 270.0], [\"1241.000000\", 1241.0000000000002], [\"1248.197652\", 1248.1976515304957], [\"7.197652\", 7.197651530495477], 1], [\"2026-11-20 11:14:41\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, [\"41.0\", 41.0], [\"NaN\", \"___NaN___\"], [\"268.6\", 268.6], [\"1245.000000\", 1245.0000000000002], [\"1241.452827\", 1241.4528265531942], [\"-3.547173\", -3.5471734468060276], 1], [\"2026-11-20 11:15:01\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, [\"41.0\", 41.0], [\"NaN\", \"___NaN___\"], [\"278.5\", 278.5], [\"1247.000000\", 1247.0000000000005], [\"1270.515829\", 1270.5158294173275], [\"23.515829\", 23.51582941732704], 1], [\"2026-11-20 11:15:22\", \"L 40 Pa pres up\", \"Sunroom opened\", 4, [\"41.0\", 41.0], [\"NaN\", \"___NaN___\"], [\"278.8\", 278.8], [\"1255.000000\", 1255.0000000000002], [\"1271.389395\", 1271.38939518442], [\"16.389395\", 16.389395184419755], 1], [\"2026-11-20 11:18:26\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, [\"50.8\", 50.8], [\"NaN\", \"___NaN___\"], [\"120.5\", 120.5], [\"1500.175551\", 1500.1755512218297], [\"1460.012364\", 1460.0123642216186], [\"-40.163187\", -40.16318700021111], 1], [\"2026-11-20 11:18:41\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, [\"50.1\", 50.1], [\"NaN\", \"___NaN___\"], [\"118.1\", 118.1], [\"1476.910543\", 1476.910542830741], [\"1442.097424\", 1442.097423616033], [\"-34.813119\", -34.81311921470797], 1], [\"2026-11-20 11:19:01\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, [\"48.0\", 48.0], [\"NaN\", \"___NaN___\"], [\"118.5\", 118.5], [\"1437.325629\", 1437.325628564751], [\"1468.367296\", 1468.3672957404083], [\"31.041667\", 31.041667175657267], 1], [\"2026-11-20 11:19:22\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, [\"49.7\", 49.7], [\"NaN\", \"___NaN___\"], [\"119.8\", 119.8], [\"1447.310698\", 1447.3106981797039], [\"1464.195789\", 1464.1957893123447], [\"16.885091\", 16.88509113264081], 1], [\"2026-11-20 11:19:41\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, [\"49.5\", 49.5], [\"NaN\", \"___NaN___\"], [\"118.4\", 118.4], [\"1439.384458\", 1439.3844579467684], [\"1451.609346\", 1451.609345574766], [\"12.224888\", 12.224887627997532], 1], [\"2026-11-20 11:20:02\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, [\"49.7\", 49.7], [\"NaN\", \"___NaN___\"], [\"118.5\", 118.5], [\"1459.146746\", 1459.1467459352798], [\"1450.555546\", 1450.5555455479805], [\"-8.591200\", -8.591200387299295], 1], [\"2026-11-20 11:20:21\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, [\"49.7\", 49.7], [\"NaN\", \"___NaN___\"], [\"116.0\", 116.0], [\"1449.463389\", 1449.4633892845686], [\"1423.957111\", 1423.9571112642402], [\"-25.506278\", -25.50627802032841], 1], [\"2026-11-20 11:20:42\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, [\"48.7\", 48.7], [\"NaN\", \"___NaN___\"], [\"115.7\", 115.7], [\"1423.389080\", 1423.3890800010279], [\"1431.454493\", 1431.454492745054], [\"8.065413\", 8.065412744026162], 1], [\"2026-11-20 11:21:02\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, [\"47.2\", 47.2], [\"NaN\", \"___NaN___\"], [\"114.3\", 114.3], [\"1417.235298\", 1417.2352976523036], [\"1432.522344\", 1432.5223440630864], [\"15.287046\", 15.28704641078275], 1], [\"2026-11-20 11:21:21\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, [\"47.4\", 47.4], [\"NaN\", \"___NaN___\"], [\"118.2\", 118.2], [\"1435.296170\", 1435.2961704480065], [\"1471.488165\", 1471.4881649269219], [\"36.191994\", 36.191994478915376], 1], [\"2026-11-20 11:21:42\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, [\"46.1\", 46.1], [\"NaN\", \"___NaN___\"], [\"112.0\", 112.0], [\"1396.755765\", 1396.7557648166662], [\"1419.655116\", 1419.6551162025235], [\"22.899351\", 22.899351385857244], 1], [\"2026-11-20 11:22:01\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, [\"47.6\", 47.6], [\"NaN\", \"___NaN___\"], [\"113.3\", 113.3], [\"1423.403631\", 1423.4036311332238], [\"1417.499223\", 1417.4992226029615], [\"-5.904409\", -5.904408530262344], 1], [\"2026-11-20 11:22:22\", \"M 50 Pa pres up\", \"Sunroom opened\", 3, [\"46.7\", 46.7], [\"NaN\", \"___NaN___\"], [\"113.6\", 113.6], [\"1406.987490\", 1406.9874900204786], [\"1430.385844\", 1430.3858442252565], [\"23.398354\", 23.39835420477789], 1], [\"2026-11-20 11:28:21\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, [\"50.6\", 50.6], [\"NaN\", \"___NaN___\"], [\"111.9\", 111.9], [\"1369.849085\", 1369.8490847449812], [\"1369.211007\", 1369.2110073761457], [\"-0.638077\", -0.6380773688354111], 1], [\"2026-11-20 11:28:42\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, [\"49.1\", 49.1], [\"NaN\", \"___NaN___\"], [\"109.8\", 109.8], [\"1342.242246\", 1342.242245814195], [\"1362.493660\", 1362.4936601980942], [\"20.251414\", 20.251414383899146], 1], [\"2026-11-20 11:29:01\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, [\"48.9\", 48.9], [\"NaN\", \"___NaN___\"], [\"111.2\", 111.2], [\"1396.806032\", 1396.8060322810995], [\"1380.333944\", 1380.333944058466], [\"-16.472088\", -16.4720882226336], 1], [\"2026-11-20 11:29:21\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, [\"51.0\", 51.0], [\"NaN\", \"___NaN___\"], [\"112.9\", 112.9], [\"1380.146304\", 1380.146303716644], [\"1375.895560\", 1375.895559757353], [\"-4.250744\", -4.250743959290958], 1], [\"2026-11-20 11:29:41\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, [\"49.7\", 49.7], [\"NaN\", \"___NaN___\"], [\"109.5\", 109.5], [\"1369.828714\", 1369.8287135378407], [\"1352.355080\", 1352.3550795260835], [\"-17.473634\", -17.473634011757213], 1], [\"2026-11-20 11:30:01\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, [\"49.9\", 49.9], [\"NaN\", \"___NaN___\"], [\"110.7\", 110.7], [\"1361.344176\", 1361.3441762319055], [\"1363.615516\", 1363.6155160161534], [\"2.271340\", 2.271339784247857], 1], [\"2026-11-20 11:30:21\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, [\"50.2\", 50.2], [\"NaN\", \"___NaN___\"], [\"111.8\", 111.8], [\"1357.164267\", 1357.1642674486188], [\"1372.557353\", 1372.557352914624], [\"15.393085\", 15.393085466005232], 1], [\"2026-11-20 11:30:41\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, [\"49.5\", 49.5], [\"NaN\", \"___NaN___\"], [\"108.3\", 108.3], [\"1331.312105\", 1331.3121049903418], [\"1341.000092\", 1341.0000919910483], [\"9.687987\", 9.687987000706471], 1], [\"2026-11-20 11:31:01\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, [\"48.6\", 48.6], [\"NaN\", \"___NaN___\"], [\"112.8\", 112.8], [\"1357.083084\", 1357.0830840456003], [\"1401.224295\", 1401.2242948507565], [\"44.141211\", 44.141210805156106], 1], [\"2026-11-20 11:31:21\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, [\"51.2\", 51.2], [\"NaN\", \"___NaN___\"], [\"114.9\", 114.9], [\"1354.994811\", 1354.9948113289881], [\"1395.757148\", 1395.7571483893607], [\"40.762337\", 40.7623370603726], 1], [\"2026-11-20 11:31:41\", \"N 50 Pa pres down\", \"Sunroom closed\", 3, [\"50.1\", 50.1], [\"NaN\", \"___NaN___\"], [\"110.4\", 110.4], [\"1361.300332\", 1361.3003323432645], [\"1357.996969\", 1357.996969186603], [\"-3.303363\", -3.303363156661362], 1], [\"2026-11-20 11:32:01\", \"O 40 Pa pres down\", \"Sunroom closed\", 3, [\"49.7\", 49.7], [\"NaN\", \"___NaN___\"], [\"108.5\", 108.5], [\"1361.388019\", 1361.3880187110426], [\"1341.000092\", 1341.0000919910483], [\"-20.387927\", -20.38792671999431], 1], [\"2026-11-20 11:34:41\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, [\"40.1\", 40.1], [\"NaN\", \"___NaN___\"], [\"231.2\", 231.2], [\"1122.000000\", 1122.0000000000014], [\"1129.806809\", 1129.8068090086815], [\"7.806809\", 7.806809008680148], 1], [\"2026-11-20 11:35:01\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, [\"40.8\", 40.8], [\"NaN\", \"___NaN___\"], [\"236.2\", 236.2], [\"1126.000000\", 1126.0000000000016], [\"1143.399116\", 1143.3991159811096], [\"17.399116\", 17.399115981108025], 1], [\"2026-11-20 11:35:21\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, [\"39.0\", 39.0], [\"NaN\", \"___NaN___\"], [\"236.8\", 236.8], [\"1131.000000\", 1131.0000000000011], [\"1150.807427\", 1150.8074268243854], [\"19.807427\", 19.807426824384265], 1], [\"2026-11-20 11:35:42\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, [\"38.6\", 38.6], [\"NaN\", \"___NaN___\"], [\"235.7\", 235.7], [\"1138.000000\", 1138.0000000000007], [\"1148.596553\", 1148.596553223011], [\"10.596553\", 10.596553223010233], 1], [\"2026-11-20 11:36:01\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, [\"37.8\", 37.8], [\"NaN\", \"___NaN___\"], [\"225.8\", 225.8], [\"1135.000000\", 1135.0000000000002], [\"1119.826188\", 1119.8261878096903], [\"-15.173812\", -15.173812190309945], 1], [\"2026-11-20 11:36:21\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, [\"39.3\", 39.3], [\"NaN\", \"___NaN___\"], [\"233.1\", 233.1], [\"1134.000000\", 1134.000000000001], [\"1138.282900\", 1138.2829004393834], [\"4.282900\", 4.282900439382502], 1], [\"2026-11-20 11:36:41\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, [\"41.6\", 41.6], [\"NaN\", \"___NaN___\"], [\"238.8\", 238.8], [\"1144.000000\", 1144.0000000000018], [\"1149.083355\", 1149.0833548215312], [\"5.083355\", 5.083354821529383], 1], [\"2026-11-20 11:37:01\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, [\"41.0\", 41.0], [\"NaN\", \"___NaN___\"], [\"235.0\", 235.0], [\"1136.000000\", 1136.0000000000016], [\"1139.011783\", 1139.0117825611462], [\"3.011783\", 3.011782561144628], 1], [\"2026-11-20 11:37:21\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, [\"40.3\", 40.3], [\"NaN\", \"___NaN___\"], [\"238.9\", 238.9], [\"1140.000000\", 1140.0000000000011], [\"1153.379104\", 1153.3791039935634], [\"13.379104\", 13.37910399356224], 1], [\"2026-11-20 11:37:41\", \"O 40 Pa pres down\", \"Sunroom closed\", 4, [\"40.6\", 40.6], [\"NaN\", \"___NaN___\"], [\"239.2\", 239.2], [\"1147.000000\", 1147.0000000000014], [\"1153.396456\", 1153.3964560856969], [\"6.396456\", 6.39645608569549], 1], [\"2026-11-20 11:38:26\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, [\"29.9\", 29.9], [\"NaN\", \"___NaN___\"], [\"171.3\", 171.3], [\"961.400000\", 961.4000000000003], [\"962.388290\", 962.38829009055], [\"0.988290\", 0.9882900905496399], 1], [\"2026-11-20 11:38:41\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, [\"30.3\", 30.3], [\"NaN\", \"___NaN___\"], [\"171.2\", 171.2], [\"944.500000\", 944.5000000000005], [\"960.624419\", 960.624418817342], [\"16.124419\", 16.124418817341507], 1], [\"2026-11-20 11:38:41\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, [\"30.3\", 30.3], [\"NaN\", \"___NaN___\"], [\"171.2\", 171.2], [\"944.500000\", 944.5000000000005], [\"960.624419\", 960.624418817342], [\"16.124419\", 16.124418817341507], 1], [\"2026-11-20 11:39:01\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, [\"28.8\", 28.8], [\"NaN\", \"___NaN___\"], [\"169.1\", 169.1], [\"958.000000\", 958.0000000000002], [\"958.369688\", 958.3696880090099], [\"0.369688\", 0.36968800900967835], 1], [\"2026-11-20 11:39:22\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, [\"29.0\", 29.0], [\"NaN\", \"___NaN___\"], [\"164.6\", 164.6], [\"943.700000\", 943.7000000000003], [\"941.383471\", 941.3834705959675], [\"-2.316529\", -2.3165294040327353], 1], [\"2026-11-20 11:39:42\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, [\"28.6\", 28.6], [\"NaN\", \"___NaN___\"], [\"162.2\", 162.2], [\"925.800000\", 925.8000000000003], [\"934.046592\", 934.046592092518], [\"8.246592\", 8.246592092517744], 1], [\"2026-11-20 11:40:01\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, [\"29.0\", 29.0], [\"NaN\", \"___NaN___\"], [\"159.7\", 159.7], [\"922.300000\", 922.3000000000002], [\"923.393698\", 923.3936984891781], [\"1.093698\", 1.093698489177882], 1], [\"2026-11-20 11:40:22\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, [\"28.8\", 28.8], [\"NaN\", \"___NaN___\"], [\"164.1\", 164.1], [\"934.100000\", 934.1000000000004], [\"940.276188\", 940.2761881460781], [\"6.176188\", 6.17618814607772], 1], [\"2026-11-20 11:40:41\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, [\"29.0\", 29.0], [\"NaN\", \"___NaN___\"], [\"166.1\", 166.1], [\"943.000000\", 943.0000000000003], [\"946.835472\", 946.8354719308804], [\"3.835472\", 3.8354719308800895], 1], [\"2026-11-20 11:41:01\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, [\"30.1\", 30.1], [\"NaN\", \"___NaN___\"], [\"157.2\", 157.2], [\"924.500000\", 924.5000000000006], [\"910.072440\", 910.0724401989382], [\"-14.427560\", -14.42755980106233], 1], [\"2026-11-20 11:41:21\", \"P 30 Pa pres down\", \"Sunroom closed\", 4, [\"29.4\", 29.4], [\"NaN\", \"___NaN___\"], [\"161.0\", 161.0], [\"924.400000\", 924.4000000000005], [\"926.747090\", 926.747089866904], [\"2.347090\", 2.3470898669035023], 1]]",
           "columnDefs": [
@@ -4271,13 +4271,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_f4c02e70eb5f420690016e2f81d74b55",
+        "layout": "IPY_MODEL_948732e77c8a42e9a3bb01f00b7a669a",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "9219216090684f1b9f19eeed44675026": {
+    "8ba7934d93664da294329c1f27e9f609": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -4330,7 +4330,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "6e0fca4134134ec6a05cc90de0476a14": {
+    "6ee058dff8614c6e81e20a51217f9e30": {
       "model_name": "StackModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -4345,17 +4345,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "StackView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_2d1a63d318f7470c9d88162e681168f5",
-          "IPY_MODEL_7ddab22f91fe4e37bdbc1b6c0efb3f09",
-          "IPY_MODEL_7ddab22f91fe4e37bdbc1b6c0efb3f09",
-          "IPY_MODEL_7ddab22f91fe4e37bdbc1b6c0efb3f09",
-          "IPY_MODEL_7ddab22f91fe4e37bdbc1b6c0efb3f09",
-          "IPY_MODEL_7ddab22f91fe4e37bdbc1b6c0efb3f09",
-          "IPY_MODEL_7ddab22f91fe4e37bdbc1b6c0efb3f09",
-          "IPY_MODEL_f9faf51cb5224abb9f2f6a76b6974701",
-          "IPY_MODEL_f9faf51cb5224abb9f2f6a76b6974701"
+          "IPY_MODEL_df97ca44460e49fa8dd058cba974782d",
+          "IPY_MODEL_09a03ee06b974ffda2d109f75cf28132",
+          "IPY_MODEL_09a03ee06b974ffda2d109f75cf28132",
+          "IPY_MODEL_09a03ee06b974ffda2d109f75cf28132",
+          "IPY_MODEL_09a03ee06b974ffda2d109f75cf28132",
+          "IPY_MODEL_09a03ee06b974ffda2d109f75cf28132",
+          "IPY_MODEL_09a03ee06b974ffda2d109f75cf28132",
+          "IPY_MODEL_c4e8a779ac4e474b9c3ddb65a9ea24ad",
+          "IPY_MODEL_c4e8a779ac4e474b9c3ddb65a9ea24ad"
         ],
-        "layout": "IPY_MODEL_9219216090684f1b9f19eeed44675026",
+        "layout": "IPY_MODEL_8ba7934d93664da294329c1f27e9f609",
         "selected_index": 0,
         "tabbable": null,
         "titles": [
@@ -4372,7 +4372,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "tooltip": null
       }
     },
-    "b963a92c21af4f8782fa32bbd1c675b6": {
+    "b0383328291648f28ff7478a42d87821": {
       "model_name": "DirectionalLinkModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -4385,16 +4385,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_module_version": "2.0.0",
         "_view_name": null,
         "source": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
           "index"
         ],
         "target": [
-          "IPY_MODEL_6e0fca4134134ec6a05cc90de0476a14",
+          "IPY_MODEL_6ee058dff8614c6e81e20a51217f9e30",
           "selected_index"
         ]
       }
     },
-    "3b6418b895834d91bdd85ac81b9e1ce4": {
+    "205d7d9601654c98b693760796d5121e": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -4447,7 +4447,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "94f96b56011b45cda4c4ad988dd7e7a4": {
+    "da62d5df03fe4c2a9ba11619c0f783d7": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -4462,15 +4462,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
-          "IPY_MODEL_6e0fca4134134ec6a05cc90de0476a14"
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
+          "IPY_MODEL_6ee058dff8614c6e81e20a51217f9e30"
         ],
-        "layout": "IPY_MODEL_3b6418b895834d91bdd85ac81b9e1ce4",
+        "layout": "IPY_MODEL_205d7d9601654c98b693760796d5121e",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "23f57b0df4d44df68d37497f88920ece": {
+    "fb10ed5fd28a4c19abcf9226eb57626a": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -4523,7 +4523,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "dd4cfc5c523a426f9fa2a63949d5d406": {
+    "9779b20264bf4c109866c62e5fcd9641": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -4591,13 +4591,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_23f57b0df4d44df68d37497f88920ece",
+        "layout": "IPY_MODEL_fb10ed5fd28a4c19abcf9226eb57626a",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "73a9beb70cec450f9787846d8bbcf430": {
+    "e7601370379943bf95df3fee85d91113": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -4650,7 +4650,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "68e09c401ffa4dccb2b30e3b144233d4": {
+    "a628fad74bbd4a50aa97aebb36189c83": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -4718,13 +4718,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_73a9beb70cec450f9787846d8bbcf430",
+        "layout": "IPY_MODEL_e7601370379943bf95df3fee85d91113",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "3874f297c6b8423d835f6fc1c0fa95e4": {
+    "30e0251583f24648b4ba96610600e401": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -4777,7 +4777,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "30ee4b5cf5ed41359302feffa61f420a": {
+    "3a332fa79447498dabb5f5be70a63bff": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -4845,13 +4845,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_3874f297c6b8423d835f6fc1c0fa95e4",
+        "layout": "IPY_MODEL_30e0251583f24648b4ba96610600e401",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "f1556917a52644a1baac3eff611dd26b": {
+    "8b6ebd6380b74b46b8a461e8b0bacd9a": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -4904,7 +4904,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "9e9ed4d4bc8b446694f9cd25651e3997": {
+    "c961dee6e9f24350837909a22709c1b4": {
       "model_name": "StackModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -4919,17 +4919,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "StackView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_dd4cfc5c523a426f9fa2a63949d5d406",
-          "IPY_MODEL_68e09c401ffa4dccb2b30e3b144233d4",
-          "IPY_MODEL_68e09c401ffa4dccb2b30e3b144233d4",
-          "IPY_MODEL_68e09c401ffa4dccb2b30e3b144233d4",
-          "IPY_MODEL_68e09c401ffa4dccb2b30e3b144233d4",
-          "IPY_MODEL_68e09c401ffa4dccb2b30e3b144233d4",
-          "IPY_MODEL_68e09c401ffa4dccb2b30e3b144233d4",
-          "IPY_MODEL_30ee4b5cf5ed41359302feffa61f420a",
-          "IPY_MODEL_30ee4b5cf5ed41359302feffa61f420a"
+          "IPY_MODEL_9779b20264bf4c109866c62e5fcd9641",
+          "IPY_MODEL_a628fad74bbd4a50aa97aebb36189c83",
+          "IPY_MODEL_a628fad74bbd4a50aa97aebb36189c83",
+          "IPY_MODEL_a628fad74bbd4a50aa97aebb36189c83",
+          "IPY_MODEL_a628fad74bbd4a50aa97aebb36189c83",
+          "IPY_MODEL_a628fad74bbd4a50aa97aebb36189c83",
+          "IPY_MODEL_a628fad74bbd4a50aa97aebb36189c83",
+          "IPY_MODEL_3a332fa79447498dabb5f5be70a63bff",
+          "IPY_MODEL_3a332fa79447498dabb5f5be70a63bff"
         ],
-        "layout": "IPY_MODEL_f1556917a52644a1baac3eff611dd26b",
+        "layout": "IPY_MODEL_8b6ebd6380b74b46b8a461e8b0bacd9a",
         "selected_index": 0,
         "tabbable": null,
         "titles": [
@@ -4946,7 +4946,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "tooltip": null
       }
     },
-    "b60cd1923d784e1f87192397768d88a7": {
+    "7df912ff17e34eae8be3cfceb61a9b97": {
       "model_name": "DirectionalLinkModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -4959,16 +4959,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_module_version": "2.0.0",
         "_view_name": null,
         "source": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
           "index"
         ],
         "target": [
-          "IPY_MODEL_9e9ed4d4bc8b446694f9cd25651e3997",
+          "IPY_MODEL_c961dee6e9f24350837909a22709c1b4",
           "selected_index"
         ]
       }
     },
-    "9b130f98631c41cf8df6047eda06757c": {
+    "7a297204f7db4a539424466af3b575a7": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -5021,7 +5021,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "6fdf257878d64aaba94d701f5b96eb88": {
+    "804e0b46f59d4efda21a2a9185d36189": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -5036,15 +5036,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
-          "IPY_MODEL_9e9ed4d4bc8b446694f9cd25651e3997"
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
+          "IPY_MODEL_c961dee6e9f24350837909a22709c1b4"
         ],
-        "layout": "IPY_MODEL_9b130f98631c41cf8df6047eda06757c",
+        "layout": "IPY_MODEL_7a297204f7db4a539424466af3b575a7",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "77c71eca6871467984f03a15f15518b3": {
+    "9e4d3fed9e914a48a23b7f3fff48ccad": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -5097,7 +5097,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "a011f06ff27b48fba423d67aab26c99a": {
+    "3f45d5ea33724fd09cce4acd8b6f225d": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -5128,13 +5128,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_77c71eca6871467984f03a15f15518b3",
+        "layout": "IPY_MODEL_9e4d3fed9e914a48a23b7f3fff48ccad",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "2904fd65ad2047aea37af45161e85865": {
+    "ee91d75fc75940448924584b5da73fe4": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -5187,7 +5187,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "27e8463caae642c0bd450b848522ff55": {
+    "dfc386c82085498882530b12c13c5e50": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -5218,13 +5218,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_2904fd65ad2047aea37af45161e85865",
+        "layout": "IPY_MODEL_ee91d75fc75940448924584b5da73fe4",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "1ea4e0f5e991424282e8ac42d98eac81": {
+    "a62f91b5a5ab4664af41b21b2a2674d5": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -5277,7 +5277,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "302a5c59543f403f8d90e371429d72ac": {
+    "cf017e3aa8904186b4baf4920cc1c32c": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -5308,13 +5308,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_1ea4e0f5e991424282e8ac42d98eac81",
+        "layout": "IPY_MODEL_a62f91b5a5ab4664af41b21b2a2674d5",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "4078c9f202ea49eeafa8b3f143ffdb38": {
+    "06c144e866aa4fec9eda2f08fe0252fd": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -5367,7 +5367,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "1b5dd1040de144b0bcf39801a3fbf7b5": {
+    "893b8bd929554c22a1ee699b121eb611": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -5398,13 +5398,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_4078c9f202ea49eeafa8b3f143ffdb38",
+        "layout": "IPY_MODEL_06c144e866aa4fec9eda2f08fe0252fd",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "be191f170d6c48cd9309f8350adc996a": {
+    "a05e7616497342ffbc525b8ac31ea1b9": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -5457,7 +5457,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "8510afea706b44a3a7ad5f430c087a37": {
+    "2c8190639cec4fd2b04ac77231d49d14": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -5488,13 +5488,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_be191f170d6c48cd9309f8350adc996a",
+        "layout": "IPY_MODEL_a05e7616497342ffbc525b8ac31ea1b9",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "259063f3ad3d48a39f4d1fb98f92edb3": {
+    "dfb8e3e4b44a4a91932293b1419d717c": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -5547,7 +5547,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "4ee69be259724273a9f55a9bc5893aad": {
+    "a03f3e3369804929ae5ff6037e9f0c47": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -5578,13 +5578,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_259063f3ad3d48a39f4d1fb98f92edb3",
+        "layout": "IPY_MODEL_dfb8e3e4b44a4a91932293b1419d717c",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "ef34b409abed4e2b915d88112ca3d877": {
+    "e9118004a70a49f3b2c2bab4225381a6": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -5637,7 +5637,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "ffb3b73ca6b442e78df98d04aac1432d": {
+    "5cf2dd00958643b8a837230b87218d60": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -5668,13 +5668,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_ef34b409abed4e2b915d88112ca3d877",
+        "layout": "IPY_MODEL_e9118004a70a49f3b2c2bab4225381a6",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "45a67eabc64744f2b09524de61c2dbe0": {
+    "14b97ec9d67b42abab82b64b7354b42a": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -5727,7 +5727,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "0475ec9d9b9444b493ed5ebd13b694d2": {
+    "244e5abdc85c4f23ba59dcbaa6d2c906": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -5758,13 +5758,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_45a67eabc64744f2b09524de61c2dbe0",
+        "layout": "IPY_MODEL_14b97ec9d67b42abab82b64b7354b42a",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "f2ec01a58a2046f785658905a7e4abc4": {
+    "1eacd00996dd4c35b9c8247b4fb456a5": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -5817,7 +5817,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "482ba892a6634b668e671db9e1382ce5": {
+    "ca09db83c7584192b65f9e959a2fc1a8": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -5848,13 +5848,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_f2ec01a58a2046f785658905a7e4abc4",
+        "layout": "IPY_MODEL_1eacd00996dd4c35b9c8247b4fb456a5",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "263353e75d1b49bdadeec5c11ce8d4f9": {
+    "c575bf3bec574089ac85fdb6d1834b5b": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -5907,7 +5907,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "35291d6ab2c742f8b2a959de041b70d6": {
+    "500b5f26a2bb402b83a7b07567ee198b": {
       "model_name": "StackModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -5922,17 +5922,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "StackView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_a011f06ff27b48fba423d67aab26c99a",
-          "IPY_MODEL_27e8463caae642c0bd450b848522ff55",
-          "IPY_MODEL_302a5c59543f403f8d90e371429d72ac",
-          "IPY_MODEL_1b5dd1040de144b0bcf39801a3fbf7b5",
-          "IPY_MODEL_8510afea706b44a3a7ad5f430c087a37",
-          "IPY_MODEL_4ee69be259724273a9f55a9bc5893aad",
-          "IPY_MODEL_ffb3b73ca6b442e78df98d04aac1432d",
-          "IPY_MODEL_0475ec9d9b9444b493ed5ebd13b694d2",
-          "IPY_MODEL_482ba892a6634b668e671db9e1382ce5"
+          "IPY_MODEL_3f45d5ea33724fd09cce4acd8b6f225d",
+          "IPY_MODEL_dfc386c82085498882530b12c13c5e50",
+          "IPY_MODEL_cf017e3aa8904186b4baf4920cc1c32c",
+          "IPY_MODEL_893b8bd929554c22a1ee699b121eb611",
+          "IPY_MODEL_2c8190639cec4fd2b04ac77231d49d14",
+          "IPY_MODEL_a03f3e3369804929ae5ff6037e9f0c47",
+          "IPY_MODEL_5cf2dd00958643b8a837230b87218d60",
+          "IPY_MODEL_244e5abdc85c4f23ba59dcbaa6d2c906",
+          "IPY_MODEL_ca09db83c7584192b65f9e959a2fc1a8"
         ],
-        "layout": "IPY_MODEL_263353e75d1b49bdadeec5c11ce8d4f9",
+        "layout": "IPY_MODEL_c575bf3bec574089ac85fdb6d1834b5b",
         "selected_index": 0,
         "tabbable": null,
         "titles": [
@@ -5949,7 +5949,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "tooltip": null
       }
     },
-    "cf71fa0b1e284a6fadb6268de42a92a4": {
+    "5f5f5ce6912e415f9cec1b7a4e7bbfe9": {
       "model_name": "DirectionalLinkModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -5962,16 +5962,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_module_version": "2.0.0",
         "_view_name": null,
         "source": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
           "index"
         ],
         "target": [
-          "IPY_MODEL_35291d6ab2c742f8b2a959de041b70d6",
+          "IPY_MODEL_500b5f26a2bb402b83a7b07567ee198b",
           "selected_index"
         ]
       }
     },
-    "b977fde2cf844167ae66d9d9e3726f3a": {
+    "c00f1e551a594d63aa5342fd944e838a": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -6024,7 +6024,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "aff467e219604eec97fc5034f818f095": {
+    "80f66bca6e144cf3a70e9fd7cee37324": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -6039,15 +6039,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
-          "IPY_MODEL_35291d6ab2c742f8b2a959de041b70d6"
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
+          "IPY_MODEL_500b5f26a2bb402b83a7b07567ee198b"
         ],
-        "layout": "IPY_MODEL_b977fde2cf844167ae66d9d9e3726f3a",
+        "layout": "IPY_MODEL_c00f1e551a594d63aa5342fd944e838a",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "95df193e4ea243f19117dedc58eaad0d": {
+    "57de9cc4704a42fabe57934ad12a4298": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -6100,7 +6100,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "f5ccad9c07c84e5ba125aa8eaacec4c7": {
+    "13180bda083c4591ab882223bdf5113b": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -6131,13 +6131,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_95df193e4ea243f19117dedc58eaad0d",
+        "layout": "IPY_MODEL_57de9cc4704a42fabe57934ad12a4298",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "4f42a310a8904996b3a854b0f6aa1577": {
+    "dd7ecc138ff34ebc8e97cbe0cfc6fa9c": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -6190,7 +6190,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "6a8f585ade594dfc80dfc7639ce12000": {
+    "96987af4f8b642a090b96afa4d143c04": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -6221,13 +6221,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_4f42a310a8904996b3a854b0f6aa1577",
+        "layout": "IPY_MODEL_dd7ecc138ff34ebc8e97cbe0cfc6fa9c",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "4b60192ac4fc47629a2d02f118429afa": {
+    "06a29b339bdb4f74bbe8150fa6aa7fcc": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -6280,7 +6280,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "8b97c4d68ff240d495df22629cc0b5b5": {
+    "301d4a33d94645ec96051316c4e21993": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -6311,13 +6311,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_4b60192ac4fc47629a2d02f118429afa",
+        "layout": "IPY_MODEL_06a29b339bdb4f74bbe8150fa6aa7fcc",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "6080d5400dac48c9b6fcf3fc44e9fcfb": {
+    "20303b64098041d4ae8d31c4e6ba7461": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -6370,7 +6370,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "09a220d3dcda43b7aa7e95ffac0363c5": {
+    "64492e8b2f4c42c9a231fe434b82e52f": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -6401,13 +6401,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_6080d5400dac48c9b6fcf3fc44e9fcfb",
+        "layout": "IPY_MODEL_20303b64098041d4ae8d31c4e6ba7461",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "f808a1f0d2c04d6b98d873f88d448048": {
+    "245a6ba8dd5f4bd9a371faf73d07ca4c": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -6460,7 +6460,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "c471f80112444cd1b0f9da45ac701bde": {
+    "43b0cfe2bb5e463bb91eae7f3d1ecad4": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -6491,13 +6491,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_f808a1f0d2c04d6b98d873f88d448048",
+        "layout": "IPY_MODEL_245a6ba8dd5f4bd9a371faf73d07ca4c",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "b6912269db0a4fea91ca1e7985169afd": {
+    "9b9a1f3d064843e9b541e0b712aeb4aa": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -6550,7 +6550,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "d2074ec9a2304cc6b61043fe830905d6": {
+    "788867b792294b26a2e4a7345962a204": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -6581,13 +6581,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_b6912269db0a4fea91ca1e7985169afd",
+        "layout": "IPY_MODEL_9b9a1f3d064843e9b541e0b712aeb4aa",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "51c563a994c8440dbf0490d664771a8f": {
+    "b8733d842c714178943d11329f232e30": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -6640,7 +6640,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "9bfb5cd007bb432b9273274e849f28f9": {
+    "d0b18c4422f944d0ba4d7684ef13610d": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -6671,13 +6671,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_51c563a994c8440dbf0490d664771a8f",
+        "layout": "IPY_MODEL_b8733d842c714178943d11329f232e30",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "c1535a9bbff5413d8adcf50388888ac2": {
+    "4eb57088e28f403a91b5f461ef94b089": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -6730,7 +6730,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "472c0fe580044b62a10ab326257f8f7b": {
+    "141b1468aa7f4e7f9712ca8ac52fcb1d": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -6761,13 +6761,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_c1535a9bbff5413d8adcf50388888ac2",
+        "layout": "IPY_MODEL_4eb57088e28f403a91b5f461ef94b089",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "5e0c8d07ef974707a0561b8366d2b94e": {
+    "a5e73846272c42449c5a20b0769dcff7": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -6820,7 +6820,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "8e6412a9ad7d4194a23b90889438f68c": {
+    "63e84c4dc50945c4b816a24a886265f8": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -6851,13 +6851,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_5e0c8d07ef974707a0561b8366d2b94e",
+        "layout": "IPY_MODEL_a5e73846272c42449c5a20b0769dcff7",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "b9679a5e3e7e4b4dabe131d6e497bce5": {
+    "a5fb36ece5e84d6db8d51ccd5e39160e": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -6910,7 +6910,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "f73d80a84eb2480bb3160a913ec0cbdb": {
+    "3dc2e52687f74171b933c2af7089ea41": {
       "model_name": "StackModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -6925,17 +6925,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "StackView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_f5ccad9c07c84e5ba125aa8eaacec4c7",
-          "IPY_MODEL_6a8f585ade594dfc80dfc7639ce12000",
-          "IPY_MODEL_8b97c4d68ff240d495df22629cc0b5b5",
-          "IPY_MODEL_09a220d3dcda43b7aa7e95ffac0363c5",
-          "IPY_MODEL_c471f80112444cd1b0f9da45ac701bde",
-          "IPY_MODEL_d2074ec9a2304cc6b61043fe830905d6",
-          "IPY_MODEL_9bfb5cd007bb432b9273274e849f28f9",
-          "IPY_MODEL_472c0fe580044b62a10ab326257f8f7b",
-          "IPY_MODEL_8e6412a9ad7d4194a23b90889438f68c"
+          "IPY_MODEL_13180bda083c4591ab882223bdf5113b",
+          "IPY_MODEL_96987af4f8b642a090b96afa4d143c04",
+          "IPY_MODEL_301d4a33d94645ec96051316c4e21993",
+          "IPY_MODEL_64492e8b2f4c42c9a231fe434b82e52f",
+          "IPY_MODEL_43b0cfe2bb5e463bb91eae7f3d1ecad4",
+          "IPY_MODEL_788867b792294b26a2e4a7345962a204",
+          "IPY_MODEL_d0b18c4422f944d0ba4d7684ef13610d",
+          "IPY_MODEL_141b1468aa7f4e7f9712ca8ac52fcb1d",
+          "IPY_MODEL_63e84c4dc50945c4b816a24a886265f8"
         ],
-        "layout": "IPY_MODEL_b9679a5e3e7e4b4dabe131d6e497bce5",
+        "layout": "IPY_MODEL_a5fb36ece5e84d6db8d51ccd5e39160e",
         "selected_index": 0,
         "tabbable": null,
         "titles": [
@@ -6952,7 +6952,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "tooltip": null
       }
     },
-    "9d083c51c0cd41a99e7f268e3b80ab45": {
+    "bfe7602ae2ee46f0aea85cf50755fe75": {
       "model_name": "DirectionalLinkModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -6965,16 +6965,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_module_version": "2.0.0",
         "_view_name": null,
         "source": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
           "index"
         ],
         "target": [
-          "IPY_MODEL_f73d80a84eb2480bb3160a913ec0cbdb",
+          "IPY_MODEL_3dc2e52687f74171b933c2af7089ea41",
           "selected_index"
         ]
       }
     },
-    "0c8b860c30aa4675b2a735514e8205e3": {
+    "c5b070fbbf0f45cbbfc18e184f7b7ad5": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -7027,7 +7027,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "7d37f3e9f7374e5aba8266cc87c82fda": {
+    "c5e04f2d27ab41cdaafa554f3af0eb15": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -7042,15 +7042,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
-          "IPY_MODEL_f73d80a84eb2480bb3160a913ec0cbdb"
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
+          "IPY_MODEL_3dc2e52687f74171b933c2af7089ea41"
         ],
-        "layout": "IPY_MODEL_0c8b860c30aa4675b2a735514e8205e3",
+        "layout": "IPY_MODEL_c5b070fbbf0f45cbbfc18e184f7b7ad5",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "a1b483b26b584a84b8b830cb274291e2": {
+    "f95afcc3e4e249fe90b10ee8b75be432": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -7103,7 +7103,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "0f922dffc20b4efca0b4ca19b69c17ca": {
+    "788fc564eee645be9762f25c299f8d76": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -7166,13 +7166,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_a1b483b26b584a84b8b830cb274291e2",
+        "layout": "IPY_MODEL_f95afcc3e4e249fe90b10ee8b75be432",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "aae1a747812449e2ae364096357c19a6": {
+    "25aceb3a5abf48f4a8a8d97e9f9c0e60": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -7225,7 +7225,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "6d1ff07364c34e25b91b89c9bb599224": {
+    "bfca08fa78134ce2b30db178fa2c0481": {
       "model_name": "HTMLStyleModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -7243,7 +7243,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "text_color": null
       }
     },
-    "76294979174442f8bed000f745220a14": {
+    "443ce413da4343289f0c3a483e30853a": {
       "model_name": "HTMLModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -7258,15 +7258,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "HTMLView",
         "description": "",
         "description_allow_html": false,
-        "layout": "IPY_MODEL_aae1a747812449e2ae364096357c19a6",
+        "layout": "IPY_MODEL_25aceb3a5abf48f4a8a8d97e9f9c0e60",
         "placeholder": "\u200b",
-        "style": "IPY_MODEL_6d1ff07364c34e25b91b89c9bb599224",
+        "style": "IPY_MODEL_bfca08fa78134ce2b30db178fa2c0481",
         "tabbable": null,
         "tooltip": null,
         "value": "\u003cp>The following statistics summarize all input rows, including rows hidden by display filters:\u003c/p>"
       }
     },
-    "6f40ff9a894849c6a8c6b10bb48f4039": {
+    "c9931c199f524d498ace17baf1532f84": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -7319,7 +7319,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "1e579ba2d6024df1b8a82c7fc745f59d": {
+    "a380473e07e94e70b407ba58bffe7ab0": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -7371,13 +7371,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_6f40ff9a894849c6a8c6b10bb48f4039",
+        "layout": "IPY_MODEL_c9931c199f524d498ace17baf1532f84",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "d42363218f6c4b75b19ad38aaf31675d": {
+    "ebafc62f293e4f01938999d061f26389": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -7430,7 +7430,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "cedc0432093e4994a5f5c41659cb0793": {
+    "17a1f20882a448fc9fe50de3b129a0bb": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -7461,13 +7461,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_d42363218f6c4b75b19ad38aaf31675d",
+        "layout": "IPY_MODEL_ebafc62f293e4f01938999d061f26389",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "7f31e78681014d0882158c719d3ce991": {
+    "6beeb3aada4d4d15b1396ccc04bedf32": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -7520,7 +7520,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "83d455d813434ae09b9d23c6a71d48a1": {
+    "3d0ba924e56045d193f5dfefae29fd4f": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -7535,17 +7535,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_0f922dffc20b4efca0b4ca19b69c17ca",
-          "IPY_MODEL_76294979174442f8bed000f745220a14",
-          "IPY_MODEL_1e579ba2d6024df1b8a82c7fc745f59d",
-          "IPY_MODEL_cedc0432093e4994a5f5c41659cb0793"
+          "IPY_MODEL_788fc564eee645be9762f25c299f8d76",
+          "IPY_MODEL_443ce413da4343289f0c3a483e30853a",
+          "IPY_MODEL_a380473e07e94e70b407ba58bffe7ab0",
+          "IPY_MODEL_17a1f20882a448fc9fe50de3b129a0bb"
         ],
-        "layout": "IPY_MODEL_7f31e78681014d0882158c719d3ce991",
+        "layout": "IPY_MODEL_6beeb3aada4d4d15b1396ccc04bedf32",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "d145db6d7df844c7813772f47ae4428a": {
+    "03a5c226367344b08533aa3baf0591ba": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -7598,7 +7598,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "2fa0e4b7c1774df1815dc5881e8da73b": {
+    "923b40a6586f46658d8fdcfbdcfce8f6": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -7661,13 +7661,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_d145db6d7df844c7813772f47ae4428a",
+        "layout": "IPY_MODEL_03a5c226367344b08533aa3baf0591ba",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "1b1332e37b1e4e3eb1230fec686c034d": {
+    "b42cae0b172246618b62acdd0965dc8e": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -7720,7 +7720,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "e3f9b412e8494f7a86906fcaffeca26e": {
+    "770bae3325fb4a268cece42a46435b7a": {
       "model_name": "HTMLStyleModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -7738,7 +7738,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "text_color": null
       }
     },
-    "ea37878ec16540368945b445e4e57d45": {
+    "14ff38b1bdea4630ac30e608f40ce2e8": {
       "model_name": "HTMLModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -7753,15 +7753,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "HTMLView",
         "description": "",
         "description_allow_html": false,
-        "layout": "IPY_MODEL_1b1332e37b1e4e3eb1230fec686c034d",
+        "layout": "IPY_MODEL_b42cae0b172246618b62acdd0965dc8e",
         "placeholder": "\u200b",
-        "style": "IPY_MODEL_e3f9b412e8494f7a86906fcaffeca26e",
+        "style": "IPY_MODEL_770bae3325fb4a268cece42a46435b7a",
         "tabbable": null,
         "tooltip": null,
         "value": "\u003cp>The following statistics summarize all input rows, including rows hidden by display filters:\u003c/p>"
       }
     },
-    "feb42a740cb64d8ba6cd8f1809586a41": {
+    "09708fe548c844379feb64d518908788": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -7814,7 +7814,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "6d90cf2731ac44ea8eb4385bf320ea6b": {
+    "f366b97a0a3041b6a190d15aaa98a235": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -7866,13 +7866,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_feb42a740cb64d8ba6cd8f1809586a41",
+        "layout": "IPY_MODEL_09708fe548c844379feb64d518908788",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "8aebd014e6a040bc9302c2e61bfd82de": {
+    "39214871694b45359901aa49917b2280": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -7925,7 +7925,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "fd5f7adbf15443cd92d3fb281306e011": {
+    "18373aeb7ef34cda8cf0d09640c1f275": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -7956,13 +7956,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_8aebd014e6a040bc9302c2e61bfd82de",
+        "layout": "IPY_MODEL_39214871694b45359901aa49917b2280",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "9cf6d66e1a1c4f8393f089aa3f2192ab": {
+    "9885ec8db4f543bdb941dacae9aee112": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -8015,7 +8015,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "86702349073c4d64b2a35f34cd60b1b1": {
+    "4869f9cea8a64072abc066464bb07a0a": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -8030,17 +8030,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_2fa0e4b7c1774df1815dc5881e8da73b",
-          "IPY_MODEL_ea37878ec16540368945b445e4e57d45",
-          "IPY_MODEL_6d90cf2731ac44ea8eb4385bf320ea6b",
-          "IPY_MODEL_fd5f7adbf15443cd92d3fb281306e011"
+          "IPY_MODEL_923b40a6586f46658d8fdcfbdcfce8f6",
+          "IPY_MODEL_14ff38b1bdea4630ac30e608f40ce2e8",
+          "IPY_MODEL_f366b97a0a3041b6a190d15aaa98a235",
+          "IPY_MODEL_18373aeb7ef34cda8cf0d09640c1f275"
         ],
-        "layout": "IPY_MODEL_9cf6d66e1a1c4f8393f089aa3f2192ab",
+        "layout": "IPY_MODEL_9885ec8db4f543bdb941dacae9aee112",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "0a4a9ef7ff904daba4efe2f5b1ccd320": {
+    "8f0a199a8e69491fad484a00c894a2b2": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -8093,7 +8093,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "35e25e4ef7e14287b769f5dbee6c5618": {
+    "49a9ca7e99e747da936986c0909da657": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -8156,13 +8156,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_0a4a9ef7ff904daba4efe2f5b1ccd320",
+        "layout": "IPY_MODEL_8f0a199a8e69491fad484a00c894a2b2",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "f3a61674c91743a08a5887f2cf2c4ed2": {
+    "055745c4ac9241eb8e40c1fe42053fc1": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -8215,7 +8215,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "b9729203abd34c5ab09d3d9225504a55": {
+    "f9ed999553f741229e1d9bfdf383450f": {
       "model_name": "HTMLStyleModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -8233,7 +8233,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "text_color": null
       }
     },
-    "c49c2bc47bb04b5a835a371f896a4af2": {
+    "93bf3717a33e4f01be15e1fedbfa1cea": {
       "model_name": "HTMLModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -8248,15 +8248,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "HTMLView",
         "description": "",
         "description_allow_html": false,
-        "layout": "IPY_MODEL_f3a61674c91743a08a5887f2cf2c4ed2",
+        "layout": "IPY_MODEL_055745c4ac9241eb8e40c1fe42053fc1",
         "placeholder": "\u200b",
-        "style": "IPY_MODEL_b9729203abd34c5ab09d3d9225504a55",
+        "style": "IPY_MODEL_f9ed999553f741229e1d9bfdf383450f",
         "tabbable": null,
         "tooltip": null,
         "value": "\u003cp>The following statistics summarize all input rows, including rows hidden by display filters:\u003c/p>"
       }
     },
-    "006a8672609c4e4d99a4c1d7a29f613c": {
+    "62bb390e65c14cc592363bc605245fa5": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -8309,7 +8309,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "4b8ad58bf7794652895a09f26064a06f": {
+    "5be9ef70a2b849e6a47487e610efad1e": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -8361,13 +8361,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_006a8672609c4e4d99a4c1d7a29f613c",
+        "layout": "IPY_MODEL_62bb390e65c14cc592363bc605245fa5",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "2aad1aa0230149ed91fa356e95e9e70d": {
+    "1aca289dcca640f5aac1caff704a996e": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -8420,7 +8420,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "a303cf091d294dfba47d1184c1b18031": {
+    "79466d4bb22b407d915faef65d2af72f": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -8451,13 +8451,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_2aad1aa0230149ed91fa356e95e9e70d",
+        "layout": "IPY_MODEL_1aca289dcca640f5aac1caff704a996e",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "8574f9c20b284f689d7a929ec6b9467a": {
+    "7da3d630475c4720b26e71ed7e0c71e4": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -8510,7 +8510,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "36190b86f6294f35a255c96a4bd57232": {
+    "11cb97cdfa7c4e17a4b485747af062cc": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -8525,17 +8525,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_35e25e4ef7e14287b769f5dbee6c5618",
-          "IPY_MODEL_c49c2bc47bb04b5a835a371f896a4af2",
-          "IPY_MODEL_4b8ad58bf7794652895a09f26064a06f",
-          "IPY_MODEL_a303cf091d294dfba47d1184c1b18031"
+          "IPY_MODEL_49a9ca7e99e747da936986c0909da657",
+          "IPY_MODEL_93bf3717a33e4f01be15e1fedbfa1cea",
+          "IPY_MODEL_5be9ef70a2b849e6a47487e610efad1e",
+          "IPY_MODEL_79466d4bb22b407d915faef65d2af72f"
         ],
-        "layout": "IPY_MODEL_8574f9c20b284f689d7a929ec6b9467a",
+        "layout": "IPY_MODEL_7da3d630475c4720b26e71ed7e0c71e4",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "edf41996ac6c4525894b96696d51acaa": {
+    "366d0d8409a744df973672bafbb4e6a0": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -8588,7 +8588,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "a77ff732364b4ac6950575b42180c93a": {
+    "121b1b4ec19a49dcb4caa4213feb9c26": {
       "model_name": "StackModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -8603,17 +8603,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "StackView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_83d455d813434ae09b9d23c6a71d48a1",
-          "IPY_MODEL_86702349073c4d64b2a35f34cd60b1b1",
-          "IPY_MODEL_86702349073c4d64b2a35f34cd60b1b1",
-          "IPY_MODEL_86702349073c4d64b2a35f34cd60b1b1",
-          "IPY_MODEL_86702349073c4d64b2a35f34cd60b1b1",
-          "IPY_MODEL_86702349073c4d64b2a35f34cd60b1b1",
-          "IPY_MODEL_86702349073c4d64b2a35f34cd60b1b1",
-          "IPY_MODEL_36190b86f6294f35a255c96a4bd57232",
-          "IPY_MODEL_36190b86f6294f35a255c96a4bd57232"
+          "IPY_MODEL_3d0ba924e56045d193f5dfefae29fd4f",
+          "IPY_MODEL_4869f9cea8a64072abc066464bb07a0a",
+          "IPY_MODEL_4869f9cea8a64072abc066464bb07a0a",
+          "IPY_MODEL_4869f9cea8a64072abc066464bb07a0a",
+          "IPY_MODEL_4869f9cea8a64072abc066464bb07a0a",
+          "IPY_MODEL_4869f9cea8a64072abc066464bb07a0a",
+          "IPY_MODEL_4869f9cea8a64072abc066464bb07a0a",
+          "IPY_MODEL_11cb97cdfa7c4e17a4b485747af062cc",
+          "IPY_MODEL_11cb97cdfa7c4e17a4b485747af062cc"
         ],
-        "layout": "IPY_MODEL_edf41996ac6c4525894b96696d51acaa",
+        "layout": "IPY_MODEL_366d0d8409a744df973672bafbb4e6a0",
         "selected_index": 0,
         "tabbable": null,
         "titles": [
@@ -8630,7 +8630,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "tooltip": null
       }
     },
-    "0626de1b89ee4d7297f923396b161766": {
+    "3fb89106304142e7a3a42a34cd09108a": {
       "model_name": "DirectionalLinkModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -8643,16 +8643,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_module_version": "2.0.0",
         "_view_name": null,
         "source": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
           "index"
         ],
         "target": [
-          "IPY_MODEL_a77ff732364b4ac6950575b42180c93a",
+          "IPY_MODEL_121b1b4ec19a49dcb4caa4213feb9c26",
           "selected_index"
         ]
       }
     },
-    "8519ff3225b140558ba1c6f0b72304a4": {
+    "306018f3f7f64725a551150889e33e11": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -8705,7 +8705,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "8b7ac9acffb4418d9abb08a8ce6d3f7b": {
+    "ae7774b6819e49f9b560f5f31d1cf3f6": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -8720,15 +8720,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
-          "IPY_MODEL_a77ff732364b4ac6950575b42180c93a"
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
+          "IPY_MODEL_121b1b4ec19a49dcb4caa4213feb9c26"
         ],
-        "layout": "IPY_MODEL_8519ff3225b140558ba1c6f0b72304a4",
+        "layout": "IPY_MODEL_306018f3f7f64725a551150889e33e11",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "00d7eca4728346c8abd512b442d1c79e": {
+    "a4811902641a4bfcb0fa2ca9fd741813": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -8781,7 +8781,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "2a3465592daa4821afd14b9cffa00bde": {
+    "0bb885d367924974894c550b4015449b": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -8866,13 +8866,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_00d7eca4728346c8abd512b442d1c79e",
+        "layout": "IPY_MODEL_a4811902641a4bfcb0fa2ca9fd741813",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "ad58f76b11ec4a1b98cdc19c3894cc27": {
+    "9175bc6fe0cd4359b4a0831ab4b555c4": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -8925,7 +8925,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "2c8be6617a3f4d16946ae98b25fc1a3a": {
+    "27674f6f34b8478da23d741d0219ae67": {
       "model_name": "HTMLStyleModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -8943,7 +8943,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "text_color": null
       }
     },
-    "1274bd139098422cab01c5ae0972fa6c": {
+    "58287cb235de4585b4ea1c1f596cca33": {
       "model_name": "HTMLModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -8958,15 +8958,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "HTMLView",
         "description": "",
         "description_allow_html": false,
-        "layout": "IPY_MODEL_ad58f76b11ec4a1b98cdc19c3894cc27",
+        "layout": "IPY_MODEL_9175bc6fe0cd4359b4a0831ab4b555c4",
         "placeholder": "\u200b",
-        "style": "IPY_MODEL_2c8be6617a3f4d16946ae98b25fc1a3a",
+        "style": "IPY_MODEL_27674f6f34b8478da23d741d0219ae67",
         "tabbable": null,
         "tooltip": null,
         "value": "\u003cp>The following statistics summarize all input rows, including rows hidden by display filters:\u003c/p>"
       }
     },
-    "c77f3d3b9b1745548eda356dbda45057": {
+    "5bbface4f01a4a56925ea16a68042835": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -9019,7 +9019,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "58cb2bb793944319941fe713ca116291": {
+    "9c2c98f886344662ab45d618a4984d7d": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -9050,13 +9050,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_c77f3d3b9b1745548eda356dbda45057",
+        "layout": "IPY_MODEL_5bbface4f01a4a56925ea16a68042835",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "9c9f063509534eb5bc62923cf7f1c647": {
+    "8ee9066e09a145f6ba64f10f2abf5ac6": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -9109,7 +9109,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "cb242f034bb040c1b0605cd3d1a30479": {
+    "4fbf19907def49a5aac65d87ad670dd3": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -9124,16 +9124,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_2a3465592daa4821afd14b9cffa00bde",
-          "IPY_MODEL_1274bd139098422cab01c5ae0972fa6c",
-          "IPY_MODEL_58cb2bb793944319941fe713ca116291"
+          "IPY_MODEL_0bb885d367924974894c550b4015449b",
+          "IPY_MODEL_58287cb235de4585b4ea1c1f596cca33",
+          "IPY_MODEL_9c2c98f886344662ab45d618a4984d7d"
         ],
-        "layout": "IPY_MODEL_9c9f063509534eb5bc62923cf7f1c647",
+        "layout": "IPY_MODEL_8ee9066e09a145f6ba64f10f2abf5ac6",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "85ba0b9cf11046c0b134058ef99198f4": {
+    "23750105178a47648a2750f5594e1a84": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -9186,7 +9186,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "dbafc2a4e1984b59b3fc7b4591b3ce21": {
+    "108659e5365e42e38ded62d1d1647067": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -9271,13 +9271,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_85ba0b9cf11046c0b134058ef99198f4",
+        "layout": "IPY_MODEL_23750105178a47648a2750f5594e1a84",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "2caa7acba6bd48e48a761ab2788e8af7": {
+    "7af76d4f3dda41b9b6cd4aaed85d711c": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -9330,7 +9330,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "f187e333cbf94d4c928d2345bc0fd33a": {
+    "3ec06e29dd5448bc994723aec472a997": {
       "model_name": "HTMLStyleModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -9348,7 +9348,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "text_color": null
       }
     },
-    "d3cd9120019c4725b6f0792c68d651fc": {
+    "14b97cc8d4be46229caa087726e89c69": {
       "model_name": "HTMLModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -9363,15 +9363,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "HTMLView",
         "description": "",
         "description_allow_html": false,
-        "layout": "IPY_MODEL_2caa7acba6bd48e48a761ab2788e8af7",
+        "layout": "IPY_MODEL_7af76d4f3dda41b9b6cd4aaed85d711c",
         "placeholder": "\u200b",
-        "style": "IPY_MODEL_f187e333cbf94d4c928d2345bc0fd33a",
+        "style": "IPY_MODEL_3ec06e29dd5448bc994723aec472a997",
         "tabbable": null,
         "tooltip": null,
         "value": "\u003cp>The following statistics summarize all input rows, including rows hidden by display filters:\u003c/p>"
       }
     },
-    "0f74f395f4fb46ea82bc30bd4dde84ea": {
+    "f7a7add27715452daac38d37b561ae43": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -9424,7 +9424,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "4c63db5d5737481ab078758776ea7e23": {
+    "1b9f68a401fd4118ab5c12445f6989ba": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -9455,13 +9455,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_0f74f395f4fb46ea82bc30bd4dde84ea",
+        "layout": "IPY_MODEL_f7a7add27715452daac38d37b561ae43",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "651b3944a81c4a7cadca41240bef0967": {
+    "f4823c0837f749a18de036e20bab699e": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -9514,7 +9514,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "c5cac8ccb3d94adaa14666f32f354d74": {
+    "68f9f94cec0645d6ba5d57d9e4bdfde1": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -9529,16 +9529,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_dbafc2a4e1984b59b3fc7b4591b3ce21",
-          "IPY_MODEL_d3cd9120019c4725b6f0792c68d651fc",
-          "IPY_MODEL_4c63db5d5737481ab078758776ea7e23"
+          "IPY_MODEL_108659e5365e42e38ded62d1d1647067",
+          "IPY_MODEL_14b97cc8d4be46229caa087726e89c69",
+          "IPY_MODEL_1b9f68a401fd4118ab5c12445f6989ba"
         ],
-        "layout": "IPY_MODEL_651b3944a81c4a7cadca41240bef0967",
+        "layout": "IPY_MODEL_f4823c0837f749a18de036e20bab699e",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "86ade87786ca465d8ffeb29461301bcc": {
+    "0aac24b2ec844195bc84d56080bf83c4": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -9591,7 +9591,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "3ac6b1b80a1e4871b3731fea7c3e1481": {
+    "1f926f78ea1942f49fa8543fc113c024": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -9676,13 +9676,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_86ade87786ca465d8ffeb29461301bcc",
+        "layout": "IPY_MODEL_0aac24b2ec844195bc84d56080bf83c4",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "24a20f1b503645fa8a7c780935ae47eb": {
+    "5767499739a547788daf139af4f8be8a": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -9735,7 +9735,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "b79307b1a308427682649626a07ad794": {
+    "387864af4a0c425eb23558633c5ba7ca": {
       "model_name": "HTMLStyleModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -9753,7 +9753,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "text_color": null
       }
     },
-    "6d985ffc277547b484ceddd2b59d388a": {
+    "96c62ec09c8541f98da9b8fb2ebba886": {
       "model_name": "HTMLModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -9768,15 +9768,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "HTMLView",
         "description": "",
         "description_allow_html": false,
-        "layout": "IPY_MODEL_24a20f1b503645fa8a7c780935ae47eb",
+        "layout": "IPY_MODEL_5767499739a547788daf139af4f8be8a",
         "placeholder": "\u200b",
-        "style": "IPY_MODEL_b79307b1a308427682649626a07ad794",
+        "style": "IPY_MODEL_387864af4a0c425eb23558633c5ba7ca",
         "tabbable": null,
         "tooltip": null,
         "value": "\u003cp>The following statistics summarize all input rows, including rows hidden by display filters:\u003c/p>"
       }
     },
-    "654658069e9e46eb8e499ca17c668fe9": {
+    "4d0634a5d4114aa6b002a614b9f15e3f": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -9829,7 +9829,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "0069f1de2c864106a177f920fcb88b1f": {
+    "18cd7c9b31fb47a0967db65876e7467c": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -9860,13 +9860,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_654658069e9e46eb8e499ca17c668fe9",
+        "layout": "IPY_MODEL_4d0634a5d4114aa6b002a614b9f15e3f",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "89270a96450c4e219e53c9ba50674ca9": {
+    "5ff3e6b4c10d43f38514d535be56aead": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -9919,7 +9919,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "3479b59fab304daeb78b38882c50b578": {
+    "f7b0b01b7bae410ab86071397bab4b27": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -9934,16 +9934,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_3ac6b1b80a1e4871b3731fea7c3e1481",
-          "IPY_MODEL_6d985ffc277547b484ceddd2b59d388a",
-          "IPY_MODEL_0069f1de2c864106a177f920fcb88b1f"
+          "IPY_MODEL_1f926f78ea1942f49fa8543fc113c024",
+          "IPY_MODEL_96c62ec09c8541f98da9b8fb2ebba886",
+          "IPY_MODEL_18cd7c9b31fb47a0967db65876e7467c"
         ],
-        "layout": "IPY_MODEL_89270a96450c4e219e53c9ba50674ca9",
+        "layout": "IPY_MODEL_5ff3e6b4c10d43f38514d535be56aead",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "e48a3c2a89f94747af30497e0c2733d6": {
+    "af3d5393da8c4bc7af5a98a2292ed98b": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -9996,7 +9996,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "ef0ff4b00f5345f7ae286d4f8797bb16": {
+    "b49a2df0608c4d74bde0fe0e6cec74a5": {
       "model_name": "StackModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -10011,17 +10011,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "StackView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_cb242f034bb040c1b0605cd3d1a30479",
-          "IPY_MODEL_c5cac8ccb3d94adaa14666f32f354d74",
-          "IPY_MODEL_c5cac8ccb3d94adaa14666f32f354d74",
-          "IPY_MODEL_c5cac8ccb3d94adaa14666f32f354d74",
-          "IPY_MODEL_c5cac8ccb3d94adaa14666f32f354d74",
-          "IPY_MODEL_c5cac8ccb3d94adaa14666f32f354d74",
-          "IPY_MODEL_c5cac8ccb3d94adaa14666f32f354d74",
-          "IPY_MODEL_3479b59fab304daeb78b38882c50b578",
-          "IPY_MODEL_3479b59fab304daeb78b38882c50b578"
+          "IPY_MODEL_4fbf19907def49a5aac65d87ad670dd3",
+          "IPY_MODEL_68f9f94cec0645d6ba5d57d9e4bdfde1",
+          "IPY_MODEL_68f9f94cec0645d6ba5d57d9e4bdfde1",
+          "IPY_MODEL_68f9f94cec0645d6ba5d57d9e4bdfde1",
+          "IPY_MODEL_68f9f94cec0645d6ba5d57d9e4bdfde1",
+          "IPY_MODEL_68f9f94cec0645d6ba5d57d9e4bdfde1",
+          "IPY_MODEL_68f9f94cec0645d6ba5d57d9e4bdfde1",
+          "IPY_MODEL_f7b0b01b7bae410ab86071397bab4b27",
+          "IPY_MODEL_f7b0b01b7bae410ab86071397bab4b27"
         ],
-        "layout": "IPY_MODEL_e48a3c2a89f94747af30497e0c2733d6",
+        "layout": "IPY_MODEL_af3d5393da8c4bc7af5a98a2292ed98b",
         "selected_index": 0,
         "tabbable": null,
         "titles": [
@@ -10038,7 +10038,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "tooltip": null
       }
     },
-    "2de4ab8718da4fe09770c7e22ca79328": {
+    "2f5b4b88d5c84e4bb813823f541a5512": {
       "model_name": "DirectionalLinkModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -10051,16 +10051,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_module_version": "2.0.0",
         "_view_name": null,
         "source": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
           "index"
         ],
         "target": [
-          "IPY_MODEL_ef0ff4b00f5345f7ae286d4f8797bb16",
+          "IPY_MODEL_b49a2df0608c4d74bde0fe0e6cec74a5",
           "selected_index"
         ]
       }
     },
-    "5b628226fab54137ae7f66695203f7f3": {
+    "e35cfe53186b4639a2a89fe2e7bd0037": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -10113,7 +10113,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "edcc3ead9901454d99590708c18ea5f5": {
+    "c953d3704696400e8023f6fecbc2eb53": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -10128,15 +10128,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
-          "IPY_MODEL_ef0ff4b00f5345f7ae286d4f8797bb16"
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
+          "IPY_MODEL_b49a2df0608c4d74bde0fe0e6cec74a5"
         ],
-        "layout": "IPY_MODEL_5b628226fab54137ae7f66695203f7f3",
+        "layout": "IPY_MODEL_e35cfe53186b4639a2a89fe2e7bd0037",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "28ef6d36c08c40f5aaec165f04504d1f": {
+    "782ad5a503344cd1b12a93c9a2acd260": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -10189,7 +10189,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "2c9cd5ef6f3046baa863e8363e2d6188": {
+    "bb6b8716fd674d25b0d4fb300f19329e": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -10238,13 +10238,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_28ef6d36c08c40f5aaec165f04504d1f",
+        "layout": "IPY_MODEL_782ad5a503344cd1b12a93c9a2acd260",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "5df88fee6ae74c7d82e48c0e60593f10": {
+    "a2a9ee2af8ed42d2b83e0d66f4b594ec": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -10297,7 +10297,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "75b66933c2664383ae3ab3beff8e4292": {
+    "9b65e118e38545c999c5162e79974899": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -10346,13 +10346,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_5df88fee6ae74c7d82e48c0e60593f10",
+        "layout": "IPY_MODEL_a2a9ee2af8ed42d2b83e0d66f4b594ec",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "68f826050920403aa8e5362524ba2bb5": {
+    "23b109b5b3c84d9988f6b4d506bf4905": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -10405,7 +10405,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "c7c91bbc381844c3b28e0c08dc769c32": {
+    "2b10f58a09f54018bf91899c92227edf": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -10454,13 +10454,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_68f826050920403aa8e5362524ba2bb5",
+        "layout": "IPY_MODEL_23b109b5b3c84d9988f6b4d506bf4905",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "07ae791f7cf2450d8d102586f7dca237": {
+    "304a42516d9e475b95108a0bed1fe558": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -10513,7 +10513,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "a20c15bcc87a44b9babc15ea0911eb18": {
+    "75f23d45d00647719e2952f1cdf9a8fc": {
       "model_name": "StackModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -10528,17 +10528,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "StackView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_2c9cd5ef6f3046baa863e8363e2d6188",
-          "IPY_MODEL_75b66933c2664383ae3ab3beff8e4292",
-          "IPY_MODEL_75b66933c2664383ae3ab3beff8e4292",
-          "IPY_MODEL_75b66933c2664383ae3ab3beff8e4292",
-          "IPY_MODEL_75b66933c2664383ae3ab3beff8e4292",
-          "IPY_MODEL_75b66933c2664383ae3ab3beff8e4292",
-          "IPY_MODEL_75b66933c2664383ae3ab3beff8e4292",
-          "IPY_MODEL_c7c91bbc381844c3b28e0c08dc769c32",
-          "IPY_MODEL_c7c91bbc381844c3b28e0c08dc769c32"
+          "IPY_MODEL_bb6b8716fd674d25b0d4fb300f19329e",
+          "IPY_MODEL_9b65e118e38545c999c5162e79974899",
+          "IPY_MODEL_9b65e118e38545c999c5162e79974899",
+          "IPY_MODEL_9b65e118e38545c999c5162e79974899",
+          "IPY_MODEL_9b65e118e38545c999c5162e79974899",
+          "IPY_MODEL_9b65e118e38545c999c5162e79974899",
+          "IPY_MODEL_9b65e118e38545c999c5162e79974899",
+          "IPY_MODEL_2b10f58a09f54018bf91899c92227edf",
+          "IPY_MODEL_2b10f58a09f54018bf91899c92227edf"
         ],
-        "layout": "IPY_MODEL_07ae791f7cf2450d8d102586f7dca237",
+        "layout": "IPY_MODEL_304a42516d9e475b95108a0bed1fe558",
         "selected_index": 0,
         "tabbable": null,
         "titles": [
@@ -10555,7 +10555,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "tooltip": null
       }
     },
-    "29ef57f203744c1581b0712b76330ef9": {
+    "8308c2c1e64f4c34a2f27e0f72d62ddc": {
       "model_name": "DirectionalLinkModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -10568,16 +10568,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_module_version": "2.0.0",
         "_view_name": null,
         "source": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
           "index"
         ],
         "target": [
-          "IPY_MODEL_a20c15bcc87a44b9babc15ea0911eb18",
+          "IPY_MODEL_75f23d45d00647719e2952f1cdf9a8fc",
           "selected_index"
         ]
       }
     },
-    "44263d5959b543b09f1d395989e88793": {
+    "6454503179fd40fd8425a8ac063cae90": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -10630,7 +10630,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "e7f53a68340947dab61476aaa8b619dd": {
+    "09c2cf82014b4a08aa34f2e090519580": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -10645,15 +10645,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
-          "IPY_MODEL_a20c15bcc87a44b9babc15ea0911eb18"
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
+          "IPY_MODEL_75f23d45d00647719e2952f1cdf9a8fc"
         ],
-        "layout": "IPY_MODEL_44263d5959b543b09f1d395989e88793",
+        "layout": "IPY_MODEL_6454503179fd40fd8425a8ac063cae90",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "e4ea3d8d0f8a4219862ee1260a703523": {
+    "5739db1d410e4c418051f75b901170b7": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -10706,7 +10706,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "d98864a0cd464b50859b5522bab17823": {
+    "4cee76f1ce5240fd83f4c622d3bb7d36": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -10765,13 +10765,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_e4ea3d8d0f8a4219862ee1260a703523",
+        "layout": "IPY_MODEL_5739db1d410e4c418051f75b901170b7",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "8ce0e6fbb53b4bdab20c9596ebce4569": {
+    "732cc97a7f0d4eb5b6134594477de94b": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -10824,7 +10824,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "7f73cf3d99684ccba921b7855e773050": {
+    "96a3677c0d3c4ec7acde7f9f97d4bcaa": {
       "model_name": "ImageModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -10839,7 +10839,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "ImageView",
         "format": "png",
         "height": "",
-        "layout": "IPY_MODEL_8ce0e6fbb53b4bdab20c9596ebce4569",
+        "layout": "IPY_MODEL_732cc97a7f0d4eb5b6134594477de94b",
         "tabbable": null,
         "tooltip": null,
         "width": ""
@@ -10854,7 +10854,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         }
       ]
     },
-    "9c4acb9fadf942eabc4e571b8b611608": {
+    "35bf5b14a028476fba2911b41884261d": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -10907,7 +10907,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "135bfb94f81b40c3a8c86cd353afe8e9": {
+    "32e2fd8df09841adaae73c6a3b740f44": {
       "model_name": "ImageModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -10922,7 +10922,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "ImageView",
         "format": "png",
         "height": "",
-        "layout": "IPY_MODEL_9c4acb9fadf942eabc4e571b8b611608",
+        "layout": "IPY_MODEL_35bf5b14a028476fba2911b41884261d",
         "tabbable": null,
         "tooltip": null,
         "width": ""
@@ -10937,7 +10937,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         }
       ]
     },
-    "af554a7e8d004db2863396fb04b90ab5": {
+    "caf55d978bf74b0ba32ca18cf92ec570": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -10990,7 +10990,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "d1f14f91ddcc42ce9609b3ddcf483ac6": {
+    "ead3763ca77746ee9d1addac48208cc7": {
       "model_name": "ImageModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -11005,7 +11005,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "ImageView",
         "format": "png",
         "height": "",
-        "layout": "IPY_MODEL_af554a7e8d004db2863396fb04b90ab5",
+        "layout": "IPY_MODEL_caf55d978bf74b0ba32ca18cf92ec570",
         "tabbable": null,
         "tooltip": null,
         "width": ""
@@ -11020,7 +11020,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         }
       ]
     },
-    "8be7b67bc0744ebdada042bc5db2c228": {
+    "8ee58a9b7015441e8e51bc57a98be988": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -11073,7 +11073,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "bf0742030f634477bad3547a69f43874": {
+    "ccfe6a1e9b7c4a16b1600c2dad654893": {
       "model_name": "ImageModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -11088,7 +11088,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "ImageView",
         "format": "png",
         "height": "",
-        "layout": "IPY_MODEL_8be7b67bc0744ebdada042bc5db2c228",
+        "layout": "IPY_MODEL_8ee58a9b7015441e8e51bc57a98be988",
         "tabbable": null,
         "tooltip": null,
         "width": ""
@@ -11103,7 +11103,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         }
       ]
     },
-    "02421a5f242846b896ead1e9ffa82e94": {
+    "db648f7d5bea42ea9b139e4de776e725": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -11156,7 +11156,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "c4d71ce90fdb49b6a60881229f99760e": {
+    "641be5cb2cda41568426066c16d18acf": {
       "model_name": "ImageModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -11171,7 +11171,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "ImageView",
         "format": "png",
         "height": "",
-        "layout": "IPY_MODEL_02421a5f242846b896ead1e9ffa82e94",
+        "layout": "IPY_MODEL_db648f7d5bea42ea9b139e4de776e725",
         "tabbable": null,
         "tooltip": null,
         "width": ""
@@ -11186,7 +11186,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         }
       ]
     },
-    "e31e5e2c1578421ca5215db657f0b2b0": {
+    "33b91235a54e40b88d20534d4a65e0fa": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -11239,7 +11239,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "ac33345cf7214801b1fa610ee7a1b98e": {
+    "2c4c7873e4774d8e830405d5ee5f55b4": {
       "model_name": "ImageModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -11254,7 +11254,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "ImageView",
         "format": "png",
         "height": "",
-        "layout": "IPY_MODEL_e31e5e2c1578421ca5215db657f0b2b0",
+        "layout": "IPY_MODEL_33b91235a54e40b88d20534d4a65e0fa",
         "tabbable": null,
         "tooltip": null,
         "width": ""
@@ -11269,7 +11269,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         }
       ]
     },
-    "fbdb2e10bb1d43ff888c2b0b1149ef1f": {
+    "fdc02d03c01a4f59ba3f5f072c67fb25": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -11322,7 +11322,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "9e630157d874478882e8f2c4f24d9f21": {
+    "1f97951418de45d2a6bd26f7b365e0dc": {
       "model_name": "ImageModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -11337,7 +11337,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "ImageView",
         "format": "png",
         "height": "",
-        "layout": "IPY_MODEL_fbdb2e10bb1d43ff888c2b0b1149ef1f",
+        "layout": "IPY_MODEL_fdc02d03c01a4f59ba3f5f072c67fb25",
         "tabbable": null,
         "tooltip": null,
         "width": ""
@@ -11352,7 +11352,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         }
       ]
     },
-    "02ba8ca7f40043a2bfb8fc21b8c877c9": {
+    "2ebff3aabbb3490f90cbae6cf5626a81": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -11405,7 +11405,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "cb3ec1dc83494895aa2a20137eacdafc": {
+    "94c1783a0006458584e37af217603baa": {
       "model_name": "ImageModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -11420,7 +11420,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "ImageView",
         "format": "png",
         "height": "",
-        "layout": "IPY_MODEL_02ba8ca7f40043a2bfb8fc21b8c877c9",
+        "layout": "IPY_MODEL_2ebff3aabbb3490f90cbae6cf5626a81",
         "tabbable": null,
         "tooltip": null,
         "width": ""
@@ -11435,7 +11435,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         }
       ]
     },
-    "de617440b2bf40f881879d236a1a1c58": {
+    "d3061c2346c340efb7f6acd479dfccf4": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -11488,7 +11488,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "6e1bc3e6d8f0492ba77b2776221a9574": {
+    "cc9dd37f626b4716871e7adacc6ac7b7": {
       "model_name": "HTMLStyleModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -11506,7 +11506,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "text_color": null
       }
     },
-    "1c5cfb6bae884eb381ba5496e91d3ef4": {
+    "3ce12dfbdaa74e41a088cbd56e1afacb": {
       "model_name": "HTMLModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -11521,15 +11521,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "HTMLView",
         "description": "",
         "description_allow_html": false,
-        "layout": "IPY_MODEL_de617440b2bf40f881879d236a1a1c58",
+        "layout": "IPY_MODEL_d3061c2346c340efb7f6acd479dfccf4",
         "placeholder": "\u200b",
-        "style": "IPY_MODEL_6e1bc3e6d8f0492ba77b2776221a9574",
+        "style": "IPY_MODEL_cc9dd37f626b4716871e7adacc6ac7b7",
         "tabbable": null,
         "tooltip": null,
         "value": "\u003cp>No results are available for this building configuration.\u003c/p>"
       }
     },
-    "d0d0d8b70a13444f9d61127f446a17c4": {
+    "e27907eeffd04f0db53b04b9dcfa024d": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -11582,7 +11582,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "b9071f8aa12f4180b3415ad5d4c016bd": {
+    "5c2746693faa4c5fa3e16671dda5f1f9": {
       "model_name": "StackModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -11597,17 +11597,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "StackView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_7f73cf3d99684ccba921b7855e773050",
-          "IPY_MODEL_135bfb94f81b40c3a8c86cd353afe8e9",
-          "IPY_MODEL_d1f14f91ddcc42ce9609b3ddcf483ac6",
-          "IPY_MODEL_bf0742030f634477bad3547a69f43874",
-          "IPY_MODEL_c4d71ce90fdb49b6a60881229f99760e",
-          "IPY_MODEL_ac33345cf7214801b1fa610ee7a1b98e",
-          "IPY_MODEL_1c5cfb6bae884eb381ba5496e91d3ef4",
-          "IPY_MODEL_9e630157d874478882e8f2c4f24d9f21",
-          "IPY_MODEL_cb3ec1dc83494895aa2a20137eacdafc"
+          "IPY_MODEL_96a3677c0d3c4ec7acde7f9f97d4bcaa",
+          "IPY_MODEL_32e2fd8df09841adaae73c6a3b740f44",
+          "IPY_MODEL_ead3763ca77746ee9d1addac48208cc7",
+          "IPY_MODEL_ccfe6a1e9b7c4a16b1600c2dad654893",
+          "IPY_MODEL_641be5cb2cda41568426066c16d18acf",
+          "IPY_MODEL_2c4c7873e4774d8e830405d5ee5f55b4",
+          "IPY_MODEL_3ce12dfbdaa74e41a088cbd56e1afacb",
+          "IPY_MODEL_1f97951418de45d2a6bd26f7b365e0dc",
+          "IPY_MODEL_94c1783a0006458584e37af217603baa"
         ],
-        "layout": "IPY_MODEL_d0d0d8b70a13444f9d61127f446a17c4",
+        "layout": "IPY_MODEL_e27907eeffd04f0db53b04b9dcfa024d",
         "selected_index": 0,
         "tabbable": null,
         "titles": [
@@ -11624,7 +11624,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "tooltip": null
       }
     },
-    "07e2f207f74446e58f86337546d07142": {
+    "0b4fe23ef2eb46c6a8dd7b98c4f93d3b": {
       "model_name": "DirectionalLinkModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -11637,16 +11637,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_module_version": "2.0.0",
         "_view_name": null,
         "source": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
           "index"
         ],
         "target": [
-          "IPY_MODEL_b9071f8aa12f4180b3415ad5d4c016bd",
+          "IPY_MODEL_5c2746693faa4c5fa3e16671dda5f1f9",
           "selected_index"
         ]
       }
     },
-    "4466214ad8d34db99d5c4d11180d8f53": {
+    "9f9b9080c8664efba74b4598148fbacd": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -11699,7 +11699,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "33bf606d832b4c56a1cea41dc244a678": {
+    "ff4d1f06fc154923a013cff8f6eee154": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -11714,15 +11714,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
-          "IPY_MODEL_b9071f8aa12f4180b3415ad5d4c016bd"
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
+          "IPY_MODEL_5c2746693faa4c5fa3e16671dda5f1f9"
         ],
-        "layout": "IPY_MODEL_4466214ad8d34db99d5c4d11180d8f53",
+        "layout": "IPY_MODEL_9f9b9080c8664efba74b4598148fbacd",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "1db29a64cb52497984e713d72ffb944f": {
+    "825cc66771254d6380fa2ab73a363ce2": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -11775,7 +11775,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "be813bf4840c41e0a2ee1e4b08688ef4": {
+    "63da6b84e1314fbaa3b80b3f719c351e": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -11826,13 +11826,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_1db29a64cb52497984e713d72ffb944f",
+        "layout": "IPY_MODEL_825cc66771254d6380fa2ab73a363ce2",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "c0a794ff54b94b1c8ce3a31f776f5f0b": {
+    "0b50456e2178480082d3d98cd786a2e0": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -11885,7 +11885,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "ae3f4520dd50442b9038d4684ac13a09": {
+    "a6cc3ba8e1df435da8266b4be8848783": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -11936,13 +11936,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_c0a794ff54b94b1c8ce3a31f776f5f0b",
+        "layout": "IPY_MODEL_0b50456e2178480082d3d98cd786a2e0",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "2167636195dd4ad0a39bf2f68f17fd62": {
+    "d608e029f1d748dfaa751346f4626926": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -11995,7 +11995,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "fa35e98b3efa47f48c2210b0fcd1200b": {
+    "49ca16a11bbc4514892fb2391991d70b": {
       "model_name": "AnyModel",
       "model_module": "anywidget",
       "model_module_version": "~0.11.*",
@@ -12046,13 +12046,13 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "AnyView",
         "caption": "",
         "classes": "display nowrap compact",
-        "layout": "IPY_MODEL_2167636195dd4ad0a39bf2f68f17fd62",
+        "layout": "IPY_MODEL_d608e029f1d748dfaa751346f4626926",
         "selected_rows": [],
         "tabbable": null,
         "tooltip": null
       }
     },
-    "3de2a30852c347898a1e857f16f45412": {
+    "2baf4f7401404cd394898de61e5dccf3": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -12105,7 +12105,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "4f581970623f451db1054fc28c9f37d0": {
+    "62571091d31543b595b8be27e2a065ed": {
       "model_name": "StackModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -12120,17 +12120,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "StackView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_be813bf4840c41e0a2ee1e4b08688ef4",
-          "IPY_MODEL_ae3f4520dd50442b9038d4684ac13a09",
-          "IPY_MODEL_ae3f4520dd50442b9038d4684ac13a09",
-          "IPY_MODEL_ae3f4520dd50442b9038d4684ac13a09",
-          "IPY_MODEL_ae3f4520dd50442b9038d4684ac13a09",
-          "IPY_MODEL_ae3f4520dd50442b9038d4684ac13a09",
-          "IPY_MODEL_ae3f4520dd50442b9038d4684ac13a09",
-          "IPY_MODEL_fa35e98b3efa47f48c2210b0fcd1200b",
-          "IPY_MODEL_fa35e98b3efa47f48c2210b0fcd1200b"
+          "IPY_MODEL_63da6b84e1314fbaa3b80b3f719c351e",
+          "IPY_MODEL_a6cc3ba8e1df435da8266b4be8848783",
+          "IPY_MODEL_a6cc3ba8e1df435da8266b4be8848783",
+          "IPY_MODEL_a6cc3ba8e1df435da8266b4be8848783",
+          "IPY_MODEL_a6cc3ba8e1df435da8266b4be8848783",
+          "IPY_MODEL_a6cc3ba8e1df435da8266b4be8848783",
+          "IPY_MODEL_a6cc3ba8e1df435da8266b4be8848783",
+          "IPY_MODEL_49ca16a11bbc4514892fb2391991d70b",
+          "IPY_MODEL_49ca16a11bbc4514892fb2391991d70b"
         ],
-        "layout": "IPY_MODEL_3de2a30852c347898a1e857f16f45412",
+        "layout": "IPY_MODEL_2baf4f7401404cd394898de61e5dccf3",
         "selected_index": 0,
         "tabbable": null,
         "titles": [
@@ -12147,7 +12147,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "tooltip": null
       }
     },
-    "94b707fc9df64d98bef9c7dbfa72e415": {
+    "8640e96f6dce4319b085a85484eee56a": {
       "model_name": "DirectionalLinkModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -12160,16 +12160,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_module_version": "2.0.0",
         "_view_name": null,
         "source": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
           "index"
         ],
         "target": [
-          "IPY_MODEL_4f581970623f451db1054fc28c9f37d0",
+          "IPY_MODEL_62571091d31543b595b8be27e2a065ed",
           "selected_index"
         ]
       }
     },
-    "9fde793d86394786825fc696d95f20c5": {
+    "732a0c00eb1a4b18b6e9065d327ac31e": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -12222,7 +12222,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "08e04824745d4152b43beebf3e26ecff": {
+    "0859de80e7b74adabe87fd040d58fd28": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -12237,15 +12237,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
-          "IPY_MODEL_4f581970623f451db1054fc28c9f37d0"
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
+          "IPY_MODEL_62571091d31543b595b8be27e2a065ed"
         ],
-        "layout": "IPY_MODEL_9fde793d86394786825fc696d95f20c5",
+        "layout": "IPY_MODEL_732a0c00eb1a4b18b6e9065d327ac31e",
         "tabbable": null,
         "tooltip": null
       }
     },
-    "24978c097cda42ef84bf0e429c7403aa": {
+    "5cde5a002ccb4d64a8b982100dc8c5de": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -12298,7 +12298,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "74c0d6c7e0aa4c629032e8b672a81ba7": {
+    "d8927d1a6c1140d4bd23a24c57f2f2c4": {
       "model_name": "ImageModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -12313,7 +12313,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "ImageView",
         "format": "png",
         "height": "",
-        "layout": "IPY_MODEL_24978c097cda42ef84bf0e429c7403aa",
+        "layout": "IPY_MODEL_5cde5a002ccb4d64a8b982100dc8c5de",
         "tabbable": null,
         "tooltip": null,
         "width": ""
@@ -12328,7 +12328,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         }
       ]
     },
-    "1c5bce9df8f24af1844f456e8ecd5aab": {
+    "5ac1d4529022469d8cf8741ac88d0b55": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -12381,7 +12381,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "24f5a00481984e6e9a39a3b48480885e": {
+    "3ff1f8364ab746a8876e5d046a7acfe1": {
       "model_name": "ImageModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -12396,7 +12396,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "ImageView",
         "format": "png",
         "height": "",
-        "layout": "IPY_MODEL_1c5bce9df8f24af1844f456e8ecd5aab",
+        "layout": "IPY_MODEL_5ac1d4529022469d8cf8741ac88d0b55",
         "tabbable": null,
         "tooltip": null,
         "width": ""
@@ -12411,7 +12411,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         }
       ]
     },
-    "7a810080f94e4096b6c90755a21fbfe0": {
+    "a933446e1ad64996ae1043bc242c5fbf": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -12464,7 +12464,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "217db99d24a84f1dbcfb9125ebb0f004": {
+    "4fe65830c812475b9dcbd8b9785f26f9": {
       "model_name": "ImageModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -12479,7 +12479,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "ImageView",
         "format": "png",
         "height": "",
-        "layout": "IPY_MODEL_7a810080f94e4096b6c90755a21fbfe0",
+        "layout": "IPY_MODEL_a933446e1ad64996ae1043bc242c5fbf",
         "tabbable": null,
         "tooltip": null,
         "width": ""
@@ -12494,7 +12494,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         }
       ]
     },
-    "70786ff978f347dd98c232426680c1cf": {
+    "4ab663790d204ae899a52ba1864701f2": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -12547,7 +12547,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "92e7ac5595684d678788fb11c91bd7d8": {
+    "8290e5bbee464ae78b64bb92704fd463": {
       "model_name": "ImageModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -12562,7 +12562,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "ImageView",
         "format": "png",
         "height": "",
-        "layout": "IPY_MODEL_70786ff978f347dd98c232426680c1cf",
+        "layout": "IPY_MODEL_4ab663790d204ae899a52ba1864701f2",
         "tabbable": null,
         "tooltip": null,
         "width": ""
@@ -12577,7 +12577,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         }
       ]
     },
-    "5d77ff605a7844dfbea556711815178d": {
+    "9d46139b78eb42d8a74ac6fefabdb20e": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -12630,7 +12630,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "40b2f5f85755490a9cd39ca49cc37f94": {
+    "64056c56daa84a59a018f07c2b1d46d8": {
       "model_name": "ImageModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -12645,7 +12645,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "ImageView",
         "format": "png",
         "height": "",
-        "layout": "IPY_MODEL_5d77ff605a7844dfbea556711815178d",
+        "layout": "IPY_MODEL_9d46139b78eb42d8a74ac6fefabdb20e",
         "tabbable": null,
         "tooltip": null,
         "width": ""
@@ -12660,7 +12660,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         }
       ]
     },
-    "012633d5ec384dd09eafd87ab7cd31b1": {
+    "a75253aae056486fab882a8808678412": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -12713,7 +12713,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "f40014a359a3441f8aac9af4100229a7": {
+    "fb58c72c655145ddb83892f66004c417": {
       "model_name": "HTMLStyleModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -12731,7 +12731,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "text_color": null
       }
     },
-    "597c0e1527ee4531897b57d776def1fd": {
+    "d08eb72e75a04b0dae74faba21067934": {
       "model_name": "HTMLModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -12746,15 +12746,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "HTMLView",
         "description": "",
         "description_allow_html": false,
-        "layout": "IPY_MODEL_012633d5ec384dd09eafd87ab7cd31b1",
+        "layout": "IPY_MODEL_a75253aae056486fab882a8808678412",
         "placeholder": "\u200b",
-        "style": "IPY_MODEL_f40014a359a3441f8aac9af4100229a7",
+        "style": "IPY_MODEL_fb58c72c655145ddb83892f66004c417",
         "tabbable": null,
         "tooltip": null,
         "value": "\u003cp>No results are available for this building configuration.\u003c/p>"
       }
     },
-    "90624e5ae8bb48daae32a7862daa131e": {
+    "c86dd6b86cd448beb1cd3f7a93e49d7f": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -12807,7 +12807,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "ce28e6883c2e448db919b454ab147e56": {
+    "9460d307f81744cb84a73255b0cbcc4d": {
       "model_name": "HTMLStyleModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -12825,7 +12825,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "text_color": null
       }
     },
-    "5bf44e12933746eca61cf6d16f3fb69a": {
+    "9487197f37e947d393c2ff31bb376b45": {
       "model_name": "HTMLModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -12840,15 +12840,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "HTMLView",
         "description": "",
         "description_allow_html": false,
-        "layout": "IPY_MODEL_90624e5ae8bb48daae32a7862daa131e",
+        "layout": "IPY_MODEL_c86dd6b86cd448beb1cd3f7a93e49d7f",
         "placeholder": "\u200b",
-        "style": "IPY_MODEL_ce28e6883c2e448db919b454ab147e56",
+        "style": "IPY_MODEL_9460d307f81744cb84a73255b0cbcc4d",
         "tabbable": null,
         "tooltip": null,
         "value": "\u003cp>No results are available for this building configuration.\u003c/p>"
       }
     },
-    "ec73d65bde56410e8083ff0767a5d443": {
+    "eff98cb076654d7e9378da176b245b4f": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -12901,7 +12901,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "01f7e64e7f194d64935ee3b221af396a": {
+    "86ecb3d696d74886af6dafb018e77d92": {
       "model_name": "HTMLStyleModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -12919,7 +12919,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "text_color": null
       }
     },
-    "394d45af118245fa98127594227f06ee": {
+    "9099a6545279483d94a0588c8befe04d": {
       "model_name": "HTMLModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -12934,15 +12934,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "HTMLView",
         "description": "",
         "description_allow_html": false,
-        "layout": "IPY_MODEL_ec73d65bde56410e8083ff0767a5d443",
+        "layout": "IPY_MODEL_eff98cb076654d7e9378da176b245b4f",
         "placeholder": "\u200b",
-        "style": "IPY_MODEL_01f7e64e7f194d64935ee3b221af396a",
+        "style": "IPY_MODEL_86ecb3d696d74886af6dafb018e77d92",
         "tabbable": null,
         "tooltip": null,
         "value": "\u003cp>No results are available for this building configuration.\u003c/p>"
       }
     },
-    "d011691e048748cda18c3a955cf2504a": {
+    "87e80163f8ff433bb582440c32c39a87": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -12995,7 +12995,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": null
       }
     },
-    "b62e7e51776b4041bea71f2527ea5da6": {
+    "6b27f3e89c0741fcba6fc135e30a266a": {
       "model_name": "HTMLStyleModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -13013,7 +13013,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "text_color": null
       }
     },
-    "523f42cdd7744aeab6d7fbaf3e1b8869": {
+    "47122aca37f041be993dfe4c72399704": {
       "model_name": "HTMLModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -13028,15 +13028,15 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "HTMLView",
         "description": "",
         "description_allow_html": false,
-        "layout": "IPY_MODEL_d011691e048748cda18c3a955cf2504a",
+        "layout": "IPY_MODEL_87e80163f8ff433bb582440c32c39a87",
         "placeholder": "\u200b",
-        "style": "IPY_MODEL_b62e7e51776b4041bea71f2527ea5da6",
+        "style": "IPY_MODEL_6b27f3e89c0741fcba6fc135e30a266a",
         "tabbable": null,
         "tooltip": null,
         "value": "\u003cp>No results are available for this building configuration.\u003c/p>"
       }
     },
-    "50016737fec5478bbb0b01b5c0b2b0e8": {
+    "6ccc506e72f9483e87f9c115977d0333": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -13089,7 +13089,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "ee169436b04a4517b415a4184ac1957c": {
+    "9f2494c71b0146a3a0ef6e6618d46496": {
       "model_name": "StackModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -13104,17 +13104,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "StackView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_74c0d6c7e0aa4c629032e8b672a81ba7",
-          "IPY_MODEL_24f5a00481984e6e9a39a3b48480885e",
-          "IPY_MODEL_597c0e1527ee4531897b57d776def1fd",
-          "IPY_MODEL_5bf44e12933746eca61cf6d16f3fb69a",
-          "IPY_MODEL_217db99d24a84f1dbcfb9125ebb0f004",
-          "IPY_MODEL_394d45af118245fa98127594227f06ee",
-          "IPY_MODEL_523f42cdd7744aeab6d7fbaf3e1b8869",
-          "IPY_MODEL_92e7ac5595684d678788fb11c91bd7d8",
-          "IPY_MODEL_40b2f5f85755490a9cd39ca49cc37f94"
+          "IPY_MODEL_d8927d1a6c1140d4bd23a24c57f2f2c4",
+          "IPY_MODEL_3ff1f8364ab746a8876e5d046a7acfe1",
+          "IPY_MODEL_d08eb72e75a04b0dae74faba21067934",
+          "IPY_MODEL_9487197f37e947d393c2ff31bb376b45",
+          "IPY_MODEL_4fe65830c812475b9dcbd8b9785f26f9",
+          "IPY_MODEL_9099a6545279483d94a0588c8befe04d",
+          "IPY_MODEL_47122aca37f041be993dfe4c72399704",
+          "IPY_MODEL_8290e5bbee464ae78b64bb92704fd463",
+          "IPY_MODEL_64056c56daa84a59a018f07c2b1d46d8"
         ],
-        "layout": "IPY_MODEL_50016737fec5478bbb0b01b5c0b2b0e8",
+        "layout": "IPY_MODEL_6ccc506e72f9483e87f9c115977d0333",
         "selected_index": 0,
         "tabbable": null,
         "titles": [
@@ -13131,7 +13131,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "tooltip": null
       }
     },
-    "235e8ce80d134d5080a890b82d2e1ce3": {
+    "990699385380412aad561abaf8aace0f": {
       "model_name": "DirectionalLinkModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -13144,16 +13144,16 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_module_version": "2.0.0",
         "_view_name": null,
         "source": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
           "index"
         ],
         "target": [
-          "IPY_MODEL_ee169436b04a4517b415a4184ac1957c",
+          "IPY_MODEL_9f2494c71b0146a3a0ef6e6618d46496",
           "selected_index"
         ]
       }
     },
-    "a7b0e49b426841c5a19dec7845d4386d": {
+    "68476254c08f48509e5ac08a66707ca0": {
       "model_name": "LayoutModel",
       "model_module": "@jupyter-widgets/base",
       "model_module_version": "2.0.0",
@@ -13206,7 +13206,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "width": "100%"
       }
     },
-    "132fd5e824f0421db4257e3f792c99d9": {
+    "e43312bd5cf844488d6395cbfe4e06bf": {
       "model_name": "VBoxModel",
       "model_module": "@jupyter-widgets/controls",
       "model_module_version": "2.0.0",
@@ -13221,10 +13221,10 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
         "_view_name": "VBoxView",
         "box_style": "",
         "children": [
-          "IPY_MODEL_336a6278033a4430a5751f425f07cf7d",
-          "IPY_MODEL_ee169436b04a4517b415a4184ac1957c"
+          "IPY_MODEL_f086875aef3c4592b1356355de7c4455",
+          "IPY_MODEL_9f2494c71b0146a3a0ef6e6618d46496"
         ],
-        "layout": "IPY_MODEL_a7b0e49b426841c5a19dec7845d4386d",
+        "layout": "IPY_MODEL_68476254c08f48509e5ac08a66707ca0",
         "tabbable": null,
         "tooltip": null
       }

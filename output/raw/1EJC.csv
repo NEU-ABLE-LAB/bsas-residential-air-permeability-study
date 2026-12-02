@@ -1,0 +1,134 @@
+ts,target_pr,bldg_config,fan_range_real,fan_range_dm32,dm32_pr_a,dm32_flow,testo_pr_a,testo_pr_b
+2026-11-25T09:27:00,A 0 Pa initial baseline,Baseline,C8,C8,0.5,,,
+2026-11-25T09:51:00,A 0 Pa initial baseline,Baseline,C8,C8,-0.1,,,-0.2
+2026-11-25T09:51:00,A 0 Pa initial baseline,Baseline,C8,C8,-0.3,,,-0.2
+2026-11-25T09:51:00,A 0 Pa initial baseline,Baseline,C8,C8,-0.3,,,-0.2
+2026-11-25T09:51:00,A 0 Pa initial baseline,Baseline,C8,C8,-0.3,,,-0.2
+2026-11-25T09:52:00,A 0 Pa initial baseline,Baseline,C8,C8,-0.1,,,-0.2
+2026-11-25T09:52:00,A 0 Pa initial baseline,Baseline,C8,C8,-0.3,,,-0.2
+2026-11-25T09:52:00,A 0 Pa initial baseline,Baseline,C8,C8,-0.1,,,-0.2
+2026-11-25T09:53:00,A 0 Pa initial baseline,Baseline,C8,C8,0.0,,,-0.1
+2026-11-25T09:53:00,A 0 Pa initial baseline,Baseline,C8,C8,-0.3,,,-0.2
+2026-11-25T09:53:00,A 0 Pa initial baseline,Baseline,C8,C8,-0.1,,,-0.1
+2026-11-25T09:54:00,A 0 Pa initial baseline,Baseline,C8,C8,-0.3,,,-0.2
+2026-11-25T10:04:00,,,,,-2.3,1435.0,,-0.1
+2026-11-25T10:09:00,B 10 Pa depr up,depressurization with unknown vent tape,B,C8,-7.9,1418.0,,292.9
+2026-11-25T10:34:00,B 10 Pa depr up,depressurization with unknown vent tape,B,C8,-9.4,817.0,,104.4
+2026-11-25T10:35:00,B 10 Pa depr up,depressurization with unknown vent tape,B,C8,-10.2,821.7,,106.1
+2026-11-25T10:35:00,B 10 Pa depr up,depressurization with unknown vent tape,B,C8,-10.2,821.7,,105.0
+2026-11-25T10:35:00,B 10 Pa depr up,depressurization with unknown vent tape,B,C8,-10.5,815.5,,104.9
+2026-11-25T10:36:00,B 10 Pa depr up,depressurization with unknown vent tape,B,C8,-9.2,813.9,,102.2
+2026-11-25T10:36:00,B 10 Pa depr up,depressurization with unknown vent tape,B,C8,-9.2,813.1,,105.0
+2026-11-25T10:36:00,B 10 Pa depr up,depressurization with unknown vent tape,B,C8,-10.5,814.8,,104.3
+2026-11-25T10:37:00,B 10 Pa depr up,depressurization with unknown vent tape,B,C8,-10.7,812.5,,104.1
+2026-11-25T10:37:00,C 20 Pa depr up,depressurization with unknown vent tape,B,C8,-19.6,1216.0,,221.2
+2026-11-25T10:38:00,C 20 Pa depr up,depressurization with unknown vent tape,B,C8,-19.6,1214.0,,220.8
+2026-11-25T10:38:00,C 20 Pa depr up,depressurization with unknown vent tape,B,C8,-20.1,1213.0,,220.1
+2026-11-25T10:38:00,C 20 Pa depr up,depressurization with unknown vent tape,B,C8,-19.0,1214.0,,223.2
+2026-11-25T10:39:00,C 20 Pa depr up,depressurization with unknown vent tape,B,C8,-18.8,1220.0,,219.6
+2026-11-25T10:39:00,C 20 Pa depr up,depressurization with unknown vent tape,B,C8,-19.2,1219.0,,222.1
+2026-11-25T10:39:00,C 20 Pa depr up,depressurization with unknown vent tape,B,C8,-19.0,1219.0,,224.4
+2026-11-25T10:40:00,C 20 Pa depr up,depressurization with unknown vent tape,B,C8,-18.8,1220.0,,222.6
+2026-11-25T10:40:00,C 20 Pa depr up,depressurization with unknown vent tape,B,C8,-19.2,1219.0,,222.9
+2026-11-25T10:40:00,C 20 Pa depr up,depressurization with unknown vent tape,B,C8,-19.2,1225.0,,224.8
+2026-11-25T10:41:00,C 20 Pa depr up,depressurization with unknown vent tape,B,C8,-19.8,1220.0,,223.5
+2026-11-25T10:41:00,C 20 Pa depr up,depressurization with unknown vent tape,B,C8,-19.0,1224.0,,223.4
+2026-11-25T10:41:00,C 20 Pa depr up,depressurization with unknown vent tape,B,C8,-19.0,1223.0,,224.5
+2026-11-25T10:42:00,C 20 Pa depr up,depressurization with unknown vent tape,B,C8,-19.2,1226.0,,223.6
+2026-11-25T10:45:00,D 30 Pa depr up,depressurization with unknown vent tape,A,C8,-30.1,959.4,,140.8
+2026-11-25T10:46:00,D 30 Pa depr up,depressurization with unknown vent tape,A,C8,-30.9,903.5,,127.5
+2026-11-25T10:47:00,D 30 Pa depr up,depressurization with unknown vent tape,A,C8,-28.6,906.2,,127.8
+2026-11-25T10:47:00,D 30 Pa depr up,depressurization with unknown vent tape,A,C8,-30.5,932.8,,135.1
+2026-11-25T10:48:00,D 30 Pa depr up,depressurization with unknown vent tape,A,C8,-31.1,932.2,,135.3
+2026-11-25T10:54:00,D 30 Pa depr up,depressurization with unknown vent tape,A,C8,-29.7,940.4,,136.3
+2026-11-25T10:54:00,D 30 Pa depr up,depressurization with unknown vent tape,A,C8,-29.5,939.0,,135.4
+2026-11-25T10:55:00,D 30 Pa depr up,depressurization with unknown vent tape,A,C8,-29.5,943.1,,140.5
+2026-11-25T10:55:00,D 30 Pa depr up,depressurization with unknown vent tape,A,C8,-29.4,936.9,,134.0
+2026-11-25T10:55:00,D 30 Pa depr up,depressurization with unknown vent tape,A,C8,-30.3,937.0,,135.3
+2026-11-25T10:56:00,D 30 Pa depr up,depressurization with unknown vent tape,A,C8,-29.9,937.6,,137.8
+2026-11-25T10:56:00,D 30 Pa depr up,depressurization with unknown vent tape,A,C8,-29.4,929.3,,133.0
+2026-11-25T10:56:00,D 30 Pa depr up,depressurization with unknown vent tape,A,C8,-29.2,932.1,,134.0
+2026-11-25T10:57:00,D 30 Pa depr up,depressurization with unknown vent tape,A,C8,-28.8,932.7,,134.1
+2026-11-25T10:57:00,D 30 Pa depr up,depressurization with unknown vent tape,A,C8,-28.6,937.5,,134.5
+2026-11-25T10:57:00,D 30 Pa depr up,depressurization with unknown vent tape,A,C8,-29.4,932.1,,133.3
+2026-11-25T11:01:00,E 40 Pa depr up,depressurization with unknown vent tape,Open,C8,-39.5,544.8,,46.7
+2026-11-25T11:01:00,E 40 Pa depr up,depressurization with unknown vent tape,Open,C8,-39.7,550.4,,45.7
+2026-11-25T11:02:00,E 40 Pa depr up,depressurization with unknown vent tape,Open,C8,-39.9,554.7,,48.5
+2026-11-25T11:02:00,E 40 Pa depr up,depressurization with unknown vent tape,Open,C8,-39.7,553.6,,46.8
+2026-11-25T11:02:00,E 40 Pa depr up,depressurization with unknown vent tape,Open,C8,-39.7,544.9,,45.3
+2026-11-25T11:02:00,E 40 Pa depr up,depressurization with unknown vent tape,Open,C8,-39.5,542.6,,46.5
+2026-11-25T11:03:00,E 40 Pa depr up,depressurization with unknown vent tape,Open,C8,-39.9,546.0,,47.7
+2026-11-25T11:03:00,E 40 Pa depr up,depressurization with unknown vent tape,Open,C8,-40.3,553.7,,48.3
+2026-11-25T11:03:00,E 40 Pa depr up,depressurization with unknown vent tape,Open,C8,-39.5,548.1,,45.9
+2026-11-25T11:04:00,E 40 Pa depr up,depressurization with unknown vent tape,Open,C8,-43.1,531.8,,45.9
+2026-11-25T11:04:00,E 40 Pa depr up,depressurization with unknown vent tape,Open,C8,-41.2,545.0,,46.7
+2026-11-25T11:04:00,E 40 Pa depr up,depressurization with unknown vent tape,Open,C8,-39.3,541.5,,46.7
+2026-11-25T11:06:00,F 50 Pa depr up,depressurization with unknown vent tape,Open,C8,-48.0,611.7,,60.9
+2026-11-25T11:06:00,F 50 Pa depr up,depressurization with unknown vent tape,Open,C8,-49.9,624.7,,60.1
+2026-11-25T11:07:00,F 50 Pa depr up,depressurization with unknown vent tape,Open,C8,-50.8,627.7,,61.5
+2026-11-25T11:07:00,F 50 Pa depr up,depressurization with unknown vent tape,Open,C8,-49.3,627.5,,60.3
+2026-11-25T11:07:00,F 50 Pa depr up,depressurization with unknown vent tape,Open,C8,-49.9,622.7,,60.6
+2026-11-25T11:08:00,F 50 Pa depr up,depressurization with unknown vent tape,Open,C8,-50.2,629.6,,61.5
+2026-11-25T11:08:00,F 50 Pa depr up,depressurization with unknown vent tape,Open,C8,-50.4,627.6,,62.5
+2026-11-25T11:08:00,F 50 Pa depr up,depressurization with unknown vent tape,Open,C8,-49.7,633.4,,62.7
+2026-11-25T11:09:00,F 50 Pa depr up,depressurization with unknown vent tape,Open,C8,-49.7,632.4,,59.0
+2026-11-25T11:09:00,F 50 Pa depr up,depressurization with unknown vent tape,Open,C8,-49.3,633.3,,62.3
+2026-11-25T11:09:00,F 50 Pa depr up,depressurization with unknown vent tape,Open,C8,-50.2,633.4,,62.4
+2026-11-25T11:10:00,F 50 Pa depr up,depressurization with unknown vent tape,Open,C8,-49.9,634.3,,62.4
+2026-11-25T11:10:00,F 50 Pa depr up,depressurization with unknown vent tape,Open,C8,-50.6,627.7,,63.0
+2026-11-25T11:10:00,F 50 Pa depr up,depressurization with unknown vent tape,Open,C8,-50.1,631.5,,61.8
+2026-11-25T11:11:00,F 50 Pa depr up,depressurization with unknown vent tape,Open,C8,-50.8,629.6,,61.6
+2026-11-25T11:22:00,G 50 Pa pres down,pressurization with tape,Open,C8,52.1,645.1,,127.5
+2026-11-25T11:22:00,G 50 Pa pres down,pressurization with tape,Open,C8,52.5,655.4,,122.9
+2026-11-25T11:23:00,G 50 Pa pres down,pressurization with tape,Open,C8,53.3,626.9,,106.4
+2026-11-25T11:23:00,G 50 Pa pres down,pressurization with tape,Open,C8,52.3,619.0,,122.7
+2026-11-25T11:23:00,G 50 Pa pres down,pressurization with tape,Open,C8,52.5,625.9,,115.3
+2026-11-25T11:24:00,G 50 Pa pres down,pressurization with tape,Open,C8,52.3,632.7,,115.8
+2026-11-25T11:24:00,G 50 Pa pres down,pressurization with tape,Open,C8,52.9,625.9,,117.6
+2026-11-25T11:24:00,G 50 Pa pres down,pressurization with tape,Open,C8,53.4,621.1,,119.1
+2026-11-25T11:25:00,G 50 Pa pres down,pressurization with tape,Open,C8,52.5,631.1,,108.7
+2026-11-25T11:25:00,G 50 Pa pres down,pressurization with tape,Open,C8,53.1,605.2,,108.2
+2026-11-25T11:26:00,H 40 Pa pres down,pressurization with tape,Open,C8,40.5,553.7,,87.9
+2026-11-25T11:27:00,H 40 Pa pres down,pressurization with tape,Open,C8,41.0,552.7,,89.4
+2026-11-25T11:27:00,H 40 Pa pres down,pressurization with tape,Open,C8,41.4,533.9,,86.0
+2026-11-25T11:27:00,H 40 Pa pres down,pressurization with tape,Open,C8,41.0,562.4,,92.9
+2026-11-25T11:28:00,H 40 Pa pres down,pressurization with tape,Open,C8,40.6,553.7,,90.0
+2026-11-25T11:28:00,H 40 Pa pres down,pressurization with tape,Open,C8,38.8,551.3,,84.1
+2026-11-25T11:28:00,H 40 Pa pres down,pressurization with tape,Open,C8,39.3,577.1,,94.4
+2026-11-25T11:29:00,H 40 Pa pres down,pressurization with tape,Open,C8,40.3,567.7,,99.7
+2026-11-25T11:29:00,H 40 Pa pres down,pressurization with tape,Open,C8,39.9,555.8,,89.6
+2026-11-25T11:29:00,H 40 Pa pres down,pressurization with tape,Open,C8,40.1,563.4,,94.6
+2026-11-25T11:30:00,H 40 Pa pres down,pressurization with tape,Open,C8,39.9,540.4,,88.7
+2026-11-25T11:30:00,H 40 Pa pres down,pressurization with tape,Open,C8,41.0,538.3,,81.6
+2026-11-25T11:34:00,I 30 Pa pres down,pressurization with tape,A,C8,29.4,907.6,,148.8
+2026-11-25T11:35:00,I 30 Pa pres down,pressurization with tape,A,C8,29.5,,,159.0
+2026-11-25T11:35:00,I 30 Pa pres down,pressurization with tape,A,C8,28.6,,,155.8
+2026-11-25T11:35:00,I 30 Pa pres down,pressurization with tape,A,C8,28.4,955.3,,169.9
+2026-11-25T11:36:00,I 30 Pa pres down,pressurization with tape,A,C8,31.2,928.0,,178.0
+2026-11-25T11:36:00,I 30 Pa pres down,pressurization with tape,A,C8,29.9,921.7,,163.7
+2026-11-25T11:37:00,I 30 Pa pres down,pressurization with tape,A,C8,30.3,907.0,,159.4
+2026-11-25T11:37:00,I 30 Pa pres down,pressurization with tape,A,C8,29.7,897.7,,153.5
+2026-11-25T11:37:00,I 30 Pa pres down,pressurization with tape,A,C8,29.5,903.4,,154.9
+2026-11-25T11:38:00,I 30 Pa pres down,pressurization with tape,A,C8,27.5,920.8,,159.5
+2026-11-25T11:38:00,I 30 Pa pres down,pressurization with tape,A,C8,28.8,894.8,,156.8
+2026-11-25T11:43:00,J 20 Pa pres down,pressurization with tape,B,C8,19.6,1190.0,,231.9
+2026-11-25T11:44:00,J 20 Pa pres down,pressurization with tape,B,C8,19.2,1197.0,,233.5
+2026-11-25T11:44:00,J 20 Pa pres down,pressurization with tape,B,C8,19.0,1197.0,,232.5
+2026-11-25T11:44:00,J 20 Pa pres down,pressurization with tape,B,C8,19.2,1192.0,,231.8
+2026-11-25T11:45:00,J 20 Pa pres down,pressurization with tape,B,C8,19.0,1195.0,,233.4
+2026-11-25T11:45:00,J 20 Pa pres down,pressurization with tape,B,C8,19.8,,,233.8
+2026-11-25T11:45:00,J 20 Pa pres down,pressurization with tape,B,C8,19.4,1212.0,,238.0
+2026-11-25T11:46:00,J 20 Pa pres down,pressurization with tape,B,C8,19.0,1199.0,,231.2
+2026-11-25T11:46:00,J 20 Pa pres down,pressurization with tape,B,C8,20.3,1227.0,,250.5
+2026-11-25T11:46:00,J 20 Pa pres down,pressurization with tape,B,C8,19.6,1206.0,,246.8
+2026-11-25T11:47:00,J 20 Pa pres down,pressurization with tape,B,C8,19.8,1226.0,,235.8
+2026-11-25T11:48:00,K 10 Pa pres down,pressurization with tape,B,C8,10.5,832.4,,113.5
+2026-11-25T11:49:00,K 10 Pa pres down,pressurization with tape,B,C8,9.6,816.2,,112.5
+2026-11-25T11:49:00,K 10 Pa pres down,pressurization with tape,B,C8,11.3,827.9,,116.4
+2026-11-25T11:49:00,K 10 Pa pres down,pressurization with tape,B,C8,10.9,819.4,,115.7
+2026-11-25T11:50:00,K 10 Pa pres down,pressurization with tape,B,C8,9.6,834.6,,120.0
+2026-11-25T11:50:00,K 10 Pa pres down,pressurization with tape,B,C8,10.0,846.6,,124.0
+2026-11-25T11:50:00,K 10 Pa pres down,pressurization with tape,B,C8,10.7,847.4,,126.4
+2026-11-25T11:51:00,K 10 Pa pres down,pressurization with tape,B,C8,6.4,844.9,,125.8
+2026-11-25T11:51:00,K 10 Pa pres down,pressurization with tape,B,C8,8.5,851.0,,123.2
+2026-11-25T11:51:00,K 10 Pa pres down,pressurization with tape,B,C8,9.6,846.6,,120.6
