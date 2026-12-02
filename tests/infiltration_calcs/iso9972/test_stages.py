@@ -496,13 +496,13 @@ def test_stage_displays_select_inputs_outputs_and_summary_location(
         {"ABCD": fitted, "EMPTY": FittedMeasurements.empty()}
     )
     tabs, caption = shown
+    assert "all input rows" in caption.data
     assert "relative_flow_residual" in tabs.stack.children[0].df
     assert set(summaries.pop().Variable) == {
         "fit_diagnostic_reason",
         "used_in_fit",
     }
     _close(tabs)
-    caption.close()
     shown.clear()
     iso9972.display_fit_results({"ABCD": fits})
     tabs = shown.pop()

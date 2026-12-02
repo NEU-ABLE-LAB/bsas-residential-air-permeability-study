@@ -7,7 +7,7 @@ Run the following commands from the repository root.
 ## Set up documentation tools
 
 ```shell
-uv sync --locked --extra docs --extra dev
+uv sync --locked --extra docs --extra dev --extra notebook
 uv pip install -e .
 ```
 
@@ -26,6 +26,12 @@ root as the working directory. It replaces `docs/analysis.md` only after
 execution and export succeed, leaving the source notebook unchanged. It
 captures plots, tables, and widget state while hiding code and execution
 prompts. Rendering errors return a nonzero status and preserve the previous page.
+Execution also runs the notebook's separate CSV export cells and saves figures
+under the configured output root. These generated directories remain outside
+`docs/` and are excluded from Git and package distributions. Do not copy them
+into documentation sources or publish private results. Embedded notebook plots
+and tables remain part of the rendered analysis page, so review that page before
+publishing a run against private inputs.
 Add the cell tag `hide-cell-in-docs` to omit a whole cell from the exported
 page. Tagged code cells still execute, so later cells can use their results.
 

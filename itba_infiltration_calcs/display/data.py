@@ -1,5 +1,8 @@
 """Display blower-door measurements and their field descriptions."""
 
+from collections.abc import Sequence
+from pathlib import Path
+
 from IPython.display import display
 from itables import show
 from itables.widget import ITable
@@ -7,6 +10,7 @@ from pandera.typing import DataFrame
 
 from itba_infiltration_calcs.data.gsheets.data import TestData
 
+from .colab import requires_interactive_widgets
 from .selection import ResultSelector
 
 DISPLAY_TEST_DATA_COLUMNS = list(TestData.to_schema().columns)
@@ -31,11 +35,13 @@ def display_data(data_items: DataFrame[TestData]) -> None:
     show(TestData.validate(data_items), maxBytes=0, maxColumns=0)
 
 
+@requires_interactive_widgets
 def display_all_data(
     spreadsheet_ids: list[str],
     data_items: list[DataFrame[TestData]],
     *,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
 ) -> None:
     """Select each building's complete measurement dataframe with a dropdown.
 
@@ -44,6 +50,8 @@ def display_all_data(
         data_items: Measurement dataframes returned by :func:`read_all_data`.
 
     Pass a shared ``selector`` to synchronize this result with other outputs.
+    CSV export is a separate call. Pass its returned ``exported_paths`` to
+    identify saved results in the Colab notice; this function writes no files.
     Each dataframe is rendered as a native :class:`itables.widget.ITable` child
     of a Stack, with all columns and no table-size limit. This uses the
     widget renderer rather than HTML scripts captured in an output widget. All

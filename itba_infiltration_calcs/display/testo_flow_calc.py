@@ -2,17 +2,22 @@
 
 from __future__ import annotations
 
-import ipywidgets as widgets
+from collections.abc import Sequence
+from os import PathLike
+from pathlib import Path
+
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-from IPython.display import display
+from IPython.display import HTML, display
 from itables import show
 from itables.widget import ITable
 from pandera.typing import DataFrame
 
 from itba_infiltration_calcs.data.testo_flow_calc import TestoFlowData
+from itba_infiltration_calcs.export import save_figure
 
+from .colab import requires_interactive_widgets
 from .flow_outcomes import (
     SUMMARY_CAPTION,
     building_outcome_statistics,
@@ -61,7 +66,7 @@ def display_testo_flow(data: DataFrame[TestoFlowData]) -> None:
     show(
         frame.loc[_show_row(frame), _DISPLAY_COLUMNS], maxBytes=0, maxColumns=0
     )
-    display(widgets.HTML(value=f"<p>{SUMMARY_CAPTION}</p>"))  # type: ignore[no-untyped-call]
+    display(HTML(data=f"<p>{SUMMARY_CAPTION}</p>"))  # type: ignore[no-untyped-call]
     show(
         outcome_statistics(frame, "testo_flow_error_message"),
         maxBytes=0,
@@ -76,6 +81,8 @@ def display_all_testo_flows(
     data_items: list[DataFrame[TestoFlowData]],
     *,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
+    summary: pd.DataFrame | None = None,
 ) -> None:
     """Select building-level Testo comparisons, preserving input order.
 
@@ -89,21 +96,14 @@ def display_all_testo_flows(
     building_ids = [spreadsheet_id[:4] for spreadsheet_id in spreadsheet_ids]
     if len(set(building_ids)) != len(building_ids):
         raise ValueError("Building IDs must be unique after shortening")
-    tables = [
-        ITable(
-            frame.loc[_show_row(frame), _DISPLAY_COLUMNS],
-            maxBytes=0,
-            maxColumns=0,
-        )
-        for frame in frames
-    ]
-    selection = selector or ResultSelector.from_frames(
-        dict(zip(building_ids, frames, strict=True))
+    _display_tables(
+        building_ids, frames, selector=selector, exported_paths=exported_paths
     )
-    display(selection.view(dict(zip(building_ids, tables, strict=True))))  # type: ignore[no-untyped-call]
-    display(widgets.HTML(value=f"<p>{SUMMARY_CAPTION}</p>"))  # type: ignore[no-untyped-call]
+    display(HTML(data=f"<p>{SUMMARY_CAPTION}</p>"))  # type: ignore[no-untyped-call]
     show(
-        building_outcome_statistics(
+        summary
+        if summary is not None
+        else building_outcome_statistics(
             dict(zip(building_ids, frames, strict=True)),
             "testo_flow_error_message",
         ),
@@ -115,12 +115,17 @@ def display_all_testo_flows(
 
 
 def plot_all_testo_flows(
-    spreadsheet_ids: list[str], data_items: list[DataFrame[TestoFlowData]]
+    spreadsheet_ids: list[str],
+    data_items: list[DataFrame[TestoFlowData]],
+    *,
+    output_dir: str | PathLike[str] = "output",
 ) -> None:
     """Plot signed percent errors in Testo flow relative to corrected DM32.
 
     The error is 100 * (Testo - DM32) / DM32. Finite flow pairs with a
     nonzero DM32 reference are grouped by building in a stacked histogram.
+    Save ``figures/testo_flow_errors.png`` under ``output_dir`` before display,
+    including in Colab. No figure is generated when no valid pairs exist.
 
     Raises:
         ValueError: If IDs and frames differ in length or shortened IDs repeat.
@@ -157,5 +162,31 @@ def plot_all_testo_flows(
     )
     ax.legend(title="Building")
     fig.tight_layout()
-    plt.show()
-    plt.close(fig)
+    try:
+        save_figure(fig, "testo_flow_errors", output_dir=output_dir)
+        plt.show()
+    finally:
+        plt.close(fig)
+
+
+@requires_interactive_widgets
+def _display_tables(
+    building_ids: list[str],
+    frames: list[DataFrame[TestoFlowData]],
+    *,
+    selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
+) -> None:
+    """Render only the selector; standalone summaries also work in Colab."""
+    tables = [
+        ITable(
+            frame.loc[_show_row(frame), _DISPLAY_COLUMNS],
+            maxBytes=0,
+            maxColumns=0,
+        )
+        for frame in frames
+    ]
+    selection = selector or ResultSelector.from_frames(
+        dict(zip(building_ids, frames, strict=True))
+    )
+    display(selection.view(dict(zip(building_ids, tables, strict=True))))  # type: ignore[no-untyped-call]

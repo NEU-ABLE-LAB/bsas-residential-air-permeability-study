@@ -15,13 +15,24 @@ results, open [Analysis](analysis.md).
    open the **Secrets** panel (key icon), add `ITBA_SPREADSHEET_IDS`, and enable
    **Notebook access**. Set `source = "web"` before running.
 3. Choose **Runtime > Run all**. The setup cell installs the package and its
-   dependencies, seeds the public cache, loads the optional secret, and enables
-   interactive tables.
+   dependencies, seeds the public cache, and loads the optional secret.
+
+**Interactive results:** Some interactive tables and plots require Jupyter
+widget features that are not currently supported in Google Colab. These
+displays are automatically skipped, but all data processing and scientific
+calculations remain available. Separate export cells save complete analysis
+tables as CSVs under `output/processed/`, and plot calls save PNGs under
+`output/figures/`. Open the **Files** panel to view or download these results.
+To explore the complete interactive results,
+run the notebook locally or view the rendered notebook in the
+[project documentation](analysis.md).
 
 The Colab setup installs from GitHub's
 `main` branch using `pyproject.toml` dependencies, rather than `uv.lock`.
 The runtime's files are temporary: download updated CSVs from `output/raw/`
-before deleting the runtime if you need to retain or contribute them.
+before deleting the runtime if you need to retain or contribute them. Download
+any generated analysis CSVs and figures you wish to keep as well. If dependency
+installation requires a session restart, restart it and run all cells again.
 
 ## Run locally
 
@@ -34,13 +45,13 @@ extensions. From a terminal:
 ```shell
 git clone https://github.com/NEU-ABLE-LAB/bsas-residential-air-permeability-study.git
 cd bsas-residential-air-permeability-study
-uv sync --locked
+uv sync --locked --extra notebook
 uv pip install -e .
 ```
 
-The environment includes the notebook kernel and widget dependencies; your
-editor supplies the notebook interface. The editable package install supports
-the notebook's automatic reloading of package changes.
+The `notebook` extra installs the kernel; the package provides the widget
+dependencies, and your editor supplies the notebook interface. The editable
+package install supports the notebook's automatic reloading of package changes.
 
 For a web refresh, set `ITBA_SPREADSHEET_IDS` before launching the notebook
 environment. In PowerShell:
@@ -72,6 +83,23 @@ To turn the analysis into the published documentation, follow the
 logic belongs in `itba_infiltration_calcs`; see
 [Development](contributing/development.md) to change it or add notebook
 dependencies.
+
+
+
+## Generated analysis outputs
+
+Each run saves results under the configured `output_dir` (default: `output`):
+
+```text
+output/
+  raw/         # Sanitized data pull from gsheets
+  processed/   # Complete analysis DataFrames and displayed summaries
+  figures/     # PNG plots
+```
+
+Only the contents of the `output/raw/` directory are committed to the git
+repository so that the analysis can run without access to the gsheets.
+All other results are ignored by git, but can be recreated by running the notebook.
 
 
 ## Analysis input data
@@ -168,7 +196,8 @@ output_dir = "output"
 source = "auto"
 ```
 
-`output_dir` is the parent directory of the `raw/` input cache.
+`output_dir` is the parent directory of the `raw/` input cache and the generated
+`processed/` and `figures/` directories.
 
 | `source` | Behavior |
 | -------- | -------- |

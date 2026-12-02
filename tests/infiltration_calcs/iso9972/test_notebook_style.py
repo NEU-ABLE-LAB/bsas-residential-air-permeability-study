@@ -91,8 +91,8 @@ def test_default_and_optional_diagnostic_tabs(
     before = frames["ABCD"].copy(deep=True)
     iso9972.display_all_iso_measurements(frames)
     tabs, caption = shown
+    assert "all input rows" in caption.data
     shown.clear()
-    caption.close()
     assert tabs.selector.labels == ("ABCD", "EFGH")
     assert len(tabs.stack.children[0].df) == 1
     assert tabs.stack.children[1].df.empty
@@ -110,16 +110,16 @@ def test_default_and_optional_diagnostic_tabs(
     close_tabs(tabs)
     iso9972.display_all_iso_measurements(frames, diagnostics=True)
     tabs, caption = shown
+    assert "all input rows" in caption.data
     shown.clear()
-    caption.close()
     assert "baseline_before_mean_pa" in tabs.stack.children[0].df
     close_tabs(tabs)
     iso9972.display_all_iso_measurements(
         frames, columns=["instrument", "baseline_offset_pa"]
     )
     tabs, caption = shown
+    assert "all input rows" in caption.data
     shown.clear()
-    caption.close()
     assert list(tabs.stack.children[0].df) == [
         "instrument",
         "baseline_offset_pa",
@@ -232,15 +232,25 @@ def test_notebook_has_separate_describe_calculate_display_stages():
     indexes = [code.index(c) for c in calculations]
     assert indexes == sorted(indexes)
     for i in indexes:
-        assert code[i - 1].startswith("display_df_model(")
-        assert code[i + 1].startswith("display_")
+        assert code[i - 1].startswith("display_descriptions(")
+        following = code[i + 1 :]
+        export_offset = next(
+            j for j, cell in enumerate(following) if "_paths = " in cell
+        )
+        display_offset = next(
+            j
+            for j, cell in enumerate(following)
+            if cell.startswith("display_")
+        )
+        assert export_offset < display_offset
+        assert "save_dataframe" in following[export_offset]
     curves = code.index(
-        "plot_iso_results(corrected_measurements, leakage_results, selector=result_selector)"
+        "plot_iso_results(corrected_measurements, leakage_results, selector=result_selector, output_dir=output_dir)"
     )
     assert indexes[-2] < curves < indexes[-1]
     assert (
         code[-1]
-        == "plot_iso_residuals(fitted_measurements, selector=result_selector)"
+        == "plot_iso_residuals(fitted_measurements, selector=result_selector, output_dir=output_dir)"
     )
     assert not any(
         "iso_results =" in c or "calculate_all_available_flows" in c
@@ -249,7 +259,12 @@ def test_notebook_has_separate_describe_calculate_display_stages():
 
 
 def test_plot_valid_and_unusable_configurations(
-    monkeypatch, capsys, instrument_frame, iso_pipeline, metadata_frame
+    monkeypatch,
+    capsys,
+    instrument_frame,
+    iso_pipeline,
+    metadata_frame,
+    tmp_path,
 ):
     import matplotlib
 
@@ -305,7 +320,7 @@ def test_plot_valid_and_unusable_configurations(
         ]
         for key, frame in frames.items()
     }
-    iso9972.plot_iso_results(corrected, fits)
+    iso9972.plot_iso_results(corrected, fits, output_dir=tmp_path)
     assert len(shown) == 1
     assert len(shown[0].axes) == 1
     assert shown[0].axes[0].get_ylabel() == "Envelope flow (m³/h)"
@@ -322,7 +337,7 @@ def test_plot_valid_and_unusable_configurations(
     assert not plt.fignum_exists(shown[0].number)
     close_tabs(tabs)
     shown.clear()
-    iso9972.plot_iso_residuals(frames)
+    iso9972.plot_iso_residuals(frames, output_dir=tmp_path)
     assert len(shown) == 1
     assert [ax.get_ylabel() for ax in shown[0].axes] == [
         "Log flow residual",
@@ -338,7 +353,12 @@ def test_plot_valid_and_unusable_configurations(
 
 @pytest.mark.parametrize("plot_kind", ["results", "residuals"])
 def test_plot_tabs_preserve_configuration_order_and_saved_images(
-    monkeypatch, instrument_frame, iso_pipeline, metadata_frame, plot_kind
+    monkeypatch,
+    instrument_frame,
+    iso_pipeline,
+    metadata_frame,
+    plot_kind,
+    tmp_path,
 ):
     import base64
 
@@ -387,9 +407,9 @@ def test_plot_tabs_preserve_configuration_order_and_saved_images(
             )
             for key, frame in measurements.items()
         }
-        iso9972.plot_iso_results(corrected, fits)
+        iso9972.plot_iso_results(corrected, fits, output_dir=tmp_path)
     else:
-        iso9972.plot_iso_residuals(measurements)
+        iso9972.plot_iso_residuals(measurements, output_dir=tmp_path)
     tabs = shown[0]
     try:
         assert len(shown) == 1
@@ -420,11 +440,11 @@ def test_plot_tabs_preserve_configuration_order_and_saved_images(
         close_tabs(tabs)
 
 
-def test_empty_plot_inputs_display_empty_tabs(monkeypatch):
+def test_empty_plot_inputs_display_empty_tabs(monkeypatch, tmp_path):
     shown = []
     monkeypatch.setattr(iso9972, "display", shown.append)
-    iso9972.plot_iso_results({}, {})
-    iso9972.plot_iso_residuals({})
+    iso9972.plot_iso_results({}, {}, output_dir=tmp_path)
+    iso9972.plot_iso_residuals({}, output_dir=tmp_path)
     for tabs in shown:
         assert tabs.selector.labels == tabs.stack.children == ()
         close_tabs(tabs)

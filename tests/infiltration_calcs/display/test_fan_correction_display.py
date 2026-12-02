@@ -99,12 +99,11 @@ def test_building_tabs_use_filtered_native_tables(monkeypatch):
         assert "application/vnd.jupyter.widget-view+json" in bundle
         table.close()
     summary = rendered[2]
-    assert "all input rows" in rendered[1].value
+    assert "all input rows" in rendered[1].data
     assert list(summary) == ["Category", "abcd", "xy"]
     assert summary["abcd"].sum() == len(frame)
     assert summary["xy"].eq(0).all()
     assert summary.set_index("Category").loc["Not applicable", "abcd"] == 5
-    rendered[1].close()
     tabs.close()
 
 
@@ -151,6 +150,7 @@ def test_single_table_validates_before_rendering(monkeypatch, missing_column):
 
 def test_histogram_combines_non_null_errors_without_mutating_inputs(
     monkeypatch,
+    tmp_path,
 ):
     first = corrected_frame().assign(
         dm32_flow_est_error=[1.5, None, None, None, None, None]
@@ -168,7 +168,9 @@ def test_histogram_combines_non_null_errors_without_mutating_inputs(
     show = Mock()
     monkeypatch.setattr(correction_display.plt, "show", show)
 
-    correction_display.plot_dm32_flow_est_errors([first, second])
+    correction_display.plot_dm32_flow_est_errors(
+        [first, second], output_dir=tmp_path
+    )
 
     hist.assert_called_once_with([1.5, -2.0], bins=30)
     show.assert_called_once()

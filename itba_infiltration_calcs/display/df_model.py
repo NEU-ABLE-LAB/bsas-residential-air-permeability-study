@@ -100,6 +100,12 @@ def display_df_model(
     descriptions = describe_df_model(
         model, columns, extra_details=extra_details
     )
+    display_descriptions(descriptions)
+
+
+def display_descriptions(descriptions: DataFrame[ModelDescriptions]) -> None:
+    """Render prepared field descriptions, also reusable in a CSV export cell."""
+    ModelDescriptions.validate(descriptions)
 
     def cell(value: object) -> str:
         return (

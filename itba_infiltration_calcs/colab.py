@@ -1,6 +1,7 @@
-"""Configure public cached notebook inputs and interactive displays in Colab."""
+"""Configure public cached notebook inputs and optional private IDs in Colab."""
 
 import os
+import sys
 from importlib import import_module
 from importlib.resources import as_file, files
 from os import PathLike
@@ -11,6 +12,11 @@ from .data.gsheets.data import _load_data_cache
 from .data.gsheets.metadata import _load_metadata_cache, _save_metadata_cache
 
 _SECRET_NAME = "ITBA_SPREADSHEET_IDS"
+
+
+def in_colab() -> bool:
+    """Return whether execution is occurring in Google Colab."""
+    return "google.colab" in sys.modules
 
 
 @safe_errors("Could not initialize the public CSV cache")
@@ -54,10 +60,11 @@ def seed_public_cache(output_dir: str | PathLike[str] = "output") -> None:
 
 
 def configure_colab() -> None:
-    """Seed public inputs, optionally load private IDs, and enable widgets.
+    """Seed public inputs and optionally load private spreadsheet IDs.
 
     Private Secrets are optional for cached runs. Outside Colab this function
-    does nothing and preserves local configuration.
+    does nothing and preserves local configuration. Interactive widget-backed
+    displays are skipped separately when called in Colab.
     """
     try:
         import_module("google.colab")
@@ -73,4 +80,3 @@ def configure_colab() -> None:
         secret = None
     if isinstance(secret, str) and secret.strip():
         os.environ[_SECRET_NAME] = secret
-    import_module("google.colab.output").enable_custom_widget_manager()
