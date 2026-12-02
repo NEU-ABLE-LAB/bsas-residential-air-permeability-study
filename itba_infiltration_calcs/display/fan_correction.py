@@ -2,16 +2,21 @@
 
 from __future__ import annotations
 
-import ipywidgets as widgets
+from collections.abc import Sequence
+from os import PathLike
+from pathlib import Path
+
 import matplotlib.pyplot as plt
 import pandas as pd
-from IPython.display import display
+from IPython.display import HTML, display
 from itables import show
 from itables.widget import ITable
 from pandera.typing import DataFrame
 
 from itba_infiltration_calcs.data.fan_correction import CorrectedTestData
+from itba_infiltration_calcs.export import save_figure
 
+from .colab import requires_interactive_widgets
 from .flow_outcomes import (
     SUMMARY_CAPTION,
     building_outcome_statistics,
@@ -56,7 +61,7 @@ def display_dm32_correction(data: DataFrame[CorrectedTestData]) -> None:
     show(
         frame.loc[_show_row(frame), _DISPLAY_COLUMNS], maxBytes=0, maxColumns=0
     )
-    display(widgets.HTML(value=f"<p>{SUMMARY_CAPTION}</p>"))  # type: ignore[no-untyped-call]
+    display(HTML(data=f"<p>{SUMMARY_CAPTION}</p>"))  # type: ignore[no-untyped-call]
     show(
         outcome_statistics(frame, "dm32_flow_error_message"),
         maxBytes=0,
@@ -71,6 +76,8 @@ def display_all_dm32_corrections(
     data_items: list[DataFrame[CorrectedTestData]],
     *,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
+    summary: pd.DataFrame | None = None,
 ) -> None:
     """Select one correction table per building using a shared dropdown.
 
@@ -89,21 +96,14 @@ def display_all_dm32_corrections(
     building_ids = [spreadsheet_id[:4] for spreadsheet_id in spreadsheet_ids]
     if len(set(building_ids)) != len(building_ids):
         raise ValueError("Building IDs must be unique after shortening")
-    tables = [
-        ITable(
-            frame.loc[_show_row(frame), _DISPLAY_COLUMNS],
-            maxBytes=0,
-            maxColumns=0,
-        )
-        for frame in frames
-    ]
-    selection = selector or ResultSelector.from_frames(
-        dict(zip(building_ids, frames, strict=True))
+    _display_tables(
+        building_ids, frames, selector=selector, exported_paths=exported_paths
     )
-    display(selection.view(dict(zip(building_ids, tables, strict=True))))  # type: ignore[no-untyped-call]
-    display(widgets.HTML(value=f"<p>{SUMMARY_CAPTION}</p>"))  # type: ignore[no-untyped-call]
+    display(HTML(data=f"<p>{SUMMARY_CAPTION}</p>"))  # type: ignore[no-untyped-call]
     show(
-        building_outcome_statistics(
+        summary
+        if summary is not None
+        else building_outcome_statistics(
             dict(zip(building_ids, frames, strict=True)),
             "dm32_flow_error_message",
         ),
@@ -116,8 +116,14 @@ def display_all_dm32_corrections(
 
 def plot_dm32_flow_est_errors(
     data_items: list[DataFrame[CorrectedTestData]],
+    *,
+    output_dir: str | PathLike[str] = "output",
 ) -> None:
-    """Plot non-null DM32 flow inversion errors across all buildings."""
+    """Plot non-null DM32 errors and save ``figures/dm32_flow_est_errors.png``.
+
+    ``output_dir`` is the output root. The figure is saved before display in
+    both local and Colab sessions, and closed even when saving fails.
+    """
     flow_est_errors = [
         value
         for frame in data_items
@@ -130,5 +136,31 @@ def plot_dm32_flow_est_errors(
     ax.set_xlabel("Measured minus reconstructed flow (CFM)")
     ax.set_ylabel("Number of measurements")
     fig.tight_layout()
-    plt.show()
-    plt.close(fig)
+    try:
+        save_figure(fig, "dm32_flow_est_errors", output_dir=output_dir)
+        plt.show()
+    finally:
+        plt.close(fig)
+
+
+@requires_interactive_widgets
+def _display_tables(
+    building_ids: list[str],
+    frames: list[DataFrame[CorrectedTestData]],
+    *,
+    selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
+) -> None:
+    """Render only the selector; standalone summaries also work in Colab."""
+    tables = [
+        ITable(
+            frame.loc[_show_row(frame), _DISPLAY_COLUMNS],
+            maxBytes=0,
+            maxColumns=0,
+        )
+        for frame in frames
+    ]
+    selection = selector or ResultSelector.from_frames(
+        dict(zip(building_ids, frames, strict=True))
+    )
+    display(selection.view(dict(zip(building_ids, tables, strict=True))))  # type: ignore[no-untyped-call]

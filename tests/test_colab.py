@@ -24,14 +24,12 @@ def colab_runtime(monkeypatch):
     runtime.__path__ = []
     userdata = ModuleType("google.colab.userdata")
     userdata.get = Mock(return_value=PRIVATE_IDS)
-    output = ModuleType("google.colab.output")
-    output.enable_custom_widget_manager = Mock()
-    for module in (google, runtime, userdata, output):
+    for module in (google, runtime, userdata):
         monkeypatch.setitem(sys.modules, module.__name__, module)
     monkeypatch.delenv(SECRET_NAME, raising=False)
     seed = Mock()
     monkeypatch.setattr(colab, "seed_public_cache", seed)
-    return SimpleNamespace(userdata=userdata, output=output, seed=seed)
+    return SimpleNamespace(userdata=userdata, seed=seed)
 
 
 def setup_cell():
@@ -67,7 +65,6 @@ def test_configure_and_rerun_without_displaying_secrets(colab_runtime, capsys):
     colab.configure_colab()
     assert os.environ[SECRET_NAME] == replacement
     colab_runtime.userdata.get.assert_called_with(SECRET_NAME)
-    assert colab_runtime.output.enable_custom_widget_manager.call_count == 2
     assert capsys.readouterr() == ("", "")
 
 
@@ -80,7 +77,6 @@ def test_secret_failures_discard_private_exception_details(
     )
     colab.configure_colab()
     assert SECRET_NAME not in os.environ
-    colab_runtime.output.enable_custom_widget_manager.assert_called_once()
     colab_runtime.seed.assert_called_once()
     assert capsys.readouterr() == ("", "")
 
@@ -90,7 +86,6 @@ def test_empty_secrets_allow_public_cache(colab_runtime, value):
     colab_runtime.userdata.get.return_value = value
     colab.configure_colab()
     assert SECRET_NAME not in os.environ
-    colab_runtime.output.enable_custom_widget_manager.assert_called_once()
 
 
 def test_local_notebook_skips_installation_and_colab_setup(monkeypatch):
@@ -102,6 +97,8 @@ def test_local_notebook_skips_installation_and_colab_setup(monkeypatch):
     run_setup()
     install.assert_not_called()
     configure.assert_not_called()
+    assert "enable_custom_widget_manager" not in setup_cell()
+    assert "import imp" not in setup_cell()
 
 
 def test_notebook_installs_into_kernel_before_configuration(

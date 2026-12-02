@@ -32,6 +32,8 @@ jobs:
           uv run --locked --extra docs --extra dev pytest -q
           tests/infiltration_calcs/data/gsheets tests/test_colab.py
           tests/test_render_notebook.py
+          tests/infiltration_calcs/display tests/infiltration_calcs/export
+          tests/infiltration_calcs/iso9972/test_exports.py
           tests/infiltration_calcs/data/test_validation.py
           tests/infiltration_calcs/iso9972/test_environment_validation.py
 

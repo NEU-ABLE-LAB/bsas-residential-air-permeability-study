@@ -4,13 +4,15 @@ import json
 from collections.abc import Mapping, Sequence
 from io import BytesIO
 from math import isfinite
+from os import PathLike
+from pathlib import Path
 
 import ipywidgets as widgets
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 import pandera.pandas as pa
-from IPython.display import display
+from IPython.display import HTML, display
 from itables import show
 from itables.widget import ITable
 from matplotlib.figure import Figure
@@ -28,9 +30,11 @@ from itba_infiltration_calcs.data.iso9972.models import (
     InstrumentMeasurement,
     LeakageResults,
 )
+from itba_infiltration_calcs.export import result_filename, save_figure
 
+from .colab import requires_interactive_widgets
 from .flow_outcomes import SUMMARY_CAPTION, building_outcome_statistics
-from .iso_statistics import comparison_statistics, stage_statistics
+from .iso_statistics import prepare_stage_summaries
 from .selection import ResultKey, ResultSelector, result_key
 
 
@@ -152,19 +156,13 @@ def _display_building_tabs(
     *,
     outcome_frames: Mapping[str, pd.DataFrame] | None = None,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
 ) -> None:
-    _select_results(
-        [
-            _table(
-                frame.loc[:, list(columns)] if columns is not None else frame
-            )
-            for frame in frames.values()
-        ],
-        list(frames),
-        selector or ResultSelector.from_frames(frames),
+    _render_building_tabs(
+        frames, columns, selector=selector, exported_paths=exported_paths
     )
     if outcome_frames is not None:
-        display(widgets.HTML(value=f"<p>{SUMMARY_CAPTION}</p>"))  # type: ignore[no-untyped-call]
+        display(HTML(data=f"<p>{SUMMARY_CAPTION}</p>"))  # type: ignore[no-untyped-call]
         show(
             building_outcome_statistics(
                 outcome_frames,
@@ -215,11 +213,13 @@ def _display_buildings(
     _select_results(tables, keys, selector)
 
 
+@requires_interactive_widgets
 def display_building_environment(
     frame: DataFrame[BuildingEnvironment],
     *,
     columns: Sequence[str] | None = None,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
 ) -> None:
     """Select metadata and environmental calculations by configuration.
 
@@ -231,11 +231,13 @@ def display_building_environment(
     _display_buildings(frame, BuildingEnvironment, columns, selector=selector)
 
 
+@requires_interactive_widgets
 def display_building_checks(
     frame: DataFrame[BuildingChecks],
     *,
     columns: Sequence[str] | None = None,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
 ) -> None:
     """Select environmental inputs and checks as Variable/Value rows.
 
@@ -254,6 +256,8 @@ def _display_stage(
     summary_columns: Sequence[str] = (),
     numeric: bool = False,
     selector: ResultSelector | None = None,
+    summaries: Mapping[str, pd.DataFrame] | None = None,
+    exported_paths: Sequence[Path] = (),
 ) -> None:
     for frame in frames.values():
         model.validate(frame)
@@ -262,29 +266,22 @@ def _display_stage(
         if columns is not None
         else (None if diagnostics else default_columns)
     )
-    children: list[widgets.Widget] = []
-    for frame in frames.values():
-        table = _table(
-            frame.loc[:, list(selected)] if selected is not None else frame
+    if summaries is None:
+        summaries = prepare_stage_summaries(
+            frames, summary_columns, numeric=numeric
         )
-        contents: list[widgets.Widget] = [table]
-        if len(summary_columns) > 2:
-            contents.append(widgets.HTML(value=f"<p>{SUMMARY_CAPTION}</p>"))
-            numbers, categories = stage_statistics(
-                frame, summary_columns, numeric=numeric
-            )
-            if numeric:
-                contents.append(_table(numbers))
-            contents.append(_table(categories))
-        children.append(widgets.VBox(contents) if len(contents) > 1 else table)
-    _select_results(
-        children, list(frames), selector or ResultSelector.from_frames(frames)
+    _render_stage_tables(
+        frames,
+        selected,
+        summary_columns,
+        numeric,
+        summaries,
+        selector=selector,
+        exported_paths=exported_paths,
     )
     if 0 < len(summary_columns) <= 2:
-        display(widgets.HTML(value=f"<p>{SUMMARY_CAPTION}</p>"))  # type: ignore[no-untyped-call]
-        for summary in comparison_statistics(
-            frames, summary_columns, numeric=numeric
-        ):
+        display(HTML(data=f"<p>{SUMMARY_CAPTION}</p>"))  # type: ignore[no-untyped-call]
+        for summary in summaries.values():
             if not summary.empty or "Category" in summary:
                 show(
                     summary,
@@ -301,6 +298,8 @@ def display_instrument_measurements(
     columns: Sequence[str] | None = None,
     diagnostics: bool = False,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
+    summaries: Mapping[str, pd.DataFrame] | None = None,
 ) -> None:
     """Show observed instruments, including pressure-only readings and failures."""
     _display_stage(
@@ -310,6 +309,8 @@ def display_instrument_measurements(
         columns=columns,
         diagnostics=diagnostics,
         selector=selector,
+        exported_paths=exported_paths,
+        summaries=summaries,
     )
 
 
@@ -319,6 +320,8 @@ def display_checked_measurements(
     columns: Sequence[str] | None = None,
     diagnostics: bool = False,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
+    summaries: Mapping[str, pd.DataFrame] | None = None,
 ) -> None:
     """Show check inputs, added values, numeric summaries, and category counts."""
     _display_stage(
@@ -328,6 +331,8 @@ def display_checked_measurements(
         columns=columns,
         diagnostics=diagnostics,
         selector=selector,
+        exported_paths=exported_paths,
+        summaries=summaries,
         summary_columns=ISO_MEASUREMENT_CHECK_DESCRIPTION_COLUMNS,
         numeric=True,
     )
@@ -350,6 +355,8 @@ def display_corrected_measurements(
     columns: Sequence[str] | None = None,
     diagnostics: bool = False,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
+    summaries: Mapping[str, pd.DataFrame] | None = None,
 ) -> None:
     """Show correction inputs and outputs with counts of new categorical values."""
     _display_stage(
@@ -359,6 +366,8 @@ def display_corrected_measurements(
         columns=columns,
         diagnostics=diagnostics,
         selector=selector,
+        exported_paths=exported_paths,
+        summaries=summaries,
         summary_columns=_categorical_columns(
             CorrectedMeasurements, ISO_CORRECTION_DESCRIPTION_COLUMNS
         ),
@@ -371,6 +380,8 @@ def display_fit_results(
     columns: Sequence[str] | None = None,
     diagnostics: bool = False,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
+    summaries: Mapping[str, pd.DataFrame] | None = None,
 ) -> None:
     """Show pooled pressure curves using fields with existing ISO symbols."""
     _display_stage(
@@ -380,15 +391,19 @@ def display_fit_results(
         columns=columns,
         diagnostics=diagnostics,
         selector=selector,
+        exported_paths=exported_paths,
+        summaries=summaries,
     )
 
 
+@requires_interactive_widgets
 def display_leakage_results(
     frames: Mapping[str, pd.DataFrame],
     *,
     columns: Sequence[str] | None = None,
     diagnostics: bool = False,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
 ) -> None:
     """Show all buildings and configurations in one unpaginated table.
 
@@ -430,6 +445,8 @@ def display_fitted_measurements(
     columns: Sequence[str] | None = None,
     diagnostics: bool = False,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
+    summaries: Mapping[str, pd.DataFrame] | None = None,
 ) -> None:
     """Show predictions and residuals, and compare final diagnostic categories."""
     _display_stage(
@@ -439,6 +456,8 @@ def display_fitted_measurements(
         columns=columns,
         diagnostics=diagnostics,
         selector=selector,
+        exported_paths=exported_paths,
+        summaries=summaries,
         summary_columns=_categorical_columns(
             FittedMeasurements, ISO_FITTED_MEASUREMENT_DESCRIPTION_COLUMNS
         ),
@@ -451,9 +470,15 @@ def display_iso_buildings(
     columns: Sequence[str] | None = None,
     diagnostics: bool = False,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
 ) -> None:
     """Compatibility wrapper for the selected building-check display."""
-    display_building_checks(frame, columns=columns, selector=selector)
+    display_building_checks(
+        frame,
+        columns=columns,
+        selector=selector,
+        exported_paths=exported_paths,
+    )
 
 
 def display_all_iso_measurements(
@@ -462,6 +487,8 @@ def display_all_iso_measurements(
     columns: Sequence[str] | None = None,
     diagnostics: bool = False,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
+    summaries: Mapping[str, pd.DataFrame] | None = None,
 ) -> None:
     """Compatibility display; new callers should select an explicit stage."""
     stage = (
@@ -477,7 +504,14 @@ def display_all_iso_measurements(
             )
         )
     )
-    stage(frames, columns=columns, diagnostics=diagnostics, selector=selector)
+    stage(
+        frames,
+        columns=columns,
+        diagnostics=diagnostics,
+        selector=selector,
+        exported_paths=exported_paths,
+        summaries=summaries,
+    )
 
 
 def display_all_iso_fits(
@@ -486,6 +520,7 @@ def display_all_iso_fits(
     columns: Sequence[str] | None = None,
     diagnostics: bool = False,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
 ) -> None:
     """Compatibility display; new callers should select fit or leakage results."""
     stage = (
@@ -493,22 +528,32 @@ def display_all_iso_fits(
         if frames and all("c_l" in f for f in frames.values())
         else display_fit_results
     )
-    stage(frames, columns=columns, diagnostics=diagnostics, selector=selector)
+    stage(
+        frames,
+        columns=columns,
+        diagnostics=diagnostics,
+        selector=selector,
+        exported_paths=exported_paths,
+    )
 
 
 def display_all_iso_configurations(
     frames: Mapping[str, pd.DataFrame],
     *,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
 ) -> None:
     """Show the optional direction-averaged summary view."""
-    _display_building_tabs(frames, selector=selector)
+    _display_building_tabs(
+        frames, selector=selector, exported_paths=exported_paths
+    )
 
 
 def display_all_iso_flow_errors(
     frames: Mapping[str, pd.DataFrame],
     *,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
 ) -> None:
     """Select failed source readings, preserving all configuration choices."""
     for frame in frames.values():
@@ -523,6 +568,7 @@ def display_all_iso_flow_errors(
             MEASUREMENT_DISPLAY_COLUMNS,
             outcome_frames=frames,
             selector=selector,
+            exported_paths=exported_paths,
         )
 
 
@@ -545,6 +591,7 @@ def plot_iso_results(
     fits: Mapping[str, DataFrame[LeakageResults]],
     *,
     selector: ResultSelector | None = None,
+    output_dir: str | PathLike[str] = "output",
 ) -> None:
     """Select pressure-flow observations, pooled curves, and conditional OLS bands.
 
@@ -552,6 +599,8 @@ def plot_iso_results(
     building ID alone. Unavailable plots retain their warnings and show an
     explanatory panel without changing the shared selection.
     Intervals describe fitted mean curves, not overall measurement uncertainty.
+    Save every available configuration under ``output_dir/figures/pressure_flow``
+    before interactive rendering or a Colab notice. Figures are always closed.
     """
     if measurements.keys() != fits.keys():
         raise ValueError(
@@ -569,169 +618,113 @@ def plot_iso_results(
         else CorrectedMeasurements.empty()
     )
     if points.empty:
-        _select_results([], [], selector)
+        _display_figures([], [], selector, exported_paths=[])
         return
-    panels: list[widgets.Widget] = []
+    figures: list[Figure] = []
+    paths: list[Path] = []
     keys: list[ResultKey | str] = []
-    markers = {"dm32": "o", "testo": "^"}
-    colors = {"pressurization": "tab:blue", "depressurization": "tab:orange"}
-    for (building_id, config), group in points.groupby(
-        ["id", "bldg_config"], dropna=False, sort=False
-    ):
-        usable = group.dropna(subset=["pressure_abs_pa", "flow_envelope_m3h"])
-        usable = usable.loc[
-            np.isfinite(usable["pressure_abs_pa"])
-            & (usable["pressure_abs_pa"] > 0)
-            & np.isfinite(usable["flow_envelope_m3h"])
-            & (usable["flow_envelope_m3h"] > 0)
-        ]
-        if usable.empty:
-            label = config if pd.notna(config) else "(missing)"
-            print(
-                f"Warning: building {building_id}, configuration {label}: no usable envelope flows."
-            )
-            continue
-        fig, flow_ax = plt.subplots(figsize=(9, 6))
-        for (mode, instrument), sensor in usable.groupby(
-            ["mode", "instrument"], sort=False
+    try:
+        markers = {"dm32": "o", "testo": "^"}
+        colors = {
+            "pressurization": "tab:blue",
+            "depressurization": "tab:orange",
+        }
+        for (building_id, config), group in points.groupby(
+            ["id", "bldg_config"], dropna=False, sort=False
         ):
-            valid = sensor.dropna(
+            usable = group.dropna(
                 subset=["pressure_abs_pa", "flow_envelope_m3h"]
             )
-            color, marker = colors[mode], markers[instrument]
-            if valid.empty:
-                continue
-            flow_ax.scatter(
-                valid["pressure_abs_pa"],
-                valid["flow_envelope_m3h"],
-                color=color,
-                marker=marker,
-                alpha=0.7,
-                label=f"{mode} {instrument}",
-            )
-        building_fits = fits[building_id]
-        building_fits = building_fits.loc[
-            (
-                building_fits["bldg_config"].isna()
-                if pd.isna(config)
-                else building_fits["bldg_config"].eq(config)
-            )
-        ]
-        for _, fit in building_fits.iterrows():
-            if not (pd.notna(fit["c_env"]) and pd.notna(fit["n"])):
-                continue
-            data = usable.loc[usable["mode"].eq(fit["mode"])]
-            if data.empty:
-                continue
-            x = np.geomspace(
-                data["pressure_abs_pa"].min(),
-                data["pressure_abs_pa"].max(),
-                100,
-            )
-            y = float(fit["c_env"]) * x ** float(fit["n"])
-            color = colors[fit["mode"]]
-            flow_ax.plot(
-                x,
-                y,
-                color=color,
-                label=f"{fit['mode']}: Cenv={fit['c_env']:.3g}, n={fit['n']:.3g}, CL={fit['c_l']:.3g}, r²={fit['r_squared']:.3g}; {fit['iso_status']}",
-            )
-            if all(
-                pd.notna(fit.get(k)) and isfinite(float(fit[k]))
-                for k in ("s_log_c_env", "s_n", "cov_log_c_n", "t_critical")
-            ):
-                lx = np.log(x)
-                variance = (
-                    float(fit["s_log_c_env"]) ** 2
-                    + lx**2 * float(fit["s_n"]) ** 2
-                    + 2 * lx * float(fit["cov_log_c_n"])
-                )
-                half = float(fit["t_critical"]) * np.sqrt(
-                    np.maximum(variance, 0)
-                )
-                flow_ax.fill_between(
-                    x,
-                    y * np.exp(-half),
-                    y * np.exp(half),
-                    color=color,
-                    alpha=0.15,
-                )
-        flow_ax.set(
-            xscale="log",
-            yscale="log",
-            xlabel="Induced pressure magnitude (Pa)",
-            ylabel="Envelope flow (m³/h)",
-        )
-        handles, labels = flow_ax.get_legend_handles_labels()
-        fig.legend(
-            handles, labels, loc="lower center", ncols=2, fontsize="x-small"
-        )
-        fig.suptitle(
-            f"Building {building_id}; configuration {config if pd.notna(config) else '(missing)'}"
-        )
-        fig.tight_layout(rect=(0, 0.2, 1, 0.95))
-        panels.append(_figure_widget(fig))
-        keys.append(result_key(building_id, config))
-    _select_results(
-        panels, keys, selector or ResultSelector.from_frames(measurements)
-    )
-
-
-def plot_iso_residuals(
-    measurements: Mapping[str, DataFrame[FittedMeasurements]],
-    *,
-    selector: ResultSelector | None = None,
-) -> None:
-    """Select paired log/relative residual plots by building and configuration.
-
-    Choices match the metadata, preserving source order. Configurations without
-    usable residuals show an unavailable panel. Images are embedded in widget
-    state so saved notebook reports retain every configuration's plot.
-    """
-    for frame in measurements.values():
-        FittedMeasurements.validate(frame)
-    panels: list[widgets.Widget] = []
-    keys: list[ResultKey | str] = []
-    markers = {"dm32": "o", "testo": "^"}
-    colors = {"pressurization": "tab:blue", "depressurization": "tab:orange"}
-    for building_id, frame in measurements.items():
-        for config, group in frame.groupby(
-            "bldg_config", dropna=False, sort=False
-        ):
-            valid = group.loc[
-                np.isfinite(group["pressure_abs_pa"])
-                & (group["pressure_abs_pa"] > 0)
-                & np.isfinite(group["log_residual"])
-                & np.isfinite(group["relative_flow_residual"])
+            usable = usable.loc[
+                np.isfinite(usable["pressure_abs_pa"])
+                & (usable["pressure_abs_pa"] > 0)
+                & np.isfinite(usable["flow_envelope_m3h"])
+                & (usable["flow_envelope_m3h"] > 0)
             ]
-            if valid.empty:
+            if usable.empty:
+                label = config if pd.notna(config) else "(missing)"
+                print(
+                    f"Warning: building {building_id}, configuration {label}: no usable envelope flows."
+                )
                 continue
-            fig, axes = plt.subplots(1, 2, figsize=(12, 4.5))
-            for (mode, instrument), sensor in valid.groupby(
+            fig, flow_ax = plt.subplots(figsize=(9, 6))
+            figures.append(fig)
+            for (mode, instrument), sensor in usable.groupby(
                 ["mode", "instrument"], sort=False
             ):
-                for ax, column, scale in (
-                    (axes[0], "log_residual", 1),
-                    (axes[1], "relative_flow_residual", 100),
-                ):
-                    ax.scatter(
-                        sensor["pressure_abs_pa"],
-                        sensor[column] * scale,
-                        color=colors[mode],
-                        marker=markers[instrument],
-                        alpha=0.7,
-                        label=f"{mode} {instrument}",
-                    )
-            for ax, label in zip(
-                axes, ("Log flow residual", "Flow residual (%)"), strict=True
-            ):
-                ax.set(
-                    xscale="log",
-                    xlabel="Induced pressure magnitude (Pa)",
-                    ylabel=label,
+                valid = sensor.dropna(
+                    subset=["pressure_abs_pa", "flow_envelope_m3h"]
                 )
-                ax.axhline(0, color="black", linewidth=0.6)
-            handles, labels = axes[0].get_legend_handles_labels()
+                color, marker = colors[mode], markers[instrument]
+                if valid.empty:
+                    continue
+                flow_ax.scatter(
+                    valid["pressure_abs_pa"],
+                    valid["flow_envelope_m3h"],
+                    color=color,
+                    marker=marker,
+                    alpha=0.7,
+                    label=f"{mode} {instrument}",
+                )
+            building_fits = fits[building_id]
+            building_fits = building_fits.loc[
+                (
+                    building_fits["bldg_config"].isna()
+                    if pd.isna(config)
+                    else building_fits["bldg_config"].eq(config)
+                )
+            ]
+            for _, fit in building_fits.iterrows():
+                if not (pd.notna(fit["c_env"]) and pd.notna(fit["n"])):
+                    continue
+                data = usable.loc[usable["mode"].eq(fit["mode"])]
+                if data.empty:
+                    continue
+                x = np.geomspace(
+                    data["pressure_abs_pa"].min(),
+                    data["pressure_abs_pa"].max(),
+                    100,
+                )
+                y = float(fit["c_env"]) * x ** float(fit["n"])
+                color = colors[fit["mode"]]
+                flow_ax.plot(
+                    x,
+                    y,
+                    color=color,
+                    label=f"{fit['mode']}: Cenv={fit['c_env']:.3g}, n={fit['n']:.3g}, CL={fit['c_l']:.3g}, r²={fit['r_squared']:.3g}; {fit['iso_status']}",
+                )
+                if all(
+                    pd.notna(fit.get(k)) and isfinite(float(fit[k]))
+                    for k in (
+                        "s_log_c_env",
+                        "s_n",
+                        "cov_log_c_n",
+                        "t_critical",
+                    )
+                ):
+                    lx = np.log(x)
+                    variance = (
+                        float(fit["s_log_c_env"]) ** 2
+                        + lx**2 * float(fit["s_n"]) ** 2
+                        + 2 * lx * float(fit["cov_log_c_n"])
+                    )
+                    half = float(fit["t_critical"]) * np.sqrt(
+                        np.maximum(variance, 0)
+                    )
+                    flow_ax.fill_between(
+                        x,
+                        y * np.exp(-half),
+                        y * np.exp(half),
+                        color=color,
+                        alpha=0.15,
+                    )
+            flow_ax.set(
+                xscale="log",
+                yscale="log",
+                xlabel="Induced pressure magnitude (Pa)",
+                ylabel="Envelope flow (m³/h)",
+            )
+            handles, labels = flow_ax.get_legend_handles_labels()
             fig.legend(
                 handles,
                 labels,
@@ -742,9 +735,221 @@ def plot_iso_residuals(
             fig.suptitle(
                 f"Building {building_id}; configuration {config if pd.notna(config) else '(missing)'}"
             )
-            fig.tight_layout(rect=(0, 0.15, 1, 0.95))
-            panels.append(_figure_widget(fig))
+            fig.tight_layout(rect=(0, 0.2, 1, 0.95))
+            paths.append(
+                _save_configuration_figure(
+                    fig,
+                    "pressure_flow/"
+                    + result_filename(
+                        str(building_id),
+                        None if pd.isna(config) else str(config),
+                    ),
+                    output_dir=output_dir,
+                    previous_paths=paths,
+                )
+            )
             keys.append(result_key(building_id, config))
+        _display_figures(
+            figures, keys, selector, exported_paths=paths, frames=measurements
+        )
+    finally:
+        for figure in figures:
+            plt.close(figure)
+
+
+def plot_iso_residuals(
+    measurements: Mapping[str, DataFrame[FittedMeasurements]],
+    *,
+    selector: ResultSelector | None = None,
+    output_dir: str | PathLike[str] = "output",
+) -> None:
+    """Select paired log/relative residual plots by building and configuration.
+
+    Choices match the metadata, preserving source order. Configurations without
+    usable residuals show an unavailable panel. Images are embedded in widget
+    state so saved notebook reports retain every configuration's plot.
+    PNGs are also saved under ``output_dir/figures/residuals`` in both local
+    and Colab sessions, independently of the selector's current selection.
+    """
+    for frame in measurements.values():
+        FittedMeasurements.validate(frame)
+    figures: list[Figure] = []
+    paths: list[Path] = []
+    keys: list[ResultKey | str] = []
+    try:
+        markers = {"dm32": "o", "testo": "^"}
+        colors = {
+            "pressurization": "tab:blue",
+            "depressurization": "tab:orange",
+        }
+        for building_id, frame in measurements.items():
+            for config, group in frame.groupby(
+                "bldg_config", dropna=False, sort=False
+            ):
+                valid = group.loc[
+                    np.isfinite(group["pressure_abs_pa"])
+                    & (group["pressure_abs_pa"] > 0)
+                    & np.isfinite(group["log_residual"])
+                    & np.isfinite(group["relative_flow_residual"])
+                ]
+                if valid.empty:
+                    continue
+                fig, axes = plt.subplots(1, 2, figsize=(12, 4.5))
+                figures.append(fig)
+                for (mode, instrument), sensor in valid.groupby(
+                    ["mode", "instrument"], sort=False
+                ):
+                    for ax, column, scale in (
+                        (axes[0], "log_residual", 1),
+                        (axes[1], "relative_flow_residual", 100),
+                    ):
+                        ax.scatter(
+                            sensor["pressure_abs_pa"],
+                            sensor[column] * scale,
+                            color=colors[mode],
+                            marker=markers[instrument],
+                            alpha=0.7,
+                            label=f"{mode} {instrument}",
+                        )
+                for ax, label in zip(
+                    axes,
+                    ("Log flow residual", "Flow residual (%)"),
+                    strict=True,
+                ):
+                    ax.set(
+                        xscale="log",
+                        xlabel="Induced pressure magnitude (Pa)",
+                        ylabel=label,
+                    )
+                    ax.axhline(0, color="black", linewidth=0.6)
+                handles, labels = axes[0].get_legend_handles_labels()
+                fig.legend(
+                    handles,
+                    labels,
+                    loc="lower center",
+                    ncols=2,
+                    fontsize="x-small",
+                )
+                fig.suptitle(
+                    f"Building {building_id}; configuration {config if pd.notna(config) else '(missing)'}"
+                )
+                fig.tight_layout(rect=(0, 0.15, 1, 0.95))
+                paths.append(
+                    _save_configuration_figure(
+                        fig,
+                        "residuals/"
+                        + result_filename(
+                            str(building_id),
+                            None if pd.isna(config) else str(config),
+                        ),
+                        output_dir=output_dir,
+                        previous_paths=paths,
+                    )
+                )
+                keys.append(result_key(building_id, config))
+        _display_figures(
+            figures, keys, selector, exported_paths=paths, frames=measurements
+        )
+    finally:
+        for figure in figures:
+            plt.close(figure)
+
+
+def prepare_iso_summaries(
+    frames: Mapping[str, pd.DataFrame],
+    stage: str,
+) -> dict[str, pd.DataFrame]:
+    """Prepare checked, corrected, or fitted summaries for export and rendering."""
+    if stage == "checked":
+        columns = ISO_MEASUREMENT_CHECK_DESCRIPTION_COLUMNS
+    elif stage == "corrected":
+        columns = _categorical_columns(
+            CorrectedMeasurements, ISO_CORRECTION_DESCRIPTION_COLUMNS
+        )
+    elif stage == "fitted":
+        columns = _categorical_columns(
+            FittedMeasurements, ISO_FITTED_MEASUREMENT_DESCRIPTION_COLUMNS
+        )
+    else:
+        raise ValueError("Expected checked, corrected, or fitted stage")
+    return prepare_stage_summaries(frames, columns, numeric=stage == "checked")
+
+
+@requires_interactive_widgets
+def _display_figures(
+    figures: Sequence[Figure],
+    keys: Sequence[ResultKey | str],
+    selector: ResultSelector | None = None,
+    *,
+    exported_paths: Sequence[Path] = (),
+    frames: Mapping[str, pd.DataFrame] | None = None,
+) -> None:
+    selection = selector
+    if selection is None and frames is not None:
+        selection = ResultSelector.from_frames(frames)
     _select_results(
-        panels, keys, selector or ResultSelector.from_frames(measurements)
+        [_figure_widget(figure) for figure in figures], keys, selection
     )
+
+
+@requires_interactive_widgets
+def _render_stage_tables(
+    frames: Mapping[str, pd.DataFrame],
+    selected: Sequence[str] | None,
+    summary_columns: Sequence[str],
+    numeric: bool,
+    summaries: Mapping[str, pd.DataFrame],
+    *,
+    selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
+) -> None:
+    """Construct stage widgets only where their frontend is supported."""
+    children: list[widgets.Widget] = []
+    for key, frame in frames.items():
+        table = _table(
+            frame.loc[:, list(selected)] if selected is not None else frame
+        )
+        contents: list[widgets.Widget] = [table]
+        if len(summary_columns) > 2:
+            contents.append(widgets.HTML(value=f"<p>{SUMMARY_CAPTION}</p>"))
+            if numeric:
+                contents.append(_table(summaries[f"{key[:4]}__numeric"]))
+            contents.append(_table(summaries[f"{key[:4]}__categories"]))
+        children.append(widgets.VBox(contents) if len(contents) > 1 else table)
+    _select_results(
+        children, list(frames), selector or ResultSelector.from_frames(frames)
+    )
+
+
+@requires_interactive_widgets
+def _render_building_tabs(
+    frames: Mapping[str, pd.DataFrame],
+    columns: Sequence[str] | None = None,
+    *,
+    selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
+) -> None:
+    """Render selectors independently of compatible outcome summaries."""
+    _select_results(
+        [
+            _table(
+                frame.loc[:, list(columns)] if columns is not None else frame
+            )
+            for frame in frames.values()
+        ],
+        list(frames),
+        selector or ResultSelector.from_frames(frames),
+    )
+
+
+def _save_configuration_figure(
+    figure: Figure,
+    filename: str,
+    *,
+    output_dir: str | PathLike[str],
+    previous_paths: Sequence[Path],
+) -> Path:
+    name = Path(filename).name.casefold() + ".png"
+    if any(path.name.casefold() == name for path in previous_paths):
+        raise ValueError("Configuration figure filenames collide")
+    return save_figure(figure, filename, output_dir=output_dir)

@@ -129,3 +129,33 @@ def comparison_statistics(
             counts = numbers["Statistic"].isin(["Count", "Missing"])
             numbers.loc[counts, key] = numbers.loc[counts, key].fillna(0)
     return numbers, categories
+
+
+def prepare_stage_summaries(
+    frames: Mapping[str, pd.DataFrame],
+    columns: Sequence[str],
+    *,
+    numeric: bool,
+) -> dict[str, pd.DataFrame]:
+    """Prepare exactly the summaries rendered by a stage, for export and reuse.
+
+    Stages with more than two added fields show per-building tables; smaller
+    stages compare buildings in standalone tables. Keys are public file stems.
+    """
+    tables: dict[str, pd.DataFrame] = {}
+    if len(columns) > 2:
+        for key, frame in frames.items():
+            numbers, categories = stage_statistics(
+                frame, columns, numeric=numeric
+            )
+            if numeric:
+                tables[f"{key[:4]}__numeric"] = numbers
+            tables[f"{key[:4]}__categories"] = categories
+    elif columns:
+        numbers, categories = comparison_statistics(
+            frames, columns, numeric=numeric
+        )
+        if not numbers.empty:
+            tables["comparison__numeric"] = numbers
+        tables["comparison__categories"] = categories
+    return tables

@@ -824,7 +824,6 @@ name = "itba-infiltration-calcs"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
-    { name = "ipykernel" },
     { name = "ipywidgets" },
     { name = "itables", extra = ["widget"] },
     { name = "matplotlib" },
@@ -845,16 +844,21 @@ dev = [
     { name = "ruff" },
 ]
 docs = [
+    { name = "ipykernel" },
     { name = "mkdocstrings-python" },
     { name = "nbconvert" },
     { name = "python-dotenv" },
     { name = "zensical" },
 ]
+notebook = [
+    { name = "ipykernel" },
+]
 
 [package.metadata]
 requires-dist = [
     { name = "black", marker = "extra == 'dev'", specifier = ">=23.0.0" },
-    { name = "ipykernel", specifier = ">=7.4.0" },
+    { name = "ipykernel", marker = "extra == 'docs'", specifier = ">=7.4.0" },
+    { name = "ipykernel", marker = "extra == 'notebook'", specifier = ">=7.4.0" },
     { name = "ipywidgets", specifier = ">=8.1.0" },
     { name = "itables", extras = ["widget"], specifier = ">=2.9.1" },
     { name = "matplotlib", specifier = ">=3.11.2" },
@@ -873,7 +877,7 @@ requires-dist = [
     { name = "scipy", specifier = ">=1.15.0" },
     { name = "zensical", marker = "extra == 'docs'", specifier = ">=0.0.66" },
 ]
-provides-extras = ["docs", "dev"]
+provides-extras = ["notebook", "docs", "dev"]
 
 [[package]]
 name = "jedi"

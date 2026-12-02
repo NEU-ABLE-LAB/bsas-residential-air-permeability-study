@@ -1,5 +1,8 @@
 """Display blower-door test metadata."""
 
+from collections.abc import Sequence
+from pathlib import Path
+
 import pandas as pd
 from IPython.display import display
 from itables import show
@@ -10,6 +13,7 @@ from itba_infiltration_calcs.data.gsheets.metadata import (
     TestMetadata,
 )
 
+from .colab import requires_interactive_widgets
 from .selection import ResultKey, ResultSelector, result_key
 
 DISPLAY_BUILDING_METADATA_COLUMNS = [
@@ -33,10 +37,12 @@ def display_metadata(metadata_items: DataFrame[TestMetadata]) -> None:
     show(TestMetadata.validate(metadata_items), maxBytes=0, maxColumns=0)
 
 
+@requires_interactive_widgets
 def display_bldg_metadata(
     metadata_items: DataFrame[TestMetadata],
     *,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
 ) -> None:
     """Select building fields using a building/configuration dropdown.
 
@@ -47,14 +53,18 @@ def display_bldg_metadata(
     using the same Title, Value, and Note columns.
     Field titles come from the schema and notes from each row's ``notes``
     mapping; absent notes are blank. The input is validated and is not modified.
+    CSV export is separate; ``exported_paths`` identifies saved results in the
+    Colab notice. This function writes no files.
     """
     _display_metadata_tabs(metadata_items, "bldg_", selector=selector)
 
 
+@requires_interactive_widgets
 def display_test_metadata(
     metadata_items: DataFrame[TestMetadata],
     *,
     selector: ResultSelector | None = None,
+    exported_paths: Sequence[Path] = (),
 ) -> None:
     """Select shared test fields as Title, Value, and Note rows.
 

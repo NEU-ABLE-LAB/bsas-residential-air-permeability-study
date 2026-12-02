@@ -26,7 +26,14 @@ for adding Sheets, refreshing inputs, and rerunning the analysis.
 
 Open the notebook using the **Open in Colab** badge above, connect to a runtime
 with Python 3.13 or newer, and choose **Runtime > Run all**. Setup installs the
-package and initializes the included dataset automatically.
+package and initializes the included dataset automatically. Some interactive
+tables and plots are skipped in Colab because required widget features are not
+supported; scientific calculations remain available. Separate export cells save
+complete tables to `output/processed/`, and plot calls save PNGs to
+`output/figures/`. Open Colab's **Files** panel to download results before
+deleting the runtime. See
+[Getting started](https://neu-able-lab.github.io/bsas-residential-air-permeability-study/getting-started/)
+for details.
 
 ### Run locally
 
@@ -36,7 +43,7 @@ Jupyter-compatible editor or notebook environment.
 ```shell
 git clone https://github.com/NEU-ABLE-LAB/bsas-residential-air-permeability-study.git
 cd bsas-residential-air-permeability-study
-uv sync --locked
+uv sync --locked --extra notebook
 uv pip install -e .
 ```
 
@@ -53,7 +60,7 @@ on GitHub Pages.
 From the repository root, install the development and documentation dependencies:
 
 ```shell
-uv sync --locked --extra dev --extra docs
+uv sync --locked --extra dev --extra docs --extra notebook
 uv pip install -e .
 ```
 

@@ -11,7 +11,7 @@ From the repository root, with Python 3.13 or newer and
 [uv](https://docs.astral.sh/uv/) installed:
 
 ```shell
-uv sync --locked --extra dev --extra docs
+uv sync --locked --extra dev --extra docs --extra notebook
 uv pip install -e .
 ```
 
@@ -23,14 +23,18 @@ the editable install and notebook autoreload support package edits.
 
 ## Add dependencies
 
-Notebook imports must be covered by the package's runtime dependencies so
-Colab can install them too. Add dependencies from the repository root:
+Imports used by package code must be covered by runtime dependencies so Colab
+can install them too. Add dependencies from the repository root:
 
 ```shell
 uv add package-name
 uv add --optional dev development-tool-name
 uv add --optional docs documentation-tool-name
 ```
+
+Keep local notebook-kernel dependencies in the `notebook` extra rather than
+the package runtime requirements. The `docs` extra includes a kernel for
+automated notebook execution.
 
 These commands update `pyproject.toml`, `uv.lock`, and the environment. If you
 edit requirements by hand, run `uv lock` and sync the required extras again.

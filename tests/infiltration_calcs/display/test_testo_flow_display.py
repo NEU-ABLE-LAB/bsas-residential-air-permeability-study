@@ -105,7 +105,6 @@ def test_tabs_preserve_building_order_and_use_filtered_native_tables(
         3,
         3,
     ]
-    rendered[1].close()
     tabs.close()
 
 
@@ -143,6 +142,7 @@ def test_single_table_validates_before_rendering(monkeypatch, missing_column):
 
 def test_plot_histograms_signed_errors_by_building_and_excludes_invalid_pairs(
     monkeypatch,
+    tmp_path,
 ):
     first = make_frame()
     second = make_frame()
@@ -172,7 +172,7 @@ def test_plot_histograms_signed_errors_by_building_and_excludes_invalid_pairs(
     monkeypatch.setattr(plt, "close", lambda figure: None)
 
     flow_display.plot_all_testo_flows(
-        ["abcd-source", "efgh-source"], [first, second]
+        ["abcd-source", "efgh-source"], [first, second], output_dir=tmp_path
     )
 
     fig = plt.gcf()
@@ -193,7 +193,9 @@ def test_plot_histograms_signed_errors_by_building_and_excludes_invalid_pairs(
     close(fig)
 
 
-def test_plot_rejects_bad_ids_and_skips_empty_data(monkeypatch, capsys):
+def test_plot_rejects_bad_ids_and_skips_empty_data(
+    monkeypatch, capsys, tmp_path
+):
     show = Mock()
     monkeypatch.setattr(plt, "show", show)
     frame = make_frame()

@@ -175,7 +175,7 @@ def test_saved_notebook_uses_private_loading_boundary():
     assert "os.environ" not in combined
     assert "getenv(" not in combined
     for cell in code:
-        if cell.startswith("# Auto reload"):
+        if cell.startswith("# Automatically reload"):
             continue
         for node in ast.walk(ast.parse(cell)):
             if isinstance(node, ast.Constant) and isinstance(node.value, str):
